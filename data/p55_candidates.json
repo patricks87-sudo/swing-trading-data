@@ -1,63 +1,107 @@
 {
-  "generated_at_utc": "2026-11-27T16:16:00Z",
-  "run_date": "2026-11-27",
+  "generated_at_utc": "2026-11-30T16:22:00Z",
+  "run_date": "2026-11-30",
   "ergebnis": "Kein Trade heute",
-  "kurzbegruendung": "RISK-OFF (1/5 Kriterien, Override „S&P 500 unter SMA200“, VIX 25,61): laut Regime-Limit keine neuen Positionen. Tag nach Thanksgiving, verkürzter US-Handel bis 19:00 MEZ; der S&P 500 liegt seit Eröffnung −0,16 % (Tagesplus +1,23 % kam aus der Eröffnungslücke). Hold-Test (21 Fünf-Minuten-Kerzen): kein Kandidat Bestanden – das Volumen liegt bei allen unter dem Vortagesschnitt (Brückentag). Teilweise: Visa, UPS und Linde (3/4) sowie Duke Energy, Home Depot und NextEra Energy (2/4); Nicht bestanden: Union Pacific, General Dynamics und RTX (0/4), Travelers (1/4). Ohne Regime-Sperre wären Duke Energy, Linde, NextEra Energy und Home Depot (an der SMA20) per Limit möglich; bei Visa, UPS, Home Depot, Union Pacific und RTX meldet der aktuelle Feed zudem bärischen Optionsflow (harter Ausschluss). Second-Chance-Hinweis für den nächsten P4-Lauf: Mastercard (Score 90,6, Kauf – hohe Qualität, Optionsflow nicht mehr bärisch).",
+  "kurzbegruendung": "RISK-OFF (1/5 Kriterien, Override „S&P 500 unter SMA200“, VIX 23,15): laut Regime-Limit keine neuen Positionen. Der S&P 500 liegt seit Eröffnung nur +0,1 % (Tag +0,34 %), Nasdaq +0,79 %, Halbleiter +2,82 % – das Geld fließt in Halbleiter und Cybersecurity, nicht in die defensiven Qualitätswerte der P4-Liste. Hold-Test (22 Fünf-Minuten-Kerzen): alle 10 Kandidaten Nicht bestanden – keiner liegt über dem Eröffnungskurs oder ist stärker als der S&P 500; Mastercard, Duke Energy und General Dynamics 0/4, die übrigen 1/4. Damit heute auch ohne Regime-Sperre kein Einstieg; alle bleiben auf der Liste. Apple und NextEra Energy meldet der aktuelle Feed inzwischen mit Optionsflow bärisch (harter Ausschluss). Second-Chance-Hinweis für den nächsten P4-Lauf: Travelers (Score 69,5, Kauf – solide, Optionsflow wieder neutral); Palo Alto Networks (Score 68,0, heute +10,79 %) ist überdehnt – nur Rücksetzer an die SMA20 abwarten.",
   "kandidaten": [
     {
-      "ticker": "V",
-      "name": "Visa",
+      "ticker": "MA",
+      "name": "Mastercard",
       "sector": "Payments",
-      "status": "Teilweise",
-      "checks": {"ueber_vwap": true, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": false},
-      "vwap": 428.72,
-      "relatives_volumen": 0.93,
+      "status": "Nicht bestanden",
+      "checks": {"ueber_vwap": false, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
+      "vwap": 660.56,
+      "relatives_volumen": 0.96,
       "einstieg_heute": "nein",
-      "begruendung": "3 von 4 Checks (Teilweise): +1,67 % seit Eröffnung, über VWAP 428,72 $ (≈ 390,56 €), 1,83 Pkt. stärker als der S&P 500, Volumen 0,93×. P4-Stufe Kauf – hohe Qualität, ohne Regime-Sperre Limit an 392,24 € (Stop 375,81 €); der aktuelle Feed meldet aber Optionsflow bärisch (harter Ausschluss) – vor P1 prüfen. Wegen RISK-OFF (max. 0 neue Positionen) heute nein."
+      "begruendung": "0 von 4 Checks (Nicht bestanden): −1,06 % seit Eröffnung, knapp unter VWAP 660,56 $ (≈ 603,75 €), 1,16 Pkt. schwächer als der S&P 500, Volumen 0,96×. P4-Stufe Kauf – hohe Qualität, aber Hold-Test nicht bestanden – heute nicht, bleibt auf der Liste. RISK-OFF: max. 0 neue Positionen."
     },
     {
       "ticker": "UNP",
       "name": "Union Pacific",
       "sector": "Transportation",
       "status": "Nicht bestanden",
-      "checks": {"ueber_vwap": false, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
-      "vwap": 298.41,
-      "relatives_volumen": 0.68,
+      "checks": {"ueber_vwap": true, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
+      "vwap": 297.42,
+      "relatives_volumen": 0.49,
       "einstieg_heute": "nein",
-      "begruendung": "0 von 4 Checks (Nicht bestanden): −0,53 % seit Eröffnung, unter VWAP 298,41 $ (≈ 271,85 €), 0,37 Pkt. schwächer als der S&P 500, Volumen 0,68×. Hold-Test nicht bestanden – heute nicht, bleibt aber auf der Liste; aktueller Feed zusätzlich mit Optionsflow bärisch (harter Ausschluss). RISK-OFF: max. 0 neue Positionen."
+      "begruendung": "1 von 4 Checks (Nicht bestanden): −0,18 % seit Eröffnung, knapp über VWAP 297,42 $ (≈ 271,84 €), 0,28 Pkt. schwächer als der S&P 500, Volumen nur 0,49×. Hold-Test nicht bestanden – heute nicht, bleibt auf der Liste. RISK-OFF: max. 0 neue Positionen."
     },
     {
-      "ticker": "DUK",
-      "name": "Duke Energy",
-      "sector": "Utilities",
-      "status": "Teilweise",
-      "checks": {"ueber_vwap": false, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": false},
-      "vwap": 131.92,
-      "relatives_volumen": 0.39,
+      "ticker": "AAPL",
+      "name": "Apple",
+      "sector": "Technology",
+      "status": "Nicht bestanden",
+      "checks": {"ueber_vwap": false, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": true},
+      "vwap": 356.4,
+      "relatives_volumen": 1.07,
       "einstieg_heute": "nein",
-      "begruendung": "2 von 4 Checks (Teilweise): +0,23 % seit Eröffnung, knapp unter VWAP 131,92 $ (≈ 120,18 €), 0,39 Pkt. stärker als der S&P 500, Volumen nur 0,39×. P4-Stufe Kauf – hohe Qualität; ohne Regime-Sperre Limit an 120,08 € (Stop 116,40 €). Wegen RISK-OFF (max. 0 neue Positionen) heute nein."
+      "begruendung": "1 von 4 Checks (Nicht bestanden): −1,13 % seit Eröffnung, unter VWAP 356,40 $ (≈ 325,75 €), 1,22 Pkt. schwächer als der S&P 500, Volumen 1,07× – Abgaben bei erhöhtem Volumen. Der aktuelle Feed meldet zudem Optionsflow bärisch (Call/Put 0,41, harter Ausschluss) – vor P1 prüfen. RISK-OFF: max. 0 neue Positionen."
     },
     {
       "ticker": "UPS",
       "name": "UPS (United Parcel Service)",
       "sector": "Transportation",
-      "status": "Teilweise",
-      "checks": {"ueber_vwap": true, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": false},
-      "vwap": 112.22,
-      "relatives_volumen": 0.65,
-      "einstieg_heute": "nein",
-      "begruendung": "3 von 4 Checks (Teilweise): +0,08 % seit Eröffnung, knapp über VWAP 112,22 $ (≈ 102,23 €), 0,24 Pkt. stärker als der S&P 500, Volumen 0,65×. P4-Stufe Kauf – hohe Qualität, ohne Regime-Sperre Limit an 102,31 € (Stop 97,51 €); der aktuelle Feed meldet aber Optionsflow bärisch (harter Ausschluss). Wegen RISK-OFF (max. 0 neue Positionen) heute nein."
-    },
-    {
-      "ticker": "TRV",
-      "name": "Travelers",
-      "sector": "Insurance",
       "status": "Nicht bestanden",
       "checks": {"ueber_vwap": true, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
-      "vwap": 406.05,
-      "relatives_volumen": 0.58,
+      "vwap": 112.71,
+      "relatives_volumen": 0.84,
       "einstieg_heute": "nein",
-      "begruendung": "1 von 4 Checks (Nicht bestanden): −0,41 % seit Eröffnung, nur knapp über VWAP 406,05 $ (≈ 369,91 €), 0,25 Pkt. schwächer als der S&P 500, Volumen 0,58×. Hold-Test nicht bestanden – heute nicht, bleibt aber auf der Liste (Feed-Score 83,1, Kauf – hohe Qualität). RISK-OFF: max. 0 neue Positionen."
+      "begruendung": "1 von 4 Checks (Nicht bestanden): −0,11 % seit Eröffnung, über VWAP 112,71 $ (≈ 103,02 €), 0,21 Pkt. schwächer als der S&P 500, Volumen 0,84×. Hold-Test nicht bestanden – heute nicht, bleibt auf der Liste. RISK-OFF: max. 0 neue Positionen."
+    },
+    {
+      "ticker": "DUK",
+      "name": "Duke Energy",
+      "sector": "Utilities",
+      "status": "Nicht bestanden",
+      "checks": {"ueber_vwap": false, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
+      "vwap": 131.14,
+      "relatives_volumen": 0.63,
+      "einstieg_heute": "nein",
+      "begruendung": "0 von 4 Checks (Nicht bestanden): −0,92 % seit Eröffnung, unter VWAP 131,14 $ (≈ 119,86 €), 1,02 Pkt. schwächer als der S&P 500, Volumen 0,63×. Hold-Test nicht bestanden, Bulltrap-Flag RSI > 72 bleibt – heute nicht. RISK-OFF: max. 0 neue Positionen."
+    },
+    {
+      "ticker": "HD",
+      "name": "Home Depot",
+      "sector": "Consumer Discretionary",
+      "status": "Nicht bestanden",
+      "checks": {"ueber_vwap": true, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
+      "vwap": 359.37,
+      "relatives_volumen": 0.82,
+      "einstieg_heute": "nein",
+      "begruendung": "1 von 4 Checks (Nicht bestanden): −0,60 % seit Eröffnung, über VWAP 359,37 $ (≈ 328,46 €), 0,69 Pkt. schwächer als der S&P 500, Volumen 0,82×. Hold-Test nicht bestanden – heute nicht; Einstieg ohnehin nur per Limit an der SMA20 (316,64 €, Stop 300,33 €). RISK-OFF: max. 0 neue Positionen."
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX",
+      "sector": "Defense/Industrials",
+      "status": "Nicht bestanden",
+      "checks": {"ueber_vwap": true, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
+      "vwap": 198.03,
+      "relatives_volumen": 0.46,
+      "einstieg_heute": "nein",
+      "begruendung": "1 von 4 Checks (Nicht bestanden): −0,17 % seit Eröffnung, knapp über VWAP 198,03 $ (≈ 181,00 €), 0,26 Pkt. schwächer als der S&P 500, Volumen nur 0,46×. Hold-Test nicht bestanden, Trend-Ampel rot; Feed-Stufe inzwischen Beobachten (Score 57,9). RISK-OFF: max. 0 neue Positionen."
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde",
+      "sector": "Materials",
+      "status": "Nicht bestanden",
+      "checks": {"ueber_vwap": true, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
+      "vwap": 530.67,
+      "relatives_volumen": 0.99,
+      "einstieg_heute": "nein",
+      "begruendung": "1 von 4 Checks (Nicht bestanden): −0,27 % seit Eröffnung, über VWAP 530,67 $ (≈ 485,03 €), 0,37 Pkt. schwächer als der S&P 500, Volumen 0,99×. Hold-Test nicht bestanden, Bulltrap-Flag „Kurs steigt, OBV fällt“ bleibt – heute nicht. RISK-OFF: max. 0 neue Positionen."
+    },
+    {
+      "ticker": "NEE",
+      "name": "NextEra Energy",
+      "sector": "Utilities",
+      "status": "Nicht bestanden",
+      "checks": {"ueber_vwap": true, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
+      "vwap": 84.54,
+      "relatives_volumen": 0.8,
+      "einstieg_heute": "nein",
+      "begruendung": "1 von 4 Checks (Nicht bestanden): −0,51 % seit Eröffnung, knapp über VWAP 84,54 $ (≈ 77,27 €), 0,60 Pkt. schwächer als der S&P 500, Volumen 0,80×. P4-Stufe Beobachten → nein; der aktuelle Feed meldet zudem Optionsflow bärisch (harter Ausschluss). RISK-OFF: max. 0 neue Positionen."
     },
     {
       "ticker": "GD",
@@ -65,54 +109,10 @@
       "sector": "Defense",
       "status": "Nicht bestanden",
       "checks": {"ueber_vwap": false, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
-      "vwap": 361.5,
-      "relatives_volumen": 0.87,
+      "vwap": 362.57,
+      "relatives_volumen": 0.57,
       "einstieg_heute": "nein",
-      "begruendung": "0 von 4 Checks (Nicht bestanden): −0,72 % seit Eröffnung, unter VWAP 361,50 $ (≈ 329,33 €), 0,56 Pkt. schwächer als der S&P 500, Volumen 0,87×. Hold-Test nicht bestanden – heute nicht; Feed-Stufe inzwischen Beobachten (Score 63,7). RISK-OFF: max. 0 neue Positionen."
-    },
-    {
-      "ticker": "HD",
-      "name": "Home Depot",
-      "sector": "Consumer Discretionary",
-      "status": "Teilweise",
-      "checks": {"ueber_vwap": false, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": false},
-      "vwap": 360.42,
-      "relatives_volumen": 0.47,
-      "einstieg_heute": "nein",
-      "begruendung": "2 von 4 Checks (Teilweise): +0,07 % seit Eröffnung, knapp unter VWAP 360,42 $ (≈ 328,34 €), 0,23 Pkt. stärker als der S&P 500, Volumen 0,47×. P4-Stufe Kauf – solide, ohne Regime-Sperre nur Limit an der SMA20 (315,50 €, Stop 299,39 €) – Kurs 3,96 % darüber, nicht hinterherlaufen; aktueller Feed zusätzlich mit Optionsflow bärisch (harter Ausschluss). Wegen RISK-OFF heute nein."
-    },
-    {
-      "ticker": "RTX",
-      "name": "RTX",
-      "sector": "Defense/Industrials",
-      "status": "Nicht bestanden",
-      "checks": {"ueber_vwap": false, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
-      "vwap": 197.44,
-      "relatives_volumen": 0.66,
-      "einstieg_heute": "nein",
-      "begruendung": "0 von 4 Checks (Nicht bestanden): −1,11 % seit Eröffnung, unter VWAP 197,44 $ (≈ 179,87 €), 0,95 Pkt. schwächer als der S&P 500, Volumen 0,66×. Hold-Test nicht bestanden – heute nicht; aktueller Feed zusätzlich mit Optionsflow bärisch (harter Ausschluss). RISK-OFF: max. 0 neue Positionen."
-    },
-    {
-      "ticker": "LIN",
-      "name": "Linde",
-      "sector": "Materials",
-      "status": "Teilweise",
-      "checks": {"ueber_vwap": true, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": false},
-      "vwap": 528.88,
-      "relatives_volumen": 0.78,
-      "einstieg_heute": "nein",
-      "begruendung": "3 von 4 Checks (Teilweise): +0,85 % seit Eröffnung, über VWAP 528,88 $ (≈ 481,81 €), 1,01 Pkt. stärker als der S&P 500, Volumen 0,78×. P4-Stufe Kauf – solide; ohne Regime-Sperre Limit an 482,61 € (Stop 465,54 €), Bulltrap-Flag „Kurs steigt, OBV fällt“ bleibt. Wegen RISK-OFF (max. 0 neue Positionen) heute nein."
-    },
-    {
-      "ticker": "NEE",
-      "name": "NextEra Energy",
-      "sector": "Utilities",
-      "status": "Teilweise",
-      "checks": {"ueber_vwap": false, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": false},
-      "vwap": 84.9,
-      "relatives_volumen": 0.73,
-      "einstieg_heute": "nein",
-      "begruendung": "2 von 4 Checks (Teilweise): +0,22 % seit Eröffnung, knapp unter VWAP 84,90 $ (≈ 77,34 €), 0,38 Pkt. stärker als der S&P 500, Volumen 0,73×. P4-Stufe Kauf – solide (Feed jetzt Beobachten, Score 64,0); ohne Regime-Sperre Limit an 77,32 € (Stop 74,85 €). Wegen RISK-OFF (max. 0 neue Positionen) heute nein."
+      "begruendung": "0 von 4 Checks (Nicht bestanden): −0,54 % seit Eröffnung, unter VWAP 362,57 $ (≈ 331,39 €), 0,63 Pkt. schwächer als der S&P 500, Volumen 0,57×. P4-Stufe Beobachten → nein; Feed jetzt Kein Setup (Score 49,8). RISK-OFF: max. 0 neue Positionen."
     }
   ]
 }
