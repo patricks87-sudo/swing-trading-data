@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-27T16:44:31.161887+00:00",
+  "generated_at_utc": "2026-11-30T16:44:32.637215+00:00",
   "waehrung": "EUR",
   "hinweis": "Hypothetisch, ohne Steuern. Depot-Simulation mit 8.000 € Start, 75 € Risiko je Trade, Schutz-Stop 2× ATR, Verkauf nach 10 Handelstagen, max. 5 Positionen / 375 € Gesamtrisiko / 2 je Sektor, 1 € Gebühr je Order. Echte Trades stehen im Trade-Journal.",
   "start": "2026-08-12",
@@ -79,7 +79,8 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-30"
   ],
   "reihen": [
     {
@@ -161,7 +162,8 @@
         108.69,
         109.81,
         109.29,
-        110.11
+        109.98,
+        110.86
       ]
     },
     {
@@ -243,7 +245,8 @@
         108.2,
         109.76,
         109.68,
-        111.14
+        111.31,
+        113.05
       ]
     },
     {
@@ -325,7 +328,8 @@
         94.75,
         93.41,
         92.34,
-        94.32
+        94.74,
+        96.28
       ]
     },
     {
@@ -407,32 +411,33 @@
         97.65,
         97.87,
         97.38,
-        98.67
+        98.85,
+        99.84
       ]
     }
   ],
   "zusammenfassung": {
     "neu": {
       "label": "Depot-Simulation (deine Regeln)",
-      "gesamt_pct": 10.11
+      "gesamt_pct": 10.86
     },
     "alle": {
       "label": "Alle Kandidaten, 10 Tage gehalten",
-      "gesamt_pct": 11.14
+      "gesamt_pct": 13.05
     },
     "qqq": {
       "label": "Nasdaq-100 (QQQ)",
-      "gesamt_pct": -5.68
+      "gesamt_pct": -3.72
     },
     "urth": {
       "label": "MSCI World (URTH)",
-      "gesamt_pct": -1.33
+      "gesamt_pct": -0.16
     }
   },
   "statistik": {
     "neu": {
       "startkapital_eur": 8000.0,
-      "endwert_eur": 8808.8,
+      "endwert_eur": 8868.8,
       "trades_abgeschlossen": 29,
       "trades_offen": 5,
       "trefferquote_pct": 62.0,
@@ -452,9 +457,9 @@
     },
     "alle": {
       "trades": 111,
-      "abgeschlossen": 87,
-      "trefferquote_pct": 70.0,
-      "schnitt_trade_pct": 2.03
+      "abgeschlossen": 91,
+      "trefferquote_pct": 69.0,
+      "schnitt_trade_pct": 1.85
     }
   },
   "trades_neu": [
@@ -814,9 +819,9 @@
       "start": "2026-11-18",
       "stueck": 7,
       "einstieg_eur": 178.53,
-      "kurs_eur": 180.36,
-      "tage": 7,
-      "ergebnis_eur": 11.79
+      "kurs_eur": 182.23,
+      "tage": 8,
+      "ergebnis_eur": 24.87
     },
     {
       "ticker": "CVX",
@@ -824,9 +829,9 @@
       "start": "2026-11-18",
       "stueck": 7,
       "einstieg_eur": 193.4,
-      "kurs_eur": 195.38,
-      "tage": 7,
-      "ergebnis_eur": 12.85
+      "kurs_eur": 196.35,
+      "tage": 8,
+      "ergebnis_eur": 19.66
     },
     {
       "ticker": "AMZN",
@@ -834,9 +839,9 @@
       "start": "2026-11-20",
       "stueck": 3,
       "einstieg_eur": 230.09,
-      "kurs_eur": 231.95,
-      "tage": 5,
-      "ergebnis_eur": 4.56
+      "kurs_eur": 235.61,
+      "tage": 6,
+      "ergebnis_eur": 15.54
     },
     {
       "ticker": "TMO",
@@ -844,9 +849,9 @@
       "start": "2026-11-20",
       "stueck": 2,
       "einstieg_eur": 628.75,
-      "kurs_eur": 622.48,
-      "tage": 5,
-      "ergebnis_eur": -13.53
+      "kurs_eur": 628.36,
+      "tage": 6,
+      "ergebnis_eur": -1.77
     },
     {
       "ticker": "UPS",
@@ -854,9 +859,9 @@
       "start": "2026-11-20",
       "stueck": 14,
       "einstieg_eur": 99.63,
-      "kurs_eur": 102.72,
-      "tage": 5,
-      "ergebnis_eur": 42.21
+      "kurs_eur": 103.93,
+      "tage": 6,
+      "ergebnis_eur": 59.17
     }
   ]
 }
