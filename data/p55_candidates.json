@@ -1,118 +1,118 @@
 {
-  "generated_at_utc": "2026-11-30T16:22:00Z",
-  "run_date": "2026-11-30",
-  "ergebnis": "Kein Trade heute",
-  "kurzbegruendung": "RISK-OFF (1/5 Kriterien, Override „S&P 500 unter SMA200“, VIX 23,15): laut Regime-Limit keine neuen Positionen. Der S&P 500 liegt seit Eröffnung nur +0,1 % (Tag +0,34 %), Nasdaq +0,79 %, Halbleiter +2,82 % – das Geld fließt in Halbleiter und Cybersecurity, nicht in die defensiven Qualitätswerte der P4-Liste. Hold-Test (22 Fünf-Minuten-Kerzen): alle 10 Kandidaten Nicht bestanden – keiner liegt über dem Eröffnungskurs oder ist stärker als der S&P 500; Mastercard, Duke Energy und General Dynamics 0/4, die übrigen 1/4. Damit heute auch ohne Regime-Sperre kein Einstieg; alle bleiben auf der Liste. Apple und NextEra Energy meldet der aktuelle Feed inzwischen mit Optionsflow bärisch (harter Ausschluss). Second-Chance-Hinweis für den nächsten P4-Lauf: Travelers (Score 69,5, Kauf – solide, Optionsflow wieder neutral); Palo Alto Networks (Score 68,0, heute +10,79 %) ist überdehnt – nur Rücksetzer an die SMA20 abwarten.",
+  "generated_at_utc": "2026-12-01T16:16:20Z",
+  "run_date": "2026-12-01",
+  "ergebnis": "Trade möglich",
+  "kurzbegruendung": "Regime NEUTRAL (3/5 Kriterien, max. 1 neue Position heute); S&P 500 seit Eröffnung +0,44 %. Union Pacific und Amazon bestehen den Hold-Test (4/4) mit Einstieg zum Kurs; Union Pacific ist dabei klar vorne (Live-Score 84,3), Amazon fällt im Live-Feed auf Beobachten (57,9). UPS, Apple, Home Depot und RTX nur per Limit; Mastercard, Duke Energy und Travelers heute nicht.",
   "kandidaten": [
+    {
+      "ticker": "UNP",
+      "name": "Union Pacific",
+      "sector": "Transportation",
+      "status": "Bestanden",
+      "checks": {"ueber_vwap": true, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": true},
+      "vwap": 299.9,
+      "relatives_volumen": 1.22,
+      "einstieg_heute": "ja",
+      "begruendung": "Hold-Test bestanden (4/4): +1,07 % seit Eröffnung, 0,64 Pkt. stärker als der S&P 500, Kurs 302,13 $ über dem VWAP 299,90 $, Volumen 1,22× Schnitt. P4 Kauf – hohe Qualität, Live-Score auf 84,3 gestiegen (höchster des Tages), Einstieg am aktuellen Kurs (ca. 277,31 €, Stop 265,88 €)."
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "sector": "Consumer Discretionary",
+      "status": "Bestanden",
+      "checks": {"ueber_vwap": true, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": true},
+      "vwap": 256.35,
+      "relatives_volumen": 2.56,
+      "einstieg_heute": "ja",
+      "begruendung": "Hold-Test bestanden (4/4): +1,14 % seit Eröffnung, Volumen 2,56× Schnitt, Kurs über VWAP 256,35 $. Nach P4-Stufe (Kauf – solide) und Einstiegstyp am aktuellen Kurs formal 'ja' (ca. 236,42 €, Stop 217,59 €); Hinweis für P1: Live-Score nur noch 57,9 (Beobachten), Trendkontext rot."
+    },
+    {
+      "ticker": "UPS",
+      "name": "UPS (United Parcel Service)",
+      "sector": "Transportation",
+      "status": "Teilweise",
+      "checks": {"ueber_vwap": true, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": false},
+      "vwap": 114.01,
+      "relatives_volumen": 0.91,
+      "einstieg_heute": "limit",
+      "begruendung": "Teilweise (3/4): Kurs knapp über VWAP und Eröffnung, leicht stärker als der S&P 500, aber Volumen nur 0,91× Schnitt. Live-Feed setzt den Einstieg inzwischen als Limit an der SMA20 (101,91 €, Stop 97,45 €) – nicht hinterherlaufen."
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "sector": "Technology",
+      "status": "Teilweise",
+      "checks": {"ueber_vwap": false, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": true},
+      "vwap": 350.8,
+      "relatives_volumen": 2.63,
+      "einstieg_heute": "limit",
+      "begruendung": "Teilweise (3/4): +0,64 % seit Eröffnung bei 2,63× Volumen, Kurs 350,73 $ aber hauchdünn unter dem VWAP 350,80 $. Live-Score 76,7 (Kauf – hohe Qualität); Limit-Order an 322,05 € (Stop 308,38 €)."
+    },
+    {
+      "ticker": "HD",
+      "name": "Home Depot",
+      "sector": "Consumer Discretionary",
+      "status": "Teilweise",
+      "checks": {"ueber_vwap": true, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": false},
+      "vwap": 355.36,
+      "relatives_volumen": 0.94,
+      "einstieg_heute": "limit",
+      "begruendung": "Teilweise (3/4): +1,29 % seit Eröffnung und über VWAP, aber Volumen nur 0,94× Schnitt. Limit-Order an 328,08 € (Stop 312,41 €)."
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX (Raytheon Technologies)",
+      "sector": "Defense/Industrials",
+      "status": "Teilweise",
+      "checks": {"ueber_vwap": true, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": false},
+      "vwap": 199.59,
+      "relatives_volumen": 0.84,
+      "einstieg_heute": "limit",
+      "begruendung": "Teilweise (3/4): +0,56 % seit Eröffnung, über VWAP, aber Volumen nur 0,84× Schnitt. Limit an 183,23 € (Stop 175,18 €); Live-Score allerdings auf 62,7 (Beobachten) gefallen."
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "sector": "Cybersecurity",
+      "status": "Bestanden",
+      "checks": {"ueber_vwap": true, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": true},
+      "vwap": 395.9,
+      "relatives_volumen": 1.22,
+      "einstieg_heute": "nein",
+      "begruendung": "Hold-Test bestanden (4/4, +2,54 % seit Eröffnung), aber P4-Stufe Überdehnt: 16,84 % über der SMA20, RSI über 72. Kein Einstieg heute, nur Limit an der SMA20 (315,25 €) bei einem Rücksetzer."
+    },
     {
       "ticker": "MA",
       "name": "Mastercard",
       "sector": "Payments",
       "status": "Nicht bestanden",
       "checks": {"ueber_vwap": false, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
-      "vwap": 660.56,
-      "relatives_volumen": 0.96,
+      "vwap": 663.33,
+      "relatives_volumen": 0.89,
       "einstieg_heute": "nein",
-      "begruendung": "0 von 4 Checks (Nicht bestanden): −1,06 % seit Eröffnung, knapp unter VWAP 660,56 $ (≈ 603,75 €), 1,16 Pkt. schwächer als der S&P 500, Volumen 0,96×. P4-Stufe Kauf – hohe Qualität, aber Hold-Test nicht bestanden – heute nicht, bleibt auf der Liste. RISK-OFF: max. 0 neue Positionen."
-    },
-    {
-      "ticker": "UNP",
-      "name": "Union Pacific",
-      "sector": "Transportation",
-      "status": "Nicht bestanden",
-      "checks": {"ueber_vwap": true, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
-      "vwap": 297.42,
-      "relatives_volumen": 0.49,
-      "einstieg_heute": "nein",
-      "begruendung": "1 von 4 Checks (Nicht bestanden): −0,18 % seit Eröffnung, knapp über VWAP 297,42 $ (≈ 271,84 €), 0,28 Pkt. schwächer als der S&P 500, Volumen nur 0,49×. Hold-Test nicht bestanden – heute nicht, bleibt auf der Liste. RISK-OFF: max. 0 neue Positionen."
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "sector": "Technology",
-      "status": "Nicht bestanden",
-      "checks": {"ueber_vwap": false, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": true},
-      "vwap": 356.4,
-      "relatives_volumen": 1.07,
-      "einstieg_heute": "nein",
-      "begruendung": "1 von 4 Checks (Nicht bestanden): −1,13 % seit Eröffnung, unter VWAP 356,40 $ (≈ 325,75 €), 1,22 Pkt. schwächer als der S&P 500, Volumen 1,07× – Abgaben bei erhöhtem Volumen. Der aktuelle Feed meldet zudem Optionsflow bärisch (Call/Put 0,41, harter Ausschluss) – vor P1 prüfen. RISK-OFF: max. 0 neue Positionen."
-    },
-    {
-      "ticker": "UPS",
-      "name": "UPS (United Parcel Service)",
-      "sector": "Transportation",
-      "status": "Nicht bestanden",
-      "checks": {"ueber_vwap": true, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
-      "vwap": 112.71,
-      "relatives_volumen": 0.84,
-      "einstieg_heute": "nein",
-      "begruendung": "1 von 4 Checks (Nicht bestanden): −0,11 % seit Eröffnung, über VWAP 112,71 $ (≈ 103,02 €), 0,21 Pkt. schwächer als der S&P 500, Volumen 0,84×. Hold-Test nicht bestanden – heute nicht, bleibt auf der Liste. RISK-OFF: max. 0 neue Positionen."
+      "begruendung": "Nicht bestanden (0/4): −1,08 % seit Eröffnung, 1,52 Pkt. schwächer als der S&P 500, unter VWAP, Volumen 0,89×. Heute kein Einstieg, bleibt auf der Liste (Live-Score 77,1)."
     },
     {
       "ticker": "DUK",
       "name": "Duke Energy",
       "sector": "Utilities",
       "status": "Nicht bestanden",
-      "checks": {"ueber_vwap": false, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
-      "vwap": 131.14,
-      "relatives_volumen": 0.63,
+      "checks": {"ueber_vwap": false, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": true},
+      "vwap": 130.42,
+      "relatives_volumen": 1.22,
       "einstieg_heute": "nein",
-      "begruendung": "0 von 4 Checks (Nicht bestanden): −0,92 % seit Eröffnung, unter VWAP 131,14 $ (≈ 119,86 €), 1,02 Pkt. schwächer als der S&P 500, Volumen 0,63×. Hold-Test nicht bestanden, Bulltrap-Flag RSI > 72 bleibt – heute nicht. RISK-OFF: max. 0 neue Positionen."
+      "begruendung": "Nicht bestanden (1/4): −0,22 % seit Eröffnung, knapp unter VWAP, schwächer als der S&P 500 – nur das Volumen (1,22×) passt. Heute kein Einstieg, bleibt auf der Liste (Live-Score 79,0)."
     },
     {
-      "ticker": "HD",
-      "name": "Home Depot",
-      "sector": "Consumer Discretionary",
+      "ticker": "TRV",
+      "name": "Travelers",
+      "sector": "Insurance",
       "status": "Nicht bestanden",
-      "checks": {"ueber_vwap": true, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
-      "vwap": 359.37,
-      "relatives_volumen": 0.82,
+      "checks": {"ueber_vwap": false, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": true},
+      "vwap": 402.24,
+      "relatives_volumen": 1.58,
       "einstieg_heute": "nein",
-      "begruendung": "1 von 4 Checks (Nicht bestanden): −0,60 % seit Eröffnung, über VWAP 359,37 $ (≈ 328,46 €), 0,69 Pkt. schwächer als der S&P 500, Volumen 0,82×. Hold-Test nicht bestanden – heute nicht; Einstieg ohnehin nur per Limit an der SMA20 (316,64 €, Stop 300,33 €). RISK-OFF: max. 0 neue Positionen."
-    },
-    {
-      "ticker": "RTX",
-      "name": "RTX",
-      "sector": "Defense/Industrials",
-      "status": "Nicht bestanden",
-      "checks": {"ueber_vwap": true, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
-      "vwap": 198.03,
-      "relatives_volumen": 0.46,
-      "einstieg_heute": "nein",
-      "begruendung": "1 von 4 Checks (Nicht bestanden): −0,17 % seit Eröffnung, knapp über VWAP 198,03 $ (≈ 181,00 €), 0,26 Pkt. schwächer als der S&P 500, Volumen nur 0,46×. Hold-Test nicht bestanden, Trend-Ampel rot; Feed-Stufe inzwischen Beobachten (Score 57,9). RISK-OFF: max. 0 neue Positionen."
-    },
-    {
-      "ticker": "LIN",
-      "name": "Linde",
-      "sector": "Materials",
-      "status": "Nicht bestanden",
-      "checks": {"ueber_vwap": true, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
-      "vwap": 530.67,
-      "relatives_volumen": 0.99,
-      "einstieg_heute": "nein",
-      "begruendung": "1 von 4 Checks (Nicht bestanden): −0,27 % seit Eröffnung, über VWAP 530,67 $ (≈ 485,03 €), 0,37 Pkt. schwächer als der S&P 500, Volumen 0,99×. Hold-Test nicht bestanden, Bulltrap-Flag „Kurs steigt, OBV fällt“ bleibt – heute nicht. RISK-OFF: max. 0 neue Positionen."
-    },
-    {
-      "ticker": "NEE",
-      "name": "NextEra Energy",
-      "sector": "Utilities",
-      "status": "Nicht bestanden",
-      "checks": {"ueber_vwap": true, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
-      "vwap": 84.54,
-      "relatives_volumen": 0.8,
-      "einstieg_heute": "nein",
-      "begruendung": "1 von 4 Checks (Nicht bestanden): −0,51 % seit Eröffnung, knapp über VWAP 84,54 $ (≈ 77,27 €), 0,60 Pkt. schwächer als der S&P 500, Volumen 0,80×. P4-Stufe Beobachten → nein; der aktuelle Feed meldet zudem Optionsflow bärisch (harter Ausschluss). RISK-OFF: max. 0 neue Positionen."
-    },
-    {
-      "ticker": "GD",
-      "name": "General Dynamics",
-      "sector": "Defense",
-      "status": "Nicht bestanden",
-      "checks": {"ueber_vwap": false, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
-      "vwap": 362.57,
-      "relatives_volumen": 0.57,
-      "einstieg_heute": "nein",
-      "begruendung": "0 von 4 Checks (Nicht bestanden): −0,54 % seit Eröffnung, unter VWAP 362,57 $ (≈ 331,39 €), 0,63 Pkt. schwächer als der S&P 500, Volumen 0,57×. P4-Stufe Beobachten → nein; Feed jetzt Kein Setup (Score 49,8). RISK-OFF: max. 0 neue Positionen."
+      "begruendung": "Nicht bestanden (1/4): −0,51 % seit Eröffnung bei erhöhtem Volumen (1,58×) – Abgaben mit Volumen. Zusätzlich im Live-Feed jetzt ausgeschlossen (Optionsflow bärisch)."
     }
   ]
 }
