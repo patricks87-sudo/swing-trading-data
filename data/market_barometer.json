@@ -1,16 +1,27 @@
 {
-  "generated_at_utc": "2026-12-01T17:05:00Z",
+  "generated_at_utc": "2026-12-02T14:04:44Z",
   "status": "NEUTRAL",
-  "begruendung": "3 von 5 Regime-Kriterien erfüllt: Nasdaq 0,94 % über der SMA20, VIX mit 19,99 knapp unter 20, 84 % der Watchlist im 5-Tage-Plus. Nicht erfüllt: S&P 500 2,3 % unter der SMA50, nur 44 % der Watchlist über der SMA50. Damit max. 3 offene und heute 1 neue Position. US-10J-Rendite 5,05 % (nur Info). Führend sind Cybersecurity, Consumer Discretionary und Transportation; Software/Cloud und Halbleiter bleiben schwach. Heutiger Kauf: Union Pacific zum Kurs.",
-  "kurzbegruendung": "NEUTRAL (3/5): Nasdaq über SMA20, VIX knapp unter 20, S&P 500 unter SMA50 – 1 neue Position: Union Pacific.",
+  "begruendung": "NEUTRAL: 3 von 5 Kriterien erfüllt. Erfüllt: Nasdaq-Proxy 1,31 % über SMA20, VIX 19,1 (unter 20), 84 % der Watchlist im 5-Tage-Plus. Nicht erfüllt: S&P 500 2,23 % unter SMA50, nur 42 % der Watchlist über SMA50. Die Erholung der letzten Woche ist breit, der mittelfristige Trend aber noch angeschlagen. Limits: max. 1 neue Position heute, max. 3 offene Swing-Positionen. US-10J-Rendite 5,06 % (nur Info). Rohstoff-Ampel ROT, keine Rotation in Edelmetalle.",
+  "kurzbegruendung": "NEUTRAL (3/5): VIX 19,1 und breite 5-Tage-Erholung, aber S&P 500 unter SMA50 – max. 1 neue Position.",
   "sektor_rotation": [
-    {"sektor": "Cybersecurity", "trend": "positiv", "kommentar": "Stärkster Sektor (Rang 1, +12,16 % in 5 Tagen), aber stark überdehnt; Zscaler wegen Übernahme ausgeschlossen.", "kandidaten": [{"name": "Palo Alto Networks", "empfehlung": "Beobachten"}]},
-    {"sektor": "Consumer Discretionary", "trend": "positiv", "kommentar": "Rang 2; Home Depot nur per Limit, Amazon mit Kapitalfluss und Trend rot geschwächt.", "kandidaten": [{"name": "Home Depot", "empfehlung": "Beobachten"}, {"name": "Amazon", "empfehlung": "Kein Einstieg"}]},
-    {"sektor": "Transportation", "trend": "positiv", "kommentar": "Rang 3, beide Titel mit steigendem OBV; Union Pacific besteht den Hold-Test 4/4.", "kandidaten": [{"name": "Union Pacific", "empfehlung": "Kauf"}, {"name": "UPS (United Parcel Service)", "empfehlung": "Beobachten"}]},
-    {"sektor": "Technology", "trend": "neutral", "kommentar": "Rang 4; Apple mit Live-Score 76,8, Hold-Test knapp unter VWAP.", "kandidaten": [{"name": "Apple", "empfehlung": "Beobachten"}]},
-    {"sektor": "Payments", "trend": "positiv", "kommentar": "Rang 5; Mastercard mit schwachem Tagesverlauf, Visa wegen bärischem Optionsflow ausgeschlossen.", "kandidaten": [{"name": "Mastercard", "empfehlung": "Beobachten"}, {"name": "Visa", "empfehlung": "Kein Einstieg"}]},
-    {"sektor": "Utilities", "trend": "neutral", "kommentar": "Rang 6; Duke Energy mit hohem Score, aber Hold-Test 1/4.", "kandidaten": [{"name": "Duke Energy", "empfehlung": "Beobachten"}]},
-    {"sektor": "Defense/Industrials", "trend": "positiv", "kommentar": "Rang 8; RTX mit Trend-Ampel rot und Live-Score 63,4.", "kandidaten": [{"name": "RTX (Raytheon Technologies)", "empfehlung": "Beobachten"}]},
-    {"sektor": "Insurance", "trend": "neutral", "kommentar": "Rang 11; Travelers und Progressive wegen bärischem Optionsflow ausgeschlossen.", "kandidaten": [{"name": "Travelers", "empfehlung": "Kein Einstieg"}]}
+    {"sektor": "Cybersecurity", "trend": "positiv", "kommentar": "Stärkster Sektor (RS 20 Tage +11,7 Pkt. vs. S&P 500), getrieben von der Zscaler-Übernahme durch CrowdStrike; Palo Alto Networks stark gelaufen.", "kandidaten": [{"name": "CrowdStrike", "empfehlung": "Beobachten"}, {"name": "Zscaler", "empfehlung": "Kein Einstieg"}, {"name": "Fortinet", "empfehlung": "Kein Einstieg"}, {"name": "Palo Alto Networks", "empfehlung": "Beobachten"}]},
+    {"sektor": "Consumer Discretionary", "trend": "positiv", "kommentar": "Rang 2, OBV in allen Titeln steigend; Amazon bester Score der Liste.", "kandidaten": [{"name": "Tesla", "empfehlung": "Beobachten"}, {"name": "Amazon", "empfehlung": "Kauf"}, {"name": "Home Depot", "empfehlung": "Kauf"}]},
+    {"sektor": "Transportation", "trend": "positiv", "kommentar": "Rang 3, beide Titel mit steigendem OBV; Union Pacific und UPS unter den Top 3.", "kandidaten": [{"name": "Union Pacific", "empfehlung": "Kauf"}, {"name": "UPS (United Parcel Service)", "empfehlung": "Beobachten"}]},
+    {"sektor": "Technology", "trend": "neutral", "kommentar": "Rang 4, 20-Tage-Stärke gut, 5 Tage leicht schwächer als S&P 500.", "kandidaten": [{"name": "Apple", "empfehlung": "Kauf"}]},
+    {"sektor": "Payments", "trend": "positiv", "kommentar": "Rang 5, positiver Trend; Mastercard Kauf – solide, Visa wegen bärischem Optionsflow ausgeschlossen.", "kandidaten": [{"name": "Visa", "empfehlung": "Kein Einstieg"}, {"name": "Mastercard", "empfehlung": "Kauf"}]},
+    {"sektor": "Utilities", "trend": "neutral", "kommentar": "Rang 6, defensiv stabil; Duke Energy solide, NextEra Energy mit schwachem Langfristtrend.", "kandidaten": [{"name": "Duke Energy", "empfehlung": "Kauf"}, {"name": "NextEra Energy", "empfehlung": "Beobachten"}]},
+    {"sektor": "Industrials", "trend": "neutral", "kommentar": "Rang 7, 5 Tage erholt, 20 Tage noch negativ.", "kandidaten": [{"name": "Caterpillar", "empfehlung": "Beobachten"}]},
+    {"sektor": "Defense/Industrials", "trend": "positiv", "kommentar": "Rang 8, RTX mit soliden Setup-Werten, Langfristtrend schwach.", "kandidaten": [{"name": "RTX (Raytheon Technologies)", "empfehlung": "Kauf"}]},
+    {"sektor": "Industrials/Infrastructure", "trend": "neutral", "kommentar": "Rang 9, kräftige 5-Tage-Erholung, 20 Tage negativ.", "kandidaten": []},
+    {"sektor": "Defense", "trend": "neutral", "kommentar": "Rang 10, gemischt.", "kandidaten": [{"name": "Lockheed Martin", "empfehlung": "Beobachten"}]},
+    {"sektor": "Insurance", "trend": "neutral", "kommentar": "Rang 11, OBV fallend.", "kandidaten": []},
+    {"sektor": "MedTech", "trend": "negativ", "kommentar": "Rang 12, negativer Trend, OBV fallend.", "kandidaten": []},
+    {"sektor": "Financials", "trend": "negativ", "kommentar": "Rang 13, negativer Trend, 20 Tage −3,7 Pkt. vs. S&P 500.", "kandidaten": []},
+    {"sektor": "Semiconductors/AI", "trend": "neutral", "kommentar": "Rang 14, Halbleiter-ETF trotz +5 % am Vortag 11,5 % unter SMA50.", "kandidaten": [{"name": "Broadcom", "empfehlung": "Kein Einstieg"}]},
+    {"sektor": "Software/Cloud", "trend": "neutral", "kommentar": "Rang 15, deutlich schwächer als der Markt.", "kandidaten": [{"name": "Snowflake", "empfehlung": "Kein Einstieg"}]},
+    {"sektor": "Energy", "trend": "neutral", "kommentar": "Rang 16, 20 Tage −6,3 Pkt. vs. S&P 500.", "kandidaten": []},
+    {"sektor": "Materials", "trend": "neutral", "kommentar": "Rang 17, schwach; Linde nur Beobachten.", "kandidaten": [{"name": "Linde", "empfehlung": "Beobachten"}]},
+    {"sektor": "Healthcare", "trend": "neutral", "kommentar": "Rang 18, sehr schwach (20 Tage −10,7 Pkt. vs. S&P 500).", "kandidaten": []},
+    {"sektor": "Fintech/Brokerage", "trend": "neutral", "kommentar": "Rang 19, schwächster Sektor (20 Tage −14,5 Pkt. vs. S&P 500).", "kandidaten": []}
   ]
 }
