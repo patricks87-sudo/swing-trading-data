@@ -1,118 +1,168 @@
 {
-  "generated_at_utc": "2026-12-01T16:16:20Z",
-  "run_date": "2026-12-01",
+  "generated_at_utc": "2026-12-02T16:22:00Z",
+  "run_date": "2026-12-02",
   "ergebnis": "Trade möglich",
-  "kurzbegruendung": "Regime NEUTRAL (3/5 Kriterien, max. 1 neue Position heute); S&P 500 seit Eröffnung +0,44 %. Union Pacific und Amazon bestehen den Hold-Test (4/4) mit Einstieg zum Kurs; Union Pacific ist dabei klar vorne (Live-Score 84,3), Amazon fällt im Live-Feed auf Beobachten (57,9). UPS, Apple, Home Depot und RTX nur per Limit; Mastercard, Duke Energy und Travelers heute nicht.",
+  "kurzbegruendung": "NEUTRAL (3/5), S&P 500 seit Eröffnung +0,22 %. Union Pacific besteht den Hold-Test 4/4 – Einstieg heute zum Kurs möglich (max. 1 neue Position). Apple, Mastercard, Duke Energy, UPS und Palo Alto Networks nur per Limit; Amazon und Home Depot nicht bestanden; RTX jetzt mit bärischem Optionsflow ausgeschlossen. Second Chance: Chevron (Score 65,5) für den nächsten P4-Lauf.",
   "kandidaten": [
     {
       "ticker": "UNP",
       "name": "Union Pacific",
       "sector": "Transportation",
       "status": "Bestanden",
-      "checks": {"ueber_vwap": true, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": true},
-      "vwap": 299.9,
-      "relatives_volumen": 1.22,
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 304.24,
+      "relatives_volumen": 1.35,
       "einstieg_heute": "ja",
-      "begruendung": "Hold-Test bestanden (4/4): +1,07 % seit Eröffnung, 0,64 Pkt. stärker als der S&P 500, Kurs 302,13 $ über dem VWAP 299,90 $, Volumen 1,22× Schnitt. P4 Kauf – hohe Qualität, Live-Score auf 84,3 gestiegen (höchster des Tages), Einstieg am aktuellen Kurs (ca. 277,31 €, Stop 265,88 €)."
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "sector": "Consumer Discretionary",
-      "status": "Bestanden",
-      "checks": {"ueber_vwap": true, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": true},
-      "vwap": 256.35,
-      "relatives_volumen": 2.56,
-      "einstieg_heute": "ja",
-      "begruendung": "Hold-Test bestanden (4/4): +1,14 % seit Eröffnung, Volumen 2,56× Schnitt, Kurs über VWAP 256,35 $. Nach P4-Stufe (Kauf – solide) und Einstiegstyp am aktuellen Kurs formal 'ja' (ca. 236,42 €, Stop 217,59 €); Hinweis für P1: Live-Score nur noch 57,9 (Beobachten), Trendkontext rot."
+      "begruendung": "Hold-Test bestanden (4/4): Kurs 305,23 $ über VWAP 304,24 $ und Eröffnung, +0,62 Pkt. stärker als der S&P 500, relatives Volumen 1,35×. P4-Stufe „Kauf – hohe Qualität“, Einstieg am aktuellen Kurs (laut Feed 280,41 €, Stop 268,51 €, 6 Stück) – Einstieg heute zum Kurs möglich."
     },
     {
       "ticker": "UPS",
       "name": "UPS (United Parcel Service)",
       "sector": "Transportation",
       "status": "Teilweise",
-      "checks": {"ueber_vwap": true, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": false},
-      "vwap": 114.01,
-      "relatives_volumen": 0.91,
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 116.7,
+      "relatives_volumen": 2.83,
       "einstieg_heute": "limit",
-      "begruendung": "Teilweise (3/4): Kurs knapp über VWAP und Eröffnung, leicht stärker als der S&P 500, aber Volumen nur 0,91× Schnitt. Live-Feed setzt den Einstieg inzwischen als Limit an der SMA20 (101,91 €, Stop 97,45 €) – nicht hinterherlaufen."
+      "begruendung": "Teilweise (2/4): über Eröffnung, Volumen sehr hoch (2,83×), aber genau auf VWAP (116,70 $) und nicht stärker als der S&P 500. Kurs weiter deutlich über SMA20 – Limit-Order an der SMA20 (102,40 €, Stop 97,65 €), nicht hinterherlaufen."
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Payments",
+      "status": "Teilweise",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 672.65,
+      "relatives_volumen": 0.83,
+      "einstieg_heute": "limit",
+      "begruendung": "Teilweise (3/4): über VWAP (672,65 $) und Eröffnung, +0,94 Pkt. stärker als der S&P 500, Volumen aber nur 0,83×. Laut P4-Stufe „Kauf – solide“ Limit an 601,16 € (SMA20); Hinweis: im aktuellen Feed nur noch Score 54,8 (Beobachten, Flag „Kurs steigt, OBV fällt“)."
     },
     {
       "ticker": "AAPL",
       "name": "Apple",
       "sector": "Technology",
       "status": "Teilweise",
-      "checks": {"ueber_vwap": false, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": true},
-      "vwap": 350.8,
-      "relatives_volumen": 2.63,
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 350.97,
+      "relatives_volumen": 0.67,
       "einstieg_heute": "limit",
-      "begruendung": "Teilweise (3/4): +0,64 % seit Eröffnung bei 2,63× Volumen, Kurs 350,73 $ aber hauchdünn unter dem VWAP 350,80 $. Live-Score 76,7 (Kauf – hohe Qualität); Limit-Order an 322,05 € (Stop 308,38 €)."
+      "begruendung": "Teilweise (3/4): über VWAP (350,97 $) und Eröffnung, leicht stärker als der S&P 500, aber schwaches Volumen (0,67×). Limit-Order an 323,34 € (Stop 310,24 €); aktueller Feed-Score 68,5 (Kauf – solide)."
+    },
+    {
+      "ticker": "DUK",
+      "name": "Duke Energy",
+      "sector": "Utilities",
+      "status": "Teilweise",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 131.47,
+      "relatives_volumen": 0.78,
+      "einstieg_heute": "limit",
+      "begruendung": "Teilweise (2/4): über Eröffnung und knapp stärker als der S&P 500, aber knapp unter VWAP (131,47 $) und Volumen 0,78×. Limit-Order an 120,87 € (Stop 117,20 €); Positionsgröße nahe 2.500-€-Grenze."
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "sector": "Cybersecurity",
+      "status": "Teilweise",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 394.93,
+      "relatives_volumen": 0.63,
+      "einstieg_heute": "limit",
+      "begruendung": "Teilweise (3/4): über VWAP (394,93 $) und Eröffnung, +0,64 Pkt. stärker als der S&P 500, Volumen nur 0,63×. Weiter weit über SMA20 (Bulltrap-Flag) – nur Limit an SMA20 (317,53 €, Stop 276,05 €), deutlich unter aktuellem Kurs."
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "sector": "Consumer Discretionary",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 263.86,
+      "relatives_volumen": 1.58,
+      "einstieg_heute": "nein",
+      "begruendung": "Nicht bestanden (1/4): unter VWAP (263,86 $) und Eröffnung, −0,91 Pkt. schwächer als der S&P 500 trotz hohem Volumen (1,58×) – Verkaufsdruck im Tagesverlauf. Heute kein Einstieg, bleibt auf der Liste (Feed-Score 85,5)."
     },
     {
       "ticker": "HD",
       "name": "Home Depot",
       "sector": "Consumer Discretionary",
-      "status": "Teilweise",
-      "checks": {"ueber_vwap": true, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": false},
-      "vwap": 355.36,
-      "relatives_volumen": 0.94,
-      "einstieg_heute": "limit",
-      "begruendung": "Teilweise (3/4): +1,29 % seit Eröffnung und über VWAP, aber Volumen nur 0,94× Schnitt. Limit-Order an 328,08 € (Stop 312,41 €)."
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 357.02,
+      "relatives_volumen": 0.59,
+      "einstieg_heute": "nein",
+      "begruendung": "Nicht bestanden (0/4): unter VWAP und Eröffnung, schwächer als der S&P 500, Volumen 0,59×. Zusätzlich im aktuellen Feed harter Ausschluss (Optionsflow bärisch, Score 55,2)."
     },
     {
       "ticker": "RTX",
       "name": "RTX (Raytheon Technologies)",
       "sector": "Defense/Industrials",
       "status": "Teilweise",
-      "checks": {"ueber_vwap": true, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": false},
-      "vwap": 199.59,
-      "relatives_volumen": 0.84,
-      "einstieg_heute": "limit",
-      "begruendung": "Teilweise (3/4): +0,56 % seit Eröffnung, über VWAP, aber Volumen nur 0,84× Schnitt. Limit an 183,23 € (Stop 175,18 €); Live-Score allerdings auf 62,7 (Beobachten) gefallen."
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks",
-      "sector": "Cybersecurity",
-      "status": "Bestanden",
-      "checks": {"ueber_vwap": true, "ueber_eroeffnung": true, "staerker_als_sp500": true, "volumen_ueber_schnitt": true},
-      "vwap": 395.9,
-      "relatives_volumen": 1.22,
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 203.34,
+      "relatives_volumen": 0.95,
       "einstieg_heute": "nein",
-      "begruendung": "Hold-Test bestanden (4/4, +2,54 % seit Eröffnung), aber P4-Stufe Überdehnt: 16,84 % über der SMA20, RSI über 72. Kein Einstieg heute, nur Limit an der SMA20 (315,25 €) bei einem Rücksetzer."
+      "begruendung": "Hold-Test teilweise (2/4: über Eröffnung, stärker als S&P 500; unter VWAP 203,34 $, Volumen 0,95×) – nach Regel wäre „limit“ möglich. Der aktuelle Feed meldet aber einen harten Ausschluss (Optionsflow bärisch, Score 49,0), daher heute kein Einstieg."
     },
     {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Payments",
-      "status": "Nicht bestanden",
-      "checks": {"ueber_vwap": false, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": false},
-      "vwap": 663.33,
-      "relatives_volumen": 0.89,
-      "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (0/4): −1,08 % seit Eröffnung, 1,52 Pkt. schwächer als der S&P 500, unter VWAP, Volumen 0,89×. Heute kein Einstieg, bleibt auf der Liste (Live-Score 77,1)."
-    },
-    {
-      "ticker": "DUK",
-      "name": "Duke Energy",
+      "ticker": "NEE",
+      "name": "NextEra Energy",
       "sector": "Utilities",
-      "status": "Nicht bestanden",
-      "checks": {"ueber_vwap": false, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": true},
-      "vwap": 130.42,
-      "relatives_volumen": 1.22,
+      "status": "Bestanden",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 87.14,
+      "relatives_volumen": 1.48,
       "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (1/4): −0,22 % seit Eröffnung, knapp unter VWAP, schwächer als der S&P 500 – nur das Volumen (1,22×) passt. Heute kein Einstieg, bleibt auf der Liste (Live-Score 79,0)."
-    },
-    {
-      "ticker": "TRV",
-      "name": "Travelers",
-      "sector": "Insurance",
-      "status": "Nicht bestanden",
-      "checks": {"ueber_vwap": false, "ueber_eroeffnung": false, "staerker_als_sp500": false, "volumen_ueber_schnitt": true},
-      "vwap": 402.24,
-      "relatives_volumen": 1.58,
-      "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (1/4): −0,51 % seit Eröffnung bei erhöhtem Volumen (1,58×) – Abgaben mit Volumen. Zusätzlich im Live-Feed jetzt ausgeschlossen (Optionsflow bärisch)."
+      "begruendung": "Hold-Test bestanden (4/4, +1,13 Pkt. vs. S&P 500, Volumen 1,48×), P4-Stufe aber nur „Beobachten“ (Trendkontext rot, Feed-Score 60,6) – daher kein Einstieg, unabhängig vom Hold-Test."
     }
   ]
 }
