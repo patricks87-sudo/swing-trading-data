@@ -1,17 +1,106 @@
 {
-  "generated_at_utc": "2026-12-03T16:55:00Z",
+  "generated_at_utc": "2026-12-04T14:05:57Z",
   "status": "RISK-ON",
-  "begruendung": "4 von 5 Regime-Kriterien erfüllt: Nasdaq 2,09 % über der SMA20, VIX 18,76 (unter 20), 52 % der Watchlist über SMA50 und 76 % im 5-Tage-Plus; nur der S&P 500 liegt noch 2,1 % unter der SMA50. US-10J-Rendite 5,09 % (nur Info). Führend sind Cybersecurity, Industrials/Infrastructure, Defense, Consumer Discretionary und Transportation; Software/Cloud und MedTech schwach. Heute ein Limit-Kauf (UPS), die übrigen Kandidaten nur beobachten.",
-  "kurzbegruendung": "RISK-ON (4/5): Nasdaq über SMA20, VIX 18,76; S&P 500 noch unter SMA50. Heute nur UPS per Limit an der SMA20.",
+  "begruendung": "RISK-ON mit 4 von 5 Kriterien: Nasdaq 1,93 % über SMA20, VIX 19,41 (unter 20), 50 % der Watchlist über SMA50, 78 % im 5-Tage-Plus; nicht erfüllt: S&P 500 2,05 % unter SMA50. US-10J-Rendite 5,03 % (nur Info). Rotation stark in Cybersecurity, Infrastruktur, Rüstung und Transport; Software/Cloud, MedTech und Fintech schwach. Rohstoffe: Ampel ROT, keine Rotation in Edelmetalle. Kauf-Setups: Duke Energy (hohe Qualität), Union Pacific und UPS (solide).",
+  "kurzbegruendung": "RISK-ON (4/5): VIX 19,4, Nasdaq über SMA20; S&P 500 noch unter SMA50. Cybersecurity führt, aber überdehnt.",
   "sektor_rotation": [
-    {"sektor": "Cybersecurity", "trend": "positiv", "kommentar": "Rang 1 nach NSA-Aufruf zu quantensicherer Verschlüsselung, Werte aber stark überdehnt – nur Rücksetzer kaufen.", "kandidaten": [{"name": "Palo Alto Networks", "empfehlung": "Beobachten"}, {"name": "Fortinet", "empfehlung": "Beobachten"}, {"name": "CrowdStrike", "empfehlung": "Beobachten"}, {"name": "Zscaler", "empfehlung": "Kein Einstieg"}]},
-    {"sektor": "Defense/Industrials", "trend": "positiv", "kommentar": "RTX live wieder „Kauf – solide“ mit bullischem Optionsflow, Trendkontext rot – nur Limit an der SMA20 an einem späteren Tag.", "kandidaten": [{"name": "RTX (Raytheon Technologies)", "empfehlung": "Beobachten"}]},
-    {"sektor": "Consumer Discretionary", "trend": "positiv", "kommentar": "Amazon live „Kauf – solide“ (71,4), heute aber nicht im P4; Home Depot im Hold-Test durchgefallen.", "kandidaten": [{"name": "Amazon", "empfehlung": "Beobachten"}, {"name": "Home Depot", "empfehlung": "Beobachten"}]},
-    {"sektor": "Transportation", "trend": "positiv", "kommentar": "UPS als einziger Kauf des Tages per Limit an der SMA20; Union Pacific mit höchstem Live-Score als Kandidat für morgen.", "kandidaten": [{"name": "UPS (United Parcel Service)", "empfehlung": "Kauf"}, {"name": "Union Pacific", "empfehlung": "Beobachten"}]},
-    {"sektor": "Utilities", "trend": "neutral", "kommentar": "Duke Energy und NextEra Energy fallen im Hold-Test durch (unter VWAP).", "kandidaten": [{"name": "Duke Energy", "empfehlung": "Beobachten"}, {"name": "NextEra Energy", "empfehlung": "Beobachten"}]},
-    {"sektor": "Payments", "trend": "neutral", "kommentar": "Mastercard live auf 58,2 gefallen (Kapitalfluss rot), Visa wegen bärischem Optionsflow ausgeschlossen.", "kandidaten": [{"name": "Mastercard", "empfehlung": "Beobachten"}, {"name": "Visa", "empfehlung": "Kein Einstieg"}]},
-    {"sektor": "Energy", "trend": "neutral", "kommentar": "Chevron live mit bärischem Optionsflow und unter der SMA50 – ausgeschlossen.", "kandidaten": [{"name": "Chevron", "empfehlung": "Kein Einstieg"}]},
-    {"sektor": "Insurance", "trend": "neutral", "kommentar": "Sektor auf Rang 14; Travelers live nur noch Beobachten, Progressive ohne Setup.", "kandidaten": [{"name": "Travelers", "empfehlung": "Beobachten"}, {"name": "Progressive", "empfehlung": "Kein Einstieg"}]},
-    {"sektor": "Software/Cloud", "trend": "negativ", "kommentar": "Schwächster Sektor (Rang 18); Oracle nur als Bestandsposition im Depot.", "kandidaten": [{"name": "Oracle", "empfehlung": "Halten"}]}
+    {
+      "sektor": "Cybersecurity",
+      "trend": "positiv",
+      "kommentar": "Stärkster Sektor (Rang 1): +28,1 % in 5 Tagen, 20 Tage +30,5 Pkt. vor dem S&P 500 nach NSA-Aufruf zu quantensicherer Verschlüsselung – Titel aber überdehnt, Einstieg nur am Rücksetzer.",
+      "kandidaten": [
+        {"name": "Palo Alto Networks", "empfehlung": "Beobachten"},
+        {"name": "Fortinet", "empfehlung": "Beobachten"},
+        {"name": "CrowdStrike", "empfehlung": "Beobachten"},
+        {"name": "Zscaler", "empfehlung": "Kein Einstieg"}
+      ]
+    },
+    {
+      "sektor": "Industrials/Infrastructure",
+      "trend": "positiv",
+      "kommentar": "Rang 2, +15,1 % in 5 Tagen; einziger Titel United Rentals wegen geringen Volumens ausgeschlossen.",
+      "kandidaten": [
+        {"name": "United Rentals", "empfehlung": "Kein Einstieg"}
+      ]
+    },
+    {
+      "sektor": "Defense",
+      "trend": "positiv",
+      "kommentar": "Rang 3, positiv; Trendkontext der Einzeltitel schwach.",
+      "kandidaten": [
+        {"name": "Lockheed Martin", "empfehlung": "Beobachten"},
+        {"name": "Northrop Grumman", "empfehlung": "Kein Einstieg"},
+        {"name": "General Dynamics", "empfehlung": "Kein Einstieg"}
+      ]
+    },
+    {
+      "sektor": "Defense/Industrials",
+      "trend": "positiv",
+      "kommentar": "Rang 4, positiv.",
+      "kandidaten": [
+        {"name": "RTX (Raytheon Technologies)", "empfehlung": "Beobachten"}
+      ]
+    },
+    {
+      "sektor": "Consumer Discretionary",
+      "trend": "positiv",
+      "kommentar": "Rang 5, positiv; Amazon wegen bärischem Optionsflow ausgeschlossen.",
+      "kandidaten": [
+        {"name": "Amazon", "empfehlung": "Kein Einstieg"}
+      ]
+    },
+    {
+      "sektor": "Transportation",
+      "trend": "positiv",
+      "kommentar": "Rang 7, positiv; Union Pacific mit sauberem Setup am Kurs, UPS per Limit an der SMA20.",
+      "kandidaten": [
+        {"name": "Union Pacific", "empfehlung": "Kauf"},
+        {"name": "UPS (United Parcel Service)", "empfehlung": "Kauf"}
+      ]
+    },
+    {
+      "sektor": "Semiconductors/AI",
+      "trend": "neutral",
+      "kommentar": "Rang 8, neutral: 5 Tage +10,7 %, 20 Tage aber −2,2 Pkt. hinter dem S&P 500; keine Kandidaten.",
+      "kandidaten": [
+        {"name": "Broadcom", "empfehlung": "Kein Einstieg"}
+      ]
+    },
+    {
+      "sektor": "Utilities",
+      "trend": "neutral",
+      "kommentar": "Rang 9, neutral; Duke Energy mit dem besten sauberen Setup des Tages.",
+      "kandidaten": [
+        {"name": "Duke Energy", "empfehlung": "Kauf"}
+      ]
+    },
+    {
+      "sektor": "Payments",
+      "trend": "neutral",
+      "kommentar": "Rang 10, neutral; Kapitalfluss schwach.",
+      "kandidaten": [
+        {"name": "Mastercard", "empfehlung": "Beobachten"}
+      ]
+    },
+    {
+      "sektor": "Materials",
+      "trend": "neutral",
+      "kommentar": "Rang 13, neutral.",
+      "kandidaten": [
+        {"name": "Linde", "empfehlung": "Beobachten"}
+      ]
+    },
+    {
+      "sektor": "Software/Cloud",
+      "trend": "negativ",
+      "kommentar": "Rang 18, negativ.",
+      "kandidaten": []
+    },
+    {
+      "sektor": "Fintech/Brokerage",
+      "trend": "negativ",
+      "kommentar": "Schwächster Sektor (Rang 19), negativ: 20 Tage −22,4 Pkt. hinter dem S&P 500.",
+      "kandidaten": []
+    }
   ]
 }
