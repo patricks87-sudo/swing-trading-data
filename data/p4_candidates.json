@@ -1,172 +1,363 @@
 {
-  "generated_at_utc": "2026-12-03T14:01:19Z",
-  "run_date": "2026-12-03",
-  "regime": "NEUTRAL",
+  "generated_at_utc": "2026-12-04T14:05:57Z",
+  "run_date": "2026-12-04",
+  "regime": "RISK-ON",
   "candidates": [
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "sector": "Cybersecurity",
+      "score": 78.9,
+      "feed_score": 79.9,
+      "score_korrektur": -1,
+      "stufe": "Überdehnt – auf Rücksetzer warten",
+      "ampel": {
+        "kapitalfluss": "gruen",
+        "trendkontext": "gruen",
+        "optionsflow": "gruen"
+      },
+      "levels": {
+        "einstieg_eur": 324.92,
+        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
+        "stop_eur": 275.93,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 1,
+        "kapitalbedarf_eur": 325.0,
+        "risiko_eur": 49.0
+      },
+      "news": {
+        "positiv": 1,
+        "negativ": 2,
+        "wichtigste": "Cybersecurity-Aktien springen nach NSA-Aufruf zum sofortigen Umstieg auf quantensichere Verschlüsselung – Palo Alto Networks steigt um bis zu rund 10 % über das bisherige 52-Wochen-Hoch"
+      },
+      "bulltrap_flags": [
+        "Abstand SMA20 > 8 %",
+        "Abstand SMA50 > 15 %",
+        "RSI14 > 72",
+        "Anstieg > 15 % in 5 Tagen"
+      ],
+      "earnings": "2027-02-16",
+      "begruendung": "Stärkster Wert der Watchlist mit Bestnoten bei Kapitalfluss, relativer Stärke, Trend, Sektor und Optionsflow, nach +29,7 % in 5 Tagen (NSA-Aufruf zu quantensicherer Verschlüsselung) aber mit vier Bulltrap-Flags (RSI 82,2) klar überdehnt. Einstieg nur per Limit am Rücksetzer zur SMA20 bei 324,92 €. Die News-Korrektur von −1 (zwei kleinere negative Meldungen: Insider-Verkäufe, angekündigte Leerverkaufswette von Michael Burry) ist übernommen."
+    },
     {
       "ticker": "DUK",
       "name": "Duke Energy",
       "sector": "Utilities",
-      "score": 78.9,
-      "feed_score": 78.9,
+      "score": 76.4,
+      "feed_score": 76.4,
       "score_korrektur": 0,
       "stufe": "Kauf – hohe Qualität",
-      "ampel": {"kapitalfluss": "gelb", "trendkontext": "gruen", "optionsflow": "gelb"},
-      "levels": {"einstieg_eur": 121.07, "einstieg_typ": "am aktuellen Kurs", "stop_eur": 117.4, "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs", "stueck": 20, "kapitalbedarf_eur": 2421.0, "risiko_eur": 73.0},
-      "news": {"positiv": 0, "negativ": 0, "wichtigste": "Truist Securities bestätigt „Buy“ für Duke Energy und hebt das Kursziel auf 142 US-Dollar an"},
+      "ampel": {
+        "kapitalfluss": "gelb",
+        "trendkontext": "gruen",
+        "optionsflow": "gelb"
+      },
+      "levels": {
+        "einstieg_eur": 121.37,
+        "einstieg_typ": "am aktuellen Kurs",
+        "stop_eur": 117.69,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 20,
+        "kapitalbedarf_eur": 2427.0,
+        "risiko_eur": 74.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": "Truist Securities bestätigt „Buy“ für Duke Energy und hebt das Kursziel auf 142 US-Dollar an"
+      },
       "bulltrap_flags": [],
       "earnings": "2027-02-09",
-      "begruendung": "Bester Score des Tages: Trendkontext, Setup und CRV jeweils 100, Kurs nur 1,1 % über SMA20, engster Stop der Liste (3,0 %). Schwächer sind relative Stärke (57) und neutraler Optionsflow (50); Volumen unterdurchschnittlich (0,81×). Positive Analystenstimmen (Truist, Morgan Stanley) sind älter als 3 Tage – keine Korrektur. Einstieg am aktuellen Kurs, Kapitalbedarf nahe der 2.500-€-Grenze."
+      "begruendung": "Sauberes Setup ohne Bulltrap-Flags knapp über der SMA20 mit intaktem Aufwärtstrend und gutem CRV – Einstieg am aktuellen Kurs möglich. Schwächen sind die nur durchschnittliche relative Stärke und der neutrale Optionsflow. Versorger gilt als defensiver Sektor (Rang 9, neutral); Analysten haben zuletzt Kursziele angehoben."
+    },
+    {
+      "ticker": "UNP",
+      "name": "Union Pacific",
+      "sector": "Transportation",
+      "score": 74.6,
+      "feed_score": 74.6,
+      "score_korrektur": 0,
+      "stufe": "Kauf – solide",
+      "ampel": {
+        "kapitalfluss": "gelb",
+        "trendkontext": "gruen",
+        "optionsflow": "gelb"
+      },
+      "levels": {
+        "einstieg_eur": 279.01,
+        "einstieg_typ": "am aktuellen Kurs",
+        "stop_eur": 266.83,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 6,
+        "kapitalbedarf_eur": 1674.0,
+        "risiko_eur": 73.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": "Union Pacific auf der Goldman-Sachs-Industriekonferenz: Volumen im laufenden Quartal rund 10 % über Vorjahr, Fusion mit Norfolk Southern im Mittelpunkt – Justiz- und Verkehrsministerium beantragen Fristverlängerung für erste Stellungnahmen bis 15. Januar"
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-01-26",
+      "begruendung": "Aufwärtstrend intakt, Kurs nahe SMA20 (RSI 47,6) – Einstieg am aktuellen Kurs mit gutem CRV. Schwächster Baustein ist die relative Stärke, der Optionsflow ist neutral. Transportsektor im positiven Trend; die Fusion mit Norfolk Southern bleibt ein Thema."
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "sector": "Cybersecurity",
+      "score": 69.7,
+      "feed_score": 69.7,
+      "score_korrektur": 0,
+      "stufe": "Überdehnt – auf Rücksetzer warten",
+      "ampel": {
+        "kapitalfluss": "gruen",
+        "trendkontext": "gelb",
+        "optionsflow": "gruen"
+      },
+      "levels": {
+        "einstieg_eur": 122.35,
+        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
+        "stop_eur": 107.98,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 5,
+        "kapitalbedarf_eur": 612.0,
+        "risiko_eur": 72.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": ""
+      },
+      "bulltrap_flags": [
+        "Abstand SMA20 > 8 %",
+        "RSI14 > 72",
+        "Anstieg > 15 % in 5 Tagen"
+      ],
+      "earnings": "2027-02-04",
+      "begruendung": "Starker Kapitalfluss und Optionsflow, Sektor Cybersecurity auf Rang 1, nach +22,0 % in 5 Tagen aber mit drei Bulltrap-Flags überdehnt (RSI 78,2). Trendkontext nur mittel. Einstieg nur per Limit an der SMA20 bei 122,35 €."
     },
     {
       "ticker": "UPS",
       "name": "UPS (United Parcel Service)",
       "sector": "Transportation",
-      "score": 78.4,
-      "feed_score": 78.4,
+      "score": 67.6,
+      "feed_score": 67.6,
       "score_korrektur": 0,
-      "stufe": "Kauf – hohe Qualität",
-      "ampel": {"kapitalfluss": "gruen", "trendkontext": "gelb", "optionsflow": "gruen"},
-      "levels": {"einstieg_eur": 102.78, "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)", "stop_eur": 97.9, "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs", "stueck": 15, "kapitalbedarf_eur": 1542.0, "risiko_eur": 73.0},
-      "news": {"positiv": 0, "negativ": 0, "wichtigste": ""},
+      "stufe": "Kauf – solide",
+      "ampel": {
+        "kapitalfluss": "gelb",
+        "trendkontext": "gelb",
+        "optionsflow": "gruen"
+      },
+      "levels": {
+        "einstieg_eur": 103.22,
+        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
+        "stop_eur": 98.41,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 15,
+        "kapitalbedarf_eur": 1548.0,
+        "risiko_eur": 72.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": ""
+      },
       "bulltrap_flags": [],
       "earnings": "2027-01-26",
-      "begruendung": "Relative Stärke (95), Kapitalfluss (94) und Optionsflow (100) sehr stark, Sektor Transportation auf Rang 3. Kurs aber 5,6 % über SMA20 (5 Tage +6,3 %), daher nur Limit an der SMA20 (102,78 €); CRV am aktuellen Kurs schwach, Trendkontext nur 50. Keine News-Signale, eigene Suche ohne relevante Negativmeldung."
+      "begruendung": "Hohe relative Stärke und bullischer Optionsflow, Kurs aber gut 6 % über der SMA20 – daher Limit an der SMA20 statt Kauf zum Kurs. Trendkontext nur mittel, CRV am aktuellen Kurs schwach. Keine Bulltrap-Flags, keine aktuellen negativen Meldungen."
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "sector": "Cybersecurity",
+      "score": 66.0,
+      "feed_score": 66.0,
+      "score_korrektur": 0,
+      "stufe": "Überdehnt – auf Rücksetzer warten",
+      "ampel": {
+        "kapitalfluss": "gruen",
+        "trendkontext": "gruen",
+        "optionsflow": "gruen"
+      },
+      "levels": {
+        "einstieg_eur": 210.31,
+        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
+        "stop_eur": 178.35,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 2,
+        "kapitalbedarf_eur": 421.0,
+        "risiko_eur": 64.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": "CrowdStrike übernimmt Zscaler offiziell in einem reinen Aktientausch für rund 43,9 Milliarden US-Dollar: 1,135 CrowdStrike-Aktien je Zscaler-Aktie (rund 260,41 US-Dollar, etwa 34 % Aufschlag); CrowdStrike-Aktionäre halten danach rund 84,1 %, Abschluss in der zweiten Hälfte des Geschäftsjahres 2028 erwartet"
+      },
+      "bulltrap_flags": [
+        "Abstand SMA20 > 8 %",
+        "Anstieg > 15 % in 5 Tagen"
+      ],
+      "earnings": "2027-03-02",
+      "begruendung": "Cybersecurity-Spitzenreiter im positiven Sektor mit bullischem Optionsflow, nach +29,8 % in 5 Tagen jedoch mit zwei Bulltrap-Flags überdehnt. Die Zscaler-Übernahme (Aktientausch) und starke Quartalszahlen vom 23.11. liegen außerhalb des 3-Tage-Fensters der News-Korrektur. Einstieg nur per Limit an der SMA20 bei 210,31 €."
+    },
+    {
+      "ticker": "LMT",
+      "name": "Lockheed Martin",
+      "sector": "Defense",
+      "score": 64.8,
+      "feed_score": 64.8,
+      "score_korrektur": 0,
+      "stufe": "Beobachten",
+      "ampel": {
+        "kapitalfluss": "gruen",
+        "trendkontext": "rot",
+        "optionsflow": "gruen"
+      },
+      "levels": {
+        "einstieg_eur": 546.73,
+        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
+        "stop_eur": 518.92,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 2,
+        "kapitalbedarf_eur": 1093.0,
+        "risiko_eur": 56.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": ""
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-01-26",
+      "begruendung": "Starker Kapitalfluss und bullischer Optionsflow im Rüstungssektor (Rang 3), aber Trendkontext schwach (Ampel rot). Kurs gut 4 % über der SMA20, daher Limit an der SMA20. Nur Beobachten."
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX (Raytheon Technologies)",
+      "sector": "Defense/Industrials",
+      "score": 62.3,
+      "feed_score": 62.3,
+      "score_korrektur": 0,
+      "stufe": "Beobachten",
+      "ampel": {
+        "kapitalfluss": "gelb",
+        "trendkontext": "rot",
+        "optionsflow": "gelb"
+      },
+      "levels": {
+        "einstieg_eur": 182.19,
+        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
+        "stop_eur": 174.39,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 9,
+        "kapitalbedarf_eur": 1640.0,
+        "risiko_eur": 70.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": ""
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-01-26",
+      "begruendung": "Hohe relative Stärke im positiven Sektor Defense/Industrials, aber Trendkontext schwach (Ampel rot) und Optionsflow neutral. Kurs gut 4 % über der SMA20, daher Limit an der SMA20. Nur Beobachten."
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde",
+      "sector": "Materials",
+      "score": 59.3,
+      "feed_score": 59.3,
+      "score_korrektur": 0,
+      "stufe": "Beobachten",
+      "ampel": {
+        "kapitalfluss": "rot",
+        "trendkontext": "gruen",
+        "optionsflow": "gelb"
+      },
+      "levels": {
+        "einstieg_eur": 488.0,
+        "einstieg_typ": "am aktuellen Kurs",
+        "stop_eur": 470.1,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 4,
+        "kapitalbedarf_eur": 1952.0,
+        "risiko_eur": 72.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": ""
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-02-04",
+      "begruendung": "Aufwärtstrend intakt und Kurs nahe SMA20 mit gutem CRV, aber Kapitalfluss sehr schwach (Ampel rot) und Sektor Materials nur auf Rang 13. Nur Beobachten."
     },
     {
       "ticker": "MA",
       "name": "Mastercard",
       "sector": "Payments",
-      "score": 78.0,
-      "feed_score": 77.0,
+      "score": 59.0,
+      "feed_score": 58.0,
       "score_korrektur": 1,
-      "stufe": "Kauf – hohe Qualität",
-      "ampel": {"kapitalfluss": "gelb", "trendkontext": "gruen", "optionsflow": "gelb"},
-      "levels": {"einstieg_eur": 619.76, "einstieg_typ": "am aktuellen Kurs", "stop_eur": 594.84, "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs", "stueck": 3, "kapitalbedarf_eur": 1859.0, "risiko_eur": 75.0},
-      "news": {"positiv": 1, "negativ": 0, "wichtigste": "Mastercard erhöht die Quartalsdividende um 15 % auf 1 US-Dollar je Aktie und beschließt ein neues Aktienrückkaufprogramm über 16 Milliarden US-Dollar"},
+      "stufe": "Beobachten",
+      "ampel": {
+        "kapitalfluss": "rot",
+        "trendkontext": "gruen",
+        "optionsflow": "gelb"
+      },
+      "levels": {
+        "einstieg_eur": 616.15,
+        "einstieg_typ": "am aktuellen Kurs",
+        "stop_eur": 591.23,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 3,
+        "kapitalbedarf_eur": 1848.0,
+        "risiko_eur": 75.0
+      },
+      "news": {
+        "positiv": 1,
+        "negativ": 0,
+        "wichtigste": "Mastercard erhöht die Quartalsdividende um 15 % auf 1 US-Dollar je Aktie und beschließt ein neues Aktienrückkaufprogramm über 16 Milliarden US-Dollar"
+      },
       "bulltrap_flags": [],
       "earnings": "2027-01-28",
-      "begruendung": "Trendkontext, Setup und CRV voll erfüllt, Sektor Payments auf Rang 4 mit positivem Trend, Kurs 2,8 % über SMA20 – Einstieg am aktuellen Kurs. Schwach ist der Kapitalfluss (47, OBV 20 Tage leicht fallend), Optionsflow neutral. News-Korrektur +1 (Dividendenerhöhung um 15 % und Rückkaufprogramm über 16 Mrd. US-Dollar); Hinweis auf höhere Wechselkursbelastung im 4. Quartal neutral."
-    },
-    {
-      "ticker": "HD",
-      "name": "Home Depot",
-      "sector": "Consumer Discretionary",
-      "score": 72.0,
-      "feed_score": 72.0,
-      "score_korrektur": 0,
-      "stufe": "Kauf – solide",
-      "ampel": {"kapitalfluss": "gelb", "trendkontext": "gelb", "optionsflow": "gruen"},
-      "levels": {"einstieg_eur": 328.54, "einstieg_typ": "am aktuellen Kurs", "stop_eur": 312.21, "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs", "stueck": 4, "kapitalbedarf_eur": 1314.0, "risiko_eur": 65.0},
-      "news": {"positiv": 0, "negativ": 0, "wichtigste": ""},
-      "bulltrap_flags": [],
-      "earnings": "2027-02-23",
-      "begruendung": "Optionsflow (100), Setup und CRV voll, Sektor Consumer Discretionary auf Rang 2; Kurs 1,9 % über SMA20, Einstieg am aktuellen Kurs. Schwach: Kapitalfluss (40, OBV 20 Tage fallend, Volumen 0,66×) und Trendkontext (50). Keine News-Signale, eigene Suche ohne relevante Negativmeldung."
-    },
-    {
-      "ticker": "CVX",
-      "name": "Chevron",
-      "sector": "Energy",
-      "score": 70.4,
-      "feed_score": 70.4,
-      "score_korrektur": 0,
-      "stufe": "Kauf – solide",
-      "ampel": {"kapitalfluss": "gelb", "trendkontext": "gruen", "optionsflow": "gelb"},
-      "levels": {"einstieg_eur": 198.85, "einstieg_typ": "am aktuellen Kurs", "stop_eur": 190.49, "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs", "stueck": 8, "kapitalbedarf_eur": 1591.0, "risiko_eur": 67.0},
-      "news": {"positiv": 0, "negativ": 0, "wichtigste": ""},
-      "bulltrap_flags": [],
-      "earnings": "2027-01-29",
-      "begruendung": "Neu in der Kauf-Stufe: Kapitalfluss (85), Trendkontext, Setup und CRV stark, Kurs 1,6 % über SMA20 – Einstieg am aktuellen Kurs. Schwach ist der Sektor Energy (Rang 15, Teilscore 22), relative Stärke nur mittel (50), Optionsflow neutral. Keine News-Signale, eigene Suche ohne relevante Negativmeldung."
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks",
-      "sector": "Cybersecurity",
-      "score": 68.7,
-      "feed_score": 70.7,
-      "score_korrektur": -2,
-      "stufe": "Kauf – solide",
-      "ampel": {"kapitalfluss": "gelb", "trendkontext": "gruen", "optionsflow": "gelb"},
-      "levels": {"einstieg_eur": 318.96, "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)", "stop_eur": 276.67, "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs", "stueck": 1, "kapitalbedarf_eur": 319.0, "risiko_eur": 42.0},
-      "news": {"positiv": 0, "negativ": 2, "wichtigste": "Insider-Verkäufe bei Palo Alto Networks: Verwaltungsrat James Goetz verkauft 47.500 Aktien für rund 19,3 Millionen US-Dollar und meldet den Verkauf weiterer 47.500 Aktien an; zusätzlich kleiner Verkauf des Chefbuchhalters"},
-      "bulltrap_flags": ["Abstand SMA20 > 8 %"],
-      "earnings": "2027-02-16",
-      "begruendung": "Stärkster Sektor (Cybersecurity, Rang 1), relative Stärke 95, Trendkontext 100, Kapitalfluss 80. Kurs aber 17,0 % über SMA20 (RSI 70,5, Bulltrap-Flag), Setup-Teilscore nur 5 – daher nur Limit an der SMA20 (318,96 €) mit weitem Stop (13,3 %), 1 Stück. News-Korrektur −2 (Insider-Verkäufe im Verwaltungsrat, angekündigte Leerverkaufswette von Michael Burry)."
-    },
-    {
-      "ticker": "TRV",
-      "name": "Travelers",
-      "sector": "Insurance",
-      "score": 67.5,
-      "feed_score": 67.5,
-      "score_korrektur": 0,
-      "stufe": "Kauf – solide",
-      "ampel": {"kapitalfluss": "rot", "trendkontext": "gruen", "optionsflow": "gruen"},
-      "levels": {"einstieg_eur": 376.21, "einstieg_typ": "am aktuellen Kurs", "stop_eur": 361.99, "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs", "stueck": 5, "kapitalbedarf_eur": 1881.0, "risiko_eur": 71.0},
-      "news": {"positiv": 0, "negativ": 0, "wichtigste": ""},
-      "bulltrap_flags": [],
-      "earnings": "2027-01-20",
-      "begruendung": "Optionsflow jetzt bullisch (Vortag noch bärisch ausgeschlossen), Trendkontext, Setup und CRV voll, Kurs 1,9 % über SMA20. Kapitalfluss-Ampel rot (Teilscore 9, OBV 5 und 20 Tage fallend) ist die klare Schwäche, Sektor Insurance nur Rang 10. Keine News-Signale; keine eigene Suche (Kontingent ausgeschöpft)."
-    },
-    {
-      "ticker": "NEE",
-      "name": "NextEra Energy",
-      "sector": "Utilities",
-      "score": 66.0,
-      "feed_score": 66.0,
-      "score_korrektur": 0,
-      "stufe": "Kauf – solide",
-      "ampel": {"kapitalfluss": "gruen", "trendkontext": "rot", "optionsflow": "gruen"},
-      "levels": {"einstieg_eur": 80.65, "einstieg_typ": "am aktuellen Kurs", "stop_eur": 77.88, "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs", "stueck": 27, "kapitalbedarf_eur": 2177.0, "risiko_eur": 75.0},
-      "news": {"positiv": 0, "negativ": 0, "wichtigste": "Morgan Stanley hebt das Kursziel für NextEra Energy von 110 auf 117 US-Dollar an und bestätigt „Overweight“"},
-      "bulltrap_flags": [],
-      "earnings": "2027-01-27",
-      "begruendung": "Optionsflow, Setup und CRV voll, Kapitalfluss-Ampel grün, Volumen 1,11×, Kurs 2,2 % über SMA20 – rückt knapp in „Kauf – solide“. Trendkontext rot (Teilscore 0) bleibt die Hauptschwäche. Übernahme von Dominion Energy (NextEra als Käufer) läuft, SCC-Entscheidung bis 11.01.2027 – kein Ausschlussgrund. Zweiter Utilities-Wert neben Duke Energy (max. 2 je Sektor)."
-    },
-    {
-      "ticker": "PGR",
-      "name": "Progressive",
-      "sector": "Insurance",
-      "score": 65.4,
-      "feed_score": 65.4,
-      "score_korrektur": 0,
-      "stufe": "Kauf – solide",
-      "ampel": {"kapitalfluss": "rot", "trendkontext": "gruen", "optionsflow": "gelb"},
-      "levels": {"einstieg_eur": 211.48, "einstieg_typ": "am aktuellen Kurs", "stop_eur": 201.83, "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs", "stueck": 7, "kapitalbedarf_eur": 1480.0, "risiko_eur": 68.0},
-      "news": {"positiv": 0, "negativ": 0, "wichtigste": ""},
-      "bulltrap_flags": [],
-      "earnings": "2027-01-27",
-      "begruendung": "Optionsflow nicht mehr bärisch, Trendkontext, Setup und CRV voll; Kurs 1,4 % unter SMA20 (Rücksetzer, RSI 44,9). Schwach: relative Stärke (38) und Kapitalfluss-Ampel rot, 5 Tage −2,7 %. Knapp in der Stufe „Kauf – solide“ (65,4). Keine News-Signale; keine eigene Suche (Kontingent ausgeschöpft)."
-    },
-    {
-      "ticker": "V",
-      "name": "Visa",
-      "sector": "Payments",
-      "score": 63.5,
-      "feed_score": 63.5,
-      "score_korrektur": 0,
-      "stufe": "Beobachten",
-      "ampel": {"kapitalfluss": "rot", "trendkontext": "gruen", "optionsflow": "gelb"},
-      "levels": {"einstieg_eur": 399.33, "einstieg_typ": "am aktuellen Kurs", "stop_eur": 383.3, "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs", "stueck": 4, "kapitalbedarf_eur": 1597.0, "risiko_eur": 64.0},
-      "news": {"positiv": 0, "negativ": 0, "wichtigste": "Cyberangriff auf einen externen Dienstleister im Asien-Pazifik-Raum: Visa, Mastercard und JPMorgan melden abgegriffene Kundendaten, Zahlungsdaten laut Visa nicht betroffen – Visa-Aktie schließt rund 3,5 % tiefer"},
-      "bulltrap_flags": ["Kurs steigt, OBV fällt"],
-      "earnings": "2027-01-26",
-      "begruendung": "Optionsflow nicht mehr bärisch, Trendkontext 100, Sektor Payments stark (83), Kurs 2,8 % über SMA20. Kapitalfluss praktisch null (Teilscore 2, OBV fällt bei steigendem Kurs – Bulltrap-Flag). Cyberangriff bei einem Dienstleister (19.11.) ohne aktuelle Score-Wirkung. Nur Beobachten."
+      "begruendung": "Trend intakt, Kurs nahe SMA20, gutes CRV; Kapitalfluss jedoch sehr schwach (Ampel rot). Positive Meldung (Dividende +15 %, Rückkauf 16 Mrd. US-Dollar) bringt +1 als News-Korrektur. Nur Beobachten."
     }
   ],
   "ausgeschlossen": [
-    {"name": "Union Pacific", "grund": "Optionsflow bärisch (Feed-Score 77,8)"},
-    {"name": "Zscaler", "grund": "Übernahme durch CrowdStrike (Aktientausch, angekündigt 23.11.2026) – harter News-Ausschluss (Feed-Score 77,3)"},
-    {"name": "Amazon", "grund": "Optionsflow bärisch (Feed-Score 67,2)"},
-    {"name": "Broadcom", "grund": "Earnings am 09.12.2026 (in 4 Handelstagen) (Feed-Score 58,6)"},
-    {"name": "Apple", "grund": "Optionsflow bärisch (Feed-Score 58,1)"},
-    {"name": "Thermo Fisher Scientific", "grund": "Optionsflow bärisch (Feed-Score 53,1)"},
-    {"name": "RTX (Raytheon Technologies)", "grund": "Optionsflow bärisch (Feed-Score 50,7)"},
-    {"name": "United Rentals", "grund": "Optionsflow bärisch; Ø-Volumen unter 1 Mio. Aktien (Feed-Score 48,1)"},
-    {"name": "General Dynamics", "grund": "Optionsflow bärisch (Feed-Score 47,5)"},
-    {"name": "Northrop Grumman", "grund": "Ø-Volumen unter 1 Mio. Aktien (Feed-Score 39,4)"},
-    {"name": "Freeport-McMoRan", "grund": "Optionsflow bärisch (Feed-Score 28,0)"},
-    {"name": "Adobe", "grund": "Earnings am 09.12.2026 (in 4 Handelstagen); Optionsflow bärisch (Feed-Score 11,0)"},
-    {"name": "Oracle", "grund": "Optionsflow bärisch (Feed-Score 8,2)"}
+    {
+      "name": "Zscaler",
+      "grund": "Übernahme durch CrowdStrike (offiziell seit 23.11.2026, Aktientausch) – harter News-Ausschluss; Feed-Score 75,0"
+    },
+    {
+      "name": "United Rentals",
+      "grund": "Ø-Tagesvolumen unter 1 Mio. Aktien; Feed-Score 65,2"
+    },
+    {
+      "name": "Northrop Grumman",
+      "grund": "Ø-Tagesvolumen unter 1 Mio. Aktien; Feed-Score 57,9"
+    },
+    {
+      "name": "Amazon",
+      "grund": "Optionsflow bärisch; Feed-Score 57,9"
+    },
+    {
+      "name": "Broadcom",
+      "grund": "Earnings in 3 Handelstagen (09.12.2026) und Optionsflow bärisch; Feed-Score 55,4"
+    },
+    {
+      "name": "General Dynamics",
+      "grund": "Optionsflow bärisch; Feed-Score 52,7"
+    },
+    {
+      "name": "Thermo Fisher Scientific",
+      "grund": "Optionsflow bärisch; Feed-Score 52,5"
+    },
+    {
+      "name": "Apple",
+      "grund": "Optionsflow bärisch; Feed-Score 50,1"
+    }
   ]
 }
