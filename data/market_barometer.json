@@ -1,117 +1,18 @@
 {
-  "generated_at_utc": "2026-12-04T16:20:00Z",
+  "generated_at_utc": "2026-12-04T16:48:00Z",
   "status": "RISK-OFF",
-  "begruendung": "RISK-OFF bestätigt und verschärft: Nur noch 1 von 5 Kriterien erfüllt (68 % der Watchlist im 5-Tage-Plus). Nicht erfüllt: S&P 500 3,17 % unter SMA50, Nasdaq 0,66 % unter SMA20, VIX 20,89 über 20, nur 46 % der Watchlist über SMA50. Zusätzlich greift die Override-Regel – der S&P 500 liegt mit 730,03 unter seiner SMA200 (734,66). Laut Regelwerk heute keine neuen Positionen. Seit Eröffnung S&P 500 −0,44 %; zum Vortag S&P 500 −1,24 %, Nasdaq −2,48 %, Russell 2000 +0,02 %, Halbleiter (SOXX) −6,97 %. US-10J-Rendite 5,00 % (nur Info). Hold-Test: Fortinet und UPS bestanden, Union Pacific, Palo Alto Networks und Linde teilweise, Duke Energy, CrowdStrike, Lockheed Martin, RTX und Mastercard nicht bestanden. Union Pacific (Limit 280,62 €) und UPS (Limit an SMA20 103,67 €) wären nach der Einstiegs-Matrix Limit-Kandidaten, kommen aber erst nach einem Regimewechsel in Frage. Rohstoffe: Ampel ROT, keine Rotation in Edelmetalle.",
-  "kurzbegruendung": "RISK-OFF: 1/5 Kriterien, S&P 500 unter SMA200, Nasdaq −2,5 %, Halbleiter −7,0 %, VIX 20,9. Keine neuen Positionen.",
+  "begruendung": "RISK-OFF: nur 1 von 5 Kriterien erfüllt (≥50 % der Watchlist im 5-Tage-Plus), Override „S&P 500 unter SMA200“. S&P 500 3,1 % unter der SMA50, Nasdaq knapp unter der SMA20 (−2,2 % heute), VIX 20,4, nur 46 % der Watchlist über der SMA50; US-10J-Rendite 5,01 %. Keine neuen Positionen; Kein Trade heute – bestehende Bestandspositionen laufen weiter.",
+  "kurzbegruendung": "RISK-OFF: S&P 500 unter SMA200, Nasdaq −2,2 %, VIX 20,4 – keine neuen Positionen, kein Trade heute.",
   "sektor_rotation": [
-    {
-      "sektor": "Cybersecurity",
-      "trend": "positiv",
-      "kommentar": "Stärkster Sektor (Rang 1): +24,6 % in 5 Tagen, 20 Tage +40,0 Pkt. vor dem S&P 500. Fortinet besteht den Hold-Test (4/4), Palo Alto Networks teilweise, CrowdStrike fällt durch (−1,5 % seit Eröffnung). Alle drei überdehnt – nur Limit an der SMA20.",
-      "kandidaten": [
-        {"name": "Fortinet", "empfehlung": "Beobachten"},
-        {"name": "Palo Alto Networks", "empfehlung": "Beobachten"},
-        {"name": "CrowdStrike", "empfehlung": "Beobachten"},
-        {"name": "Zscaler", "empfehlung": "Kein Einstieg"}
-      ]
-    },
-    {
-      "sektor": "Industrials/Infrastructure",
-      "trend": "positiv",
-      "kommentar": "Rang 2, +8,4 % in 5 Tagen; United Rentals (Score 79,8) wegen geringen Volumens ausgeschlossen.",
-      "kandidaten": [
-        {"name": "United Rentals", "empfehlung": "Kein Einstieg"}
-      ]
-    },
-    {
-      "sektor": "Defense",
-      "trend": "positiv",
-      "kommentar": "Rang 3, positiv. Lockheed Martin fällt im Hold-Test durch (0/4, −0,7 % seit Eröffnung) – Limit an der SMA20 behalten.",
-      "kandidaten": [
-        {"name": "Lockheed Martin", "empfehlung": "Beobachten"},
-        {"name": "Northrop Grumman", "empfehlung": "Kein Einstieg"},
-        {"name": "General Dynamics", "empfehlung": "Kein Einstieg"}
-      ]
-    },
-    {
-      "sektor": "Defense/Industrials",
-      "trend": "positiv",
-      "kommentar": "Rang 4, positiv. RTX gibt seit Eröffnung 1,0 % ab, Hold-Test nicht bestanden.",
-      "kandidaten": [
-        {"name": "RTX (Raytheon Technologies)", "empfehlung": "Beobachten"}
-      ]
-    },
-    {
-      "sektor": "Transportation",
-      "trend": "positiv",
-      "kommentar": "Rang 5, positiv – stärkster Hold-Test des Tages: UPS 4/4, Union Pacific 3/4 (Live-Score 80,4, Kauf – hohe Qualität). Limits vorbereitet (Union Pacific 280,62 €, UPS 103,67 €), wegen RISK-OFF heute aber kein neuer Einstieg.",
-      "kandidaten": [
-        {"name": "Union Pacific", "empfehlung": "Beobachten"},
-        {"name": "UPS (United Parcel Service)", "empfehlung": "Beobachten"}
-      ]
-    },
-    {
-      "sektor": "Consumer Discretionary",
-      "trend": "positiv",
-      "kommentar": "Rang 6, positiv; Amazon wegen bärischem Optionsflow ausgeschlossen.",
-      "kandidaten": [
-        {"name": "Amazon", "empfehlung": "Kein Einstieg"}
-      ]
-    },
-    {
-      "sektor": "Payments",
-      "trend": "positiv",
-      "kommentar": "Rang 8, positiv. Mastercard nur relativ stärker als der S&P 500 (1/4). Visa (Score 67,1, Kauf – solide) als Second-Chance für den nächsten P4-Lauf.",
-      "kandidaten": [
-        {"name": "Mastercard", "empfehlung": "Beobachten"},
-        {"name": "Visa", "empfehlung": "Beobachten"}
-      ]
-    },
-    {
-      "sektor": "Utilities",
-      "trend": "positiv",
-      "kommentar": "Rang 9; Duke Energy unter VWAP und Eröffnung bei erhöhtem Volumen – Hold-Test zum zweiten Tag in Folge nicht bestanden.",
-      "kandidaten": [
-        {"name": "Duke Energy", "empfehlung": "Beobachten"}
-      ]
-    },
-    {
-      "sektor": "Materials",
-      "trend": "neutral",
-      "kommentar": "Rang 10, neutral; Linde knapp über VWAP, aber nur 0,48× Volumen (teilweise).",
-      "kandidaten": [
-        {"name": "Linde", "empfehlung": "Beobachten"}
-      ]
-    },
-    {
-      "sektor": "Semiconductors/AI",
-      "trend": "neutral",
-      "kommentar": "Rang 11, auf neutral zurückgefallen; Halbleiter-ETF −7,0 % zum Vortag – Hauptbelastung für den Nasdaq.",
-      "kandidaten": [
-        {"name": "Broadcom", "empfehlung": "Kein Einstieg"}
-      ]
-    },
-    {
-      "sektor": "Insurance",
-      "trend": "neutral",
-      "kommentar": "Rang 12; Progressive (Score 66,9, Kauf – solide) als Second-Chance für den nächsten P4-Lauf.",
-      "kandidaten": [
-        {"name": "Progressive", "empfehlung": "Beobachten"}
-      ]
-    },
-    {
-      "sektor": "Software/Cloud",
-      "trend": "negativ",
-      "kommentar": "Rang 18, negativ. Oracle (Bestand, außerhalb des Systems) halten.",
-      "kandidaten": [
-        {"name": "Oracle", "empfehlung": "Halten"}
-      ]
-    },
-    {
-      "sektor": "Fintech/Brokerage",
-      "trend": "negativ",
-      "kommentar": "Schwächster Sektor (Rang 19): 20 Tage −20,5 Pkt. hinter dem S&P 500.",
-      "kandidaten": []
-    }
+    {"sektor": "Cybersecurity", "trend": "positiv", "kommentar": "Rang 1, stärkster Sektor (+24,8 % in 5 Tagen) – alle Spitzenwerte nach der Quanten-Rally überdehnt, Einstieg nur am Rücksetzer zur SMA20.", "kandidaten": [{"name": "Palo Alto Networks", "empfehlung": "Beobachten"}, {"name": "Fortinet", "empfehlung": "Beobachten"}, {"name": "CrowdStrike", "empfehlung": "Beobachten"}, {"name": "Zscaler", "empfehlung": "Kein Einstieg"}]},
+    {"sektor": "Transportation", "trend": "positiv", "kommentar": "Rang 5, positiv – Union Pacific mit dem höchsten Score der Watchlist, UPS mit bestandenem Hold-Test; Kauf erst nach Regimewechsel.", "kandidaten": [{"name": "Union Pacific", "empfehlung": "Beobachten"}, {"name": "UPS (United Parcel Service)", "empfehlung": "Beobachten"}]},
+    {"sektor": "Defense", "trend": "positiv", "kommentar": "Rang 3, positiv – Lockheed Martin mit rotem Trendkontext.", "kandidaten": [{"name": "Lockheed Martin", "empfehlung": "Beobachten"}]},
+    {"sektor": "Defense/Industrials", "trend": "positiv", "kommentar": "Rang 4, positiv – RTX mit rotem Trendkontext, Hold-Test nicht bestanden.", "kandidaten": [{"name": "RTX (Raytheon Technologies)", "empfehlung": "Beobachten"}]},
+    {"sektor": "Industrials/Infrastructure", "trend": "positiv", "kommentar": "Rang 2, positiv – United Rentals wegen zu geringem Volumen ausgeschlossen.", "kandidaten": [{"name": "United Rentals", "empfehlung": "Kein Einstieg"}]},
+    {"sektor": "Utilities", "trend": "positiv", "kommentar": "Rang 10, positiv – Duke Energy solide, aber Abgabe bei erhöhtem Volumen.", "kandidaten": [{"name": "Duke Energy", "empfehlung": "Beobachten"}]},
+    {"sektor": "Payments", "trend": "positiv", "kommentar": "Rang 8, positiv – Kapitalfluss bei Mastercard und Visa schwach.", "kandidaten": [{"name": "Mastercard", "empfehlung": "Beobachten"}, {"name": "Visa", "empfehlung": "Beobachten"}]},
+    {"sektor": "Materials", "trend": "neutral", "kommentar": "Rang 11, neutral – Linde mit schwachem Kapitalfluss.", "kandidaten": [{"name": "Linde", "empfehlung": "Beobachten"}]},
+    {"sektor": "Consumer Discretionary", "trend": "positiv", "kommentar": "Rang 6, positiv – Amazon unter die SMA50 gefallen.", "kandidaten": [{"name": "Amazon", "empfehlung": "Kein Einstieg"}]},
+    {"sektor": "Semiconductors/AI", "trend": "positiv", "kommentar": "Rang 9 – Halbleiter heute massiv unter Druck; Broadcom vor Quartalszahlen (09.12.) ausgeschlossen.", "kandidaten": [{"name": "Broadcom", "empfehlung": "Kein Einstieg"}]}
   ]
 }
