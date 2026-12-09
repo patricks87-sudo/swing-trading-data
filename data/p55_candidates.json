@@ -1,9 +1,105 @@
 {
-  "generated_at_utc": "2026-12-08T16:15:35Z",
-  "run_date": "2026-12-08",
+  "generated_at_utc": "2026-12-09T16:25:00Z",
+  "run_date": "2026-12-09",
   "ergebnis": "Kein Trade heute",
-  "kurzbegruendung": "Regime RISK-OFF (0/5 Kriterien, Override: S&P 500 unter SMA200), max. 0 neue Positionen. S&P 500 seit Eröffnung −0,37 % (−0,22 % zum Vortag), Nasdaq ±0,0 %, Russell 2000 −0,88 %, VIX 23,22; Breite schwach (20 Gewinner, 30 Verlierer). Hold-Test: Fortinet bestanden (4/4); Progressive, Visa, Lockheed Martin und Palo Alto Networks teilweise (3/4), Duke Energy und RTX (Raytheon) teilweise (2/4); Union Pacific, Mastercard und Travelers nicht bestanden. Nach der Einstiegs-Matrix wären Progressive (211,03 €), RTX (Raytheon) (186,24 €), Duke Energy (120,50 €) und Lockheed Martin (550,46 €, SMA20) Limit-Kandidaten – wegen RISK-OFF heute aber keine neuen Positionen. Mastercard und Visa sind im Live-Feed inzwischen ausgeschlossen (Optionsflow bärisch). Second-Chance für den nächsten P4-Lauf: UPS (United Parcel Service) (74,8), Apple (73,0) und Linde (69,0), alle „Kauf – solide“; Zscaler (71,0) überdehnt.",
+  "kurzbegruendung": "Regime RISK-OFF (0/5 Kriterien, Override: S&P 500 unter SMA200), max. 0 neue Positionen. S&P 500 seit Eröffnung +0,40 % (+0,16 % zum Vortag), Nasdaq +0,68 %, Russell 2000 +0,62 %, Halbleiter-Proxy +2,95 %, VIX 21,08; Breite leicht positiv (27 Gewinner, 22 Verlierer). Hold-Test: kein Kandidat bestanden; RTX (Raytheon) und Zscaler teilweise (3/4), Apple teilweise (2/4); Progressive, Duke Energy, Fortinet, Lockheed Martin, Palo Alto Networks, Union Pacific und UPS (United Parcel Service) nicht bestanden – die defensiven Titel bleiben heute hinter dem freundlicheren Gesamtmarkt zurück. Nach der Einstiegs-Matrix wären RTX (Raytheon) (188,08 €) und Apple (324,85 €) Limit-Kandidaten – wegen RISK-OFF heute aber keine neuen Positionen. Palo Alto Networks und UPS sind im Live-Feed inzwischen ausgeschlossen (Optionsflow bärisch), Union Pacific nur noch „Beobachten“. Second-Chance für den nächsten P4-Lauf: Visa (76,3, Kauf – hohe Qualität, Optionsflow nicht mehr bärisch, Limit an der SMA20 390,20 €), CrowdStrike (72,2) und Linde (68,3), beide „Kauf – solide“.",
   "kandidaten": [
+    {
+      "ticker": "PGR",
+      "name": "Progressive",
+      "sector": "Insurance",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 231.74,
+      "relatives_volumen": 0.69,
+      "einstieg_heute": "nein",
+      "begruendung": "1 von 4 Checks: nur über der Eröffnung (+0,19 %), aber knapp unter VWAP (231,74 $), 0,21 Pkt. schwächer als der S&P 500, Volumen 0,69×. Live-Score 82,6 (Kauf – hohe Qualität) – heute kein Einstieg, Kandidat bleibt auf der Liste."
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX (Raytheon)",
+      "sector": "Defense/Industrials",
+      "status": "Teilweise",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 205.04,
+      "relatives_volumen": 2.36,
+      "einstieg_heute": "limit",
+      "begruendung": "3 von 4 Checks: +0,53 % seit Eröffnung, 0,13 Pkt. stärker als der S&P 500, Volumen 2,36× – nur knapp unter VWAP (205,04 $). Live-Score 83,1 (Platz 1 im Ranking); nach Matrix Limit an 188,08 € (Stop 180,74 €) – wegen RISK-OFF heute aber keine neue Position."
+    },
+    {
+      "ticker": "DUK",
+      "name": "Duke Energy",
+      "sector": "Utilities",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 129.97,
+      "relatives_volumen": 0.64,
+      "einstieg_heute": "nein",
+      "begruendung": "Kein Check erfüllt: −0,48 % seit Eröffnung, unter VWAP (129,97 $), 0,88 Pkt. schwächer als der S&P 500, Volumen 0,64×. Live-Score 78,3 – heute kein Einstieg, Kandidat bleibt auf der Liste."
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "sector": "Cybersecurity",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 179.61,
+      "relatives_volumen": 0.55,
+      "einstieg_heute": "nein",
+      "begruendung": "1 von 4 Checks: knapp über VWAP (179,61 $), aber −0,72 % seit Eröffnung, 1,12 Pkt. schwächer als der S&P 500, Volumen 0,55×. Stufe „Überdehnt“ (vier Bulltrap-Flags) – kein Einstieg, Limit an der SMA20 bei 132,27 €."
+    },
+    {
+      "ticker": "LMT",
+      "name": "Lockheed Martin",
+      "sector": "Defense",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 622.12,
+      "relatives_volumen": 0.84,
+      "einstieg_heute": "nein",
+      "begruendung": "Kein Check erfüllt: −0,14 % seit Eröffnung, knapp unter VWAP (622,12 $), 0,54 Pkt. schwächer als der S&P 500, Volumen 0,84×. Heute kein Einstieg; Limit an der SMA20 (552,03 €, Stop 527,01 €) bleibt vorgemerkt."
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "sector": "Cybersecurity",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 460.21,
+      "relatives_volumen": 0.53,
+      "einstieg_heute": "nein",
+      "begruendung": "1 von 4 Checks: knapp über der Eröffnung (+0,09 %), aber unter VWAP (460,21 $), 0,31 Pkt. schwächer als der S&P 500, Volumen 0,53×. Stufe „Überdehnt“, im Live-Feed zudem ausgeschlossen (Optionsflow bärisch) – kein Einstieg."
+    },
     {
       "ticker": "UNP",
       "name": "Union Pacific",
@@ -15,126 +111,14 @@
         "staerker_als_sp500": false,
         "volumen_ueber_schnitt": false
       },
-      "vwap": 294.52,
-      "relatives_volumen": 0.76,
+      "vwap": 293.71,
+      "relatives_volumen": 0.71,
       "einstieg_heute": "nein",
-      "begruendung": "Kein Check erfüllt: −1,07 % seit Eröffnung, unter VWAP (294,52 $), 0,71 Pkt. schwächer als der S&P 500, Volumen nur 0,76×. Live-Score 82,2 (Kauf – hohe Qualität) – heute kein Einstieg, Kandidat bleibt auf der Liste."
+      "begruendung": "Kein Check erfüllt: −0,68 % seit Eröffnung, unter VWAP (293,71 $), 1,09 Pkt. schwächer als der S&P 500, Volumen 0,71×. Live-Score auf 53,9 gefallen (Stufe „Beobachten“) – kein Einstieg."
     },
     {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Payments",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 674.65,
-      "relatives_volumen": 0.68,
-      "einstieg_heute": "nein",
-      "begruendung": "1 von 4 Checks: 0,28 Pkt. stärker als der S&P 500, aber knapp unter Eröffnung und VWAP (674,65 $) bei 0,68× Volumen. Im Live-Feed zudem ausgeschlossen (Optionsflow bärisch, Put/Call-Volumen 0,54) – kein Einstieg."
-    },
-    {
-      "ticker": "DUK",
-      "name": "Duke Energy",
-      "sector": "Utilities",
-      "status": "Teilweise",
-      "checks": {
-        "ueber_vwap": true,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 130.81,
-      "relatives_volumen": 0.79,
-      "einstieg_heute": "limit",
-      "begruendung": "2 von 4 Checks: über VWAP (130,81 $) und 0,15 Pkt. stärker als der S&P 500, aber unter Eröffnung (−0,22 %) bei 0,79× Volumen. Nach Matrix Limit an 120,50 € (Stop 116,96 €, Live-Score 84,5) – wegen RISK-OFF heute aber keine neue Position."
-    },
-    {
-      "ticker": "RTX",
-      "name": "RTX (Raytheon)",
-      "sector": "Defense/Industrials",
-      "status": "Teilweise",
-      "checks": {
-        "ueber_vwap": true,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 202.39,
-      "relatives_volumen": 0.63,
-      "einstieg_heute": "limit",
-      "begruendung": "2 von 4 Checks: über VWAP (202,39 $) und 0,23 Pkt. stärker als der S&P 500, aber leicht unter Eröffnung (−0,14 %) bei 0,63× Volumen. Live-Score 87,2 (Platz 1 im Ranking); nach Matrix Limit an 186,24 € (Stop 178,76 €) – wegen RISK-OFF heute keine neue Position."
-    },
-    {
-      "ticker": "PGR",
-      "name": "Progressive",
-      "sector": "Insurance",
-      "status": "Teilweise",
-      "checks": {
-        "ueber_vwap": true,
-        "ueber_eroeffnung": true,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 229.18,
-      "relatives_volumen": 0.63,
-      "einstieg_heute": "limit",
-      "begruendung": "3 von 4 Checks: über VWAP (229,18 $), +0,50 % seit Eröffnung, 0,87 Pkt. stärker als der S&P 500 – nur das Volumen fehlt (0,63×). Live-Score 85,1; nach Matrix Limit an 211,03 € (Stop 200,99 €) – wegen RISK-OFF heute keine neue Position."
-    },
-    {
-      "ticker": "TRV",
-      "name": "Travelers",
-      "sector": "Insurance",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 407.09,
-      "relatives_volumen": 0.6,
-      "einstieg_heute": "nein",
-      "begruendung": "1 von 4 Checks: knapp stärker als der S&P 500 (+0,07 Pkt.), aber unter Eröffnung und VWAP (407,09 $) bei 0,60× Volumen. Live-Score 77,2 (Kauf – hohe Qualität) – heute kein Einstieg, Kandidat bleibt auf der Liste."
-    },
-    {
-      "ticker": "V",
-      "name": "Visa",
-      "sector": "Payments",
-      "status": "Teilweise",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": true,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": true
-      },
-      "vwap": 435.25,
-      "relatives_volumen": 1.48,
-      "einstieg_heute": "nein",
-      "begruendung": "3 von 4 Checks: +0,38 % seit Eröffnung, 0,74 Pkt. stärker als der S&P 500, Volumen 1,48×, aber knapp unter VWAP (435,25 $). Nach Matrix wäre es ein Limit, im Live-Feed ist Visa jedoch ausgeschlossen (Optionsflow bärisch, Put/Call-Volumen 0,52) – kein Einstieg."
-    },
-    {
-      "ticker": "LMT",
-      "name": "Lockheed Martin",
-      "sector": "Defense",
-      "status": "Teilweise",
-      "checks": {
-        "ueber_vwap": true,
-        "ueber_eroeffnung": true,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 617.1,
-      "relatives_volumen": 0.56,
-      "einstieg_heute": "limit",
-      "begruendung": "3 von 4 Checks: über VWAP (617,10 $), +0,65 % seit Eröffnung, 1,02 Pkt. stärker als der S&P 500 – Volumen nur 0,56×. Einstieg bleibt Limit an der SMA20 bei 550,46 € (Stop 524,89 €); wegen RISK-OFF heute keine neue Position."
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks",
+      "ticker": "ZS",
+      "name": "Zscaler",
       "sector": "Cybersecurity",
       "status": "Teilweise",
       "checks": {
@@ -143,26 +127,42 @@
         "staerker_als_sp500": true,
         "volumen_ueber_schnitt": false
       },
-      "vwap": 469.88,
-      "relatives_volumen": 0.76,
+      "vwap": 278.63,
+      "relatives_volumen": 0.32,
       "einstieg_heute": "nein",
-      "begruendung": "3 von 4 Checks: +3,38 % seit Eröffnung, über VWAP (469,88 $), 3,74 Pkt. stärker als der S&P 500, Volumen 0,76×. Stufe „Überdehnt“ (drei Bulltrap-Flags) – kein Einstieg, Rücksetzer-Limit an der SMA20 bei 343,64 €."
+      "begruendung": "3 von 4 Checks: +0,82 % seit Eröffnung, über VWAP (278,63 $), 0,42 Pkt. stärker als der S&P 500 – nur das Volumen fehlt (0,32×). Stufe „Überdehnt“ (zwei Bulltrap-Flags) – nicht hinterherlaufen, Limit an der SMA20 bei 216,80 €."
     },
     {
-      "ticker": "FTNT",
-      "name": "Fortinet",
-      "sector": "Cybersecurity",
-      "status": "Bestanden",
+      "ticker": "AAPL",
+      "name": "Apple",
+      "sector": "Technology",
+      "status": "Teilweise",
       "checks": {
         "ueber_vwap": true,
-        "ueber_eroeffnung": true,
-        "staerker_als_sp500": true,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
         "volumen_ueber_schnitt": true
       },
-      "vwap": 179.01,
-      "relatives_volumen": 1.57,
+      "vwap": 352.18,
+      "relatives_volumen": 2.23,
+      "einstieg_heute": "limit",
+      "begruendung": "2 von 4 Checks: über VWAP (352,18 $) bei 2,23× Volumen, aber −0,31 % seit Eröffnung und 0,72 Pkt. schwächer als der S&P 500. Nach Matrix Limit an 324,85 € (Stop 311,35 €, Live-Score 69,7) – wegen RISK-OFF heute keine neue Position."
+    },
+    {
+      "ticker": "UPS",
+      "name": "UPS (United Parcel Service)",
+      "sector": "Transportation",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 114.31,
+      "relatives_volumen": 0.7,
       "einstieg_heute": "nein",
-      "begruendung": "Hold-Test bestanden (4/4): +6,60 % seit Eröffnung, über VWAP (179,01 $), 6,97 Pkt. stärker als der S&P 500, Volumen 1,57×. Trotzdem Stufe „Überdehnt“ (+7,83 % heute, weit über der SMA20) – nicht hinterherlaufen, Limit an der SMA20 bei 129,38 €."
+      "begruendung": "1 von 4 Checks: knapp über der Eröffnung (+0,07 %), aber unter VWAP (114,31 $), 0,33 Pkt. schwächer als der S&P 500, Volumen 0,70×. Im Live-Feed zudem ausgeschlossen (Optionsflow bärisch) – kein Einstieg."
     }
   ]
 }
