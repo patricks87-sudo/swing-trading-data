@@ -1,94 +1,17 @@
 {
-  "generated_at_utc": "2026-12-09T16:19:00Z",
-  "status": "RISK-OFF",
-  "begruendung": "RISK-OFF: 0/5 Kriterien erfüllt, Override S&P 500 unter SMA200 (S&P 500 3,43 % unter SMA50, Nasdaq 0,38 % unter SMA20, VIX 21,08, nur 46 % der Watchlist über SMA50 und 38 % im 5-Tage-Plus). Seit Eröffnung freundlicher: S&P 500 +0,40 %, Nasdaq +0,68 %, Russell 2000 +0,62 %, Halbleiter-Proxy +2,95 %; VIX 10,87 % unter seiner SMA20. US-10J-Rendite 4,98 % – nur Info. Hold-Test (P5.5): kein P4-Kandidat bestanden; RTX (Raytheon) und Zscaler 3/4, Apple 2/4, Progressive, Duke Energy und Union Pacific bleiben hinter dem S&P 500 zurück. Nach Matrix wären RTX und Apple Limit-Kandidaten – wegen RISK-OFF keine neuen Positionen, keine offenen Swing-Trades. Rohstoffe: Ampel ROT (0/6), keine Rotation in Edelmetalle.",
-  "kurzbegruendung": "RISK-OFF (0/5, S&P 500 unter SMA200, VIX 21,1) – Markt freundlich, aber kein Hold-Test bestanden; kein Trade, RTX beobachten.",
-  "sektor_rotation": [
-    {
-      "sektor": "Cybersecurity",
-      "trend": "positiv",
-      "kommentar": "Rang 1 – Zscaler hält sich (+0,82 % seit Eröffnung, über VWAP, Hold-Test 3/4), Fortinet (−0,72 %) und Palo Alto Networks schwächer als der S&P 500; alle weit über der SMA20 – nicht hinterherlaufen (Limits: Fortinet 132,27 €, Zscaler 216,80 €). Palo Alto Networks im Live-Feed ausgeschlossen (Optionsflow bärisch); CrowdStrike (72,2) Second-Chance.",
-      "kandidaten": [
-        {"name": "Zscaler", "empfehlung": "Beobachten"},
-        {"name": "Fortinet", "empfehlung": "Beobachten"},
-        {"name": "Palo Alto Networks", "empfehlung": "Kein Einstieg"},
-        {"name": "CrowdStrike", "empfehlung": "Beobachten"}
-      ]
-    },
-    {
-      "sektor": "Payments",
-      "trend": "positiv",
-      "kommentar": "Rang 3 – Visa im Live-Feed nicht mehr ausgeschlossen (Score 76,3, Kauf – hohe Qualität, Limit an der SMA20 390,20 €) – Second-Chance für den nächsten P4-Lauf; Mastercard weiter ausgeschlossen (Optionsflow bärisch).",
-      "kandidaten": [
-        {"name": "Visa", "empfehlung": "Beobachten"},
-        {"name": "Mastercard", "empfehlung": "Kein Einstieg"}
-      ]
-    },
-    {
-      "sektor": "Defense",
-      "trend": "positiv",
-      "kommentar": "Rang 4 – Lockheed Martin Hold-Test nicht bestanden (0/4, knapp unter VWAP und Eröffnung); Limit an der SMA20 552,03 € bleibt vorgemerkt.",
-      "kandidaten": [
-        {"name": "Lockheed Martin", "empfehlung": "Beobachten"}
-      ]
-    },
-    {
-      "sektor": "Defense/Industrials",
-      "trend": "positiv",
-      "kommentar": "Rang 5 – RTX (Raytheon) bester Kandidat: +0,53 % seit Eröffnung, stärker als der S&P 500, Volumen 2,36×, nur knapp unter VWAP (Hold-Test 3/4). Nach Matrix Limit an 188,08 € (Stop 180,74 €) – wegen RISK-OFF kein Kauf.",
-      "kandidaten": [
-        {"name": "RTX (Raytheon)", "empfehlung": "Beobachten"}
-      ]
-    },
-    {
-      "sektor": "Technology",
-      "trend": "positiv",
-      "kommentar": "Rang 6 – Apple über VWAP bei 2,23× Volumen, aber schwächer als der S&P 500 (Hold-Test 2/4); Limit an 324,85 € vorgemerkt.",
-      "kandidaten": [
-        {"name": "Apple", "empfehlung": "Beobachten"}
-      ]
-    },
-    {
-      "sektor": "Insurance",
-      "trend": "positiv",
-      "kommentar": "Rang 7 – Progressive Hold-Test nicht bestanden (1/4, unter VWAP, schwächer als der S&P 500, Volumen 0,69×); bleibt auf der Liste. Travelers weiter ausgeschlossen (Optionsflow bärisch).",
-      "kandidaten": [
-        {"name": "Progressive", "empfehlung": "Beobachten"},
-        {"name": "Travelers", "empfehlung": "Kein Einstieg"}
-      ]
-    },
-    {
-      "sektor": "Utilities",
-      "trend": "neutral",
-      "kommentar": "Rang 9 – Duke Energy gibt seit Eröffnung 0,48 % nach (Hold-Test 0/4) – defensive Werte heute gemieden.",
-      "kandidaten": [
-        {"name": "Duke Energy", "empfehlung": "Beobachten"}
-      ]
-    },
-    {
-      "sektor": "Transportation",
-      "trend": "neutral",
-      "kommentar": "Rang 10 – Union Pacific (−0,68 % seit Eröffnung, 0/4) im Live-Feed nur noch „Beobachten“; UPS (United Parcel Service) jetzt wegen bärischem Optionsflow ausgeschlossen.",
-      "kandidaten": [
-        {"name": "Union Pacific", "empfehlung": "Beobachten"},
-        {"name": "UPS (United Parcel Service)", "empfehlung": "Kein Einstieg"}
-      ]
-    },
-    {
-      "sektor": "Materials",
-      "trend": "neutral",
-      "kommentar": "Rang 13 – Linde (68,3, Kauf – solide, Einstieg am Kurs 477,35 €) als Second-Chance für den nächsten P4-Lauf.",
-      "kandidaten": [
-        {"name": "Linde", "empfehlung": "Beobachten"}
-      ]
-    },
-    {
-      "sektor": "Software/Cloud",
-      "trend": "negativ",
-      "kommentar": "Rang 15 – Oracle (Bestand) +2,45 % heute, aber 9,42 % unter der SMA20; Earnings am 14.12. (3 Handelstage) und zugelassene Sammelklage – Position vor den Zahlen prüfen.",
-      "kandidaten": [
-        {"name": "Oracle", "empfehlung": "Halten"}
-      ]
-    }
-  ]
+ "generated_at_utc": "2026-12-09T17:00:00Z",
+ "status": "RISK-OFF",
+ "begruendung": "RISK-OFF: 0/5 Kriterien erfüllt, Override S&P 500 unter SMA200. S&P 500 3,53 % unter der SMA50, Nasdaq 0,57 % unter der SMA20, VIX 21,32, nur 46 % der Watchlist über der SMA50 und 34 % im 5-Tage-Plus; US-10J-Rendite 4,97 %. Heute keine neuen Positionen. Keine offenen Swing-Positionen; Bestand Oracle auf „Prüfen“ (Earnings 14.12.). Rohstoff-Ampel ROT. Kein Trade heute – RTX (Raytheon) bleibt erster Kandidat für den Regimewechsel.",
+ "kurzbegruendung": "RISK-OFF (0/5, S&P 500 unter SMA200) – kein Trade heute; RTX (Raytheon) erster Kandidat bei Regimewechsel.",
+ "sektor_rotation": [
+  {"sektor": "Cybersecurity", "trend": "positiv", "kommentar": "Stärkster Sektor (Rang 1, +11,68 % in 5 Tagen), aber alle Kandidaten überdehnt oder ausgeschlossen – nur Rücksetzer an die SMA20 abwarten.", "kandidaten": [{"name": "Fortinet", "empfehlung": "Beobachten"}, {"name": "Zscaler", "empfehlung": "Beobachten"}, {"name": "CrowdStrike", "empfehlung": "Beobachten"}, {"name": "Palo Alto Networks", "empfehlung": "Kein Einstieg"}]},
+  {"sektor": "Defense/Industrials", "trend": "positiv", "kommentar": "Rang 5; RTX (Raytheon) mit dem höchsten Live-Score 84,1 und Hold-Test 3/4 – erster Kandidat bei Regimewechsel.", "kandidaten": [{"name": "RTX (Raytheon)", "empfehlung": "Beobachten"}]},
+  {"sektor": "Defense", "trend": "positiv", "kommentar": "Rang 3, Optionsflow bei Lockheed Martin bullisch; Limit an der SMA20 vorgemerkt.", "kandidaten": [{"name": "Lockheed Martin", "empfehlung": "Beobachten"}]},
+  {"sektor": "Payments", "trend": "positiv", "kommentar": "Rang 4; Visa wieder ohne bärischen Optionsflow (75,4), Mastercard weiter ausgeschlossen.", "kandidaten": [{"name": "Visa", "empfehlung": "Beobachten"}, {"name": "Mastercard", "empfehlung": "Kein Einstieg"}]},
+  {"sektor": "Technology", "trend": "positiv", "kommentar": "Rang 6; Apple an der SMA20, aber Kapitalfluss rot.", "kandidaten": [{"name": "Apple", "empfehlung": "Beobachten"}]},
+  {"sektor": "Insurance", "trend": "positiv", "kommentar": "Rang 7; Progressive mit Score 83,0 stabil, Travelers wegen Optionsflow ausgeschlossen.", "kandidaten": [{"name": "Progressive", "empfehlung": "Beobachten"}, {"name": "Travelers", "empfehlung": "Kein Einstieg"}]},
+  {"sektor": "Utilities", "trend": "neutral", "kommentar": "Rang 9, Trend neutral; Duke Energy defensiv stark (78,8), heute aber relativ schwach.", "kandidaten": [{"name": "Duke Energy", "empfehlung": "Beobachten"}]},
+  {"sektor": "Transportation", "trend": "neutral", "kommentar": "Rang 10, −3,52 % in 5 Tagen; Union Pacific unter die SMA50 gefallen, UPS unter der Kauf-Schwelle.", "kandidaten": [{"name": "Union Pacific", "empfehlung": "Kein Einstieg"}, {"name": "UPS (United Parcel Service)", "empfehlung": "Kein Einstieg"}]},
+  {"sektor": "Materials", "trend": "neutral", "kommentar": "Rang 13; Linde mit 69,1 (Kauf – solide) an der SMA20.", "kandidaten": [{"name": "Linde", "empfehlung": "Beobachten"}]}
+ ]
 }
