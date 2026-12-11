@@ -1,77 +1,13 @@
 {
-  "generated_at_utc": "2026-12-10T16:20:00Z",
-  "run_date": "2026-12-10",
+  "generated_at_utc": "2026-12-11T16:25:00Z",
+  "run_date": "2026-12-11",
   "ergebnis": "Kein Trade heute",
-  "kurzbegruendung": "Regime RISK-OFF (0/5 Kriterien, Override: S&P 500 unter SMA200), max. 0 neue Positionen. Breiter Abverkauf: S&P 500 seit Eröffnung −1,01 % (−1,80 % zum Vortag), Nasdaq −1,94 %, Russell 2000 −2,06 %, Halbleiter-Proxy −3,08 %, VIX 22,54; Breite sehr schwach (4 Gewinner, 46 Verlierer, 36 % über der SMA50). Hold-Test: Duke Energy als einziger Kandidat bestanden (4/4); Lockheed Martin (3/4), RTX (Raytheon), Linde und ExxonMobil (je 2/4) teilweise; Mastercard, Fortinet, Zscaler, CrowdStrike und Thermo Fisher Scientific nicht bestanden – Cybersecurity verliert überdurchschnittlich. Nach der Einstiegs-Matrix wären Duke Energy (Einstieg zum Kurs, 119,06 €) sowie RTX (Raytheon) (187,54 €), Lockheed Martin (551,42 €) und Linde (470,01 €) als Limit möglich – wegen RISK-OFF heute aber keine neuen Positionen. Im Live-Feed sind Lockheed Martin und Linde auf „Beobachten“ gefallen, CrowdStrike auf „Kein Setup“ (42,0); ExxonMobil ist auf „Kauf – solide“ (66,5) gestiegen. Second-Chance: kein weiterer Watchlist-Titel mit Score ≥ 65 ohne harten Ausschluss (Progressive, Visa, General Dynamics, Travelers ausgeschlossen).",
+  "kurzbegruendung": "Regime RISK-OFF (0/5 Kriterien, Override: S&P 500 unter SMA200), max. 0 neue Positionen. Freitag mit Erholung: S&P 500 seit Eröffnung +0,70 % (+0,48 % zum Vortag), Nasdaq +1,01 %, Russell 2000 +0,23 %, Halbleiter-Proxy +2,18 %, VIX 24,04; Breite 27 Gewinner / 23 Verlierer, aber nur 30 % über der SMA50 und 14 % im 5-Tage-Plus. Hold-Test: RTX (Raytheon) und Union Pacific bestanden (4/4); Mastercard, Fortinet, Palo Alto Networks (je 3/4), Home Depot und Thermo Fisher Scientific (je 2/4) teilweise; Duke Energy, ExxonMobil und Lockheed Martin nicht bestanden – Geld fließt aus Defensivwerten und Energie in Cybersecurity und Halbleiter. Nach der Einstiegs-Matrix wären RTX (Raytheon) (184,84 €), Mastercard (615,50 €) und Fortinet (137,02 €) als Limit möglich – wegen RISK-OFF heute aber keine neuen Positionen. ExxonMobil liegt unter dem P4-Stop (Kein Setup), Palo Alto Networks im Live-Feed wegen bärischem Optionsflow ausgeschlossen. Second-Chance: kein weiterer Watchlist-Titel mit Score ≥ 65 ohne harten Ausschluss (Visa, Progressive, General Dynamics ausgeschlossen).",
   "kandidaten": [
-    {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Payments",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 669.12,
-      "relatives_volumen": 0.8,
-      "einstieg_heute": "nein",
-      "begruendung": "1 von 4 Checks: 0,64 Pkt. stärker als der S&P 500, aber −0,37 % seit Eröffnung, knapp unter VWAP (669,12 $), Volumen 0,80×. Live-Score 75,2 (Kauf – hohe Qualität, neu RSI-Flag) – heute kein Einstieg, Kandidat bleibt auf der Liste."
-    },
     {
       "ticker": "RTX",
       "name": "RTX (Raytheon)",
       "sector": "Defense/Industrials",
-      "status": "Teilweise",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": true
-      },
-      "vwap": 204.21,
-      "relatives_volumen": 2.47,
-      "einstieg_heute": "limit",
-      "begruendung": "2 von 4 Checks: 0,43 Pkt. stärker als der S&P 500 bei 2,47× Volumen, aber −0,58 % seit Eröffnung und unter VWAP (204,21 $). Live-Score 86,3 (Platz 1); nach Matrix Limit an 187,54 € (Stop 180,52 €, 10 Stück) – wegen RISK-OFF heute keine neue Position."
-    },
-    {
-      "ticker": "LMT",
-      "name": "Lockheed Martin",
-      "sector": "Defense",
-      "status": "Teilweise",
-      "checks": {
-        "ueber_vwap": true,
-        "ueber_eroeffnung": true,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 621.21,
-      "relatives_volumen": 0.94,
-      "einstieg_heute": "limit",
-      "begruendung": "3 von 4 Checks: +0,22 % seit Eröffnung, über VWAP (621,21 $), 1,24 Pkt. stärker als der S&P 500 – nur das Volumen fehlt (0,94×). Nach Matrix Limit an der SMA20 (551,42 €, Stop 526,67 €); Live-Score aber auf 62,6 (Beobachten) gefallen, und RISK-OFF – keine neue Position."
-    },
-    {
-      "ticker": "FTNT",
-      "name": "Fortinet",
-      "sector": "Cybersecurity",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 176.25,
-      "relatives_volumen": 0.51,
-      "einstieg_heute": "nein",
-      "begruendung": "Kein Check erfüllt: −2,92 % seit Eröffnung, unter VWAP (176,25 $), 1,90 Pkt. schwächer als der S&P 500, Volumen 0,51×. P4-Stufe „Überdehnt“ (weiter 19,10 % über der SMA20) – kein Einstieg, Limit an der SMA20 bei 133,86 €."
-    },
-    {
-      "ticker": "DUK",
-      "name": "Duke Energy",
-      "sector": "Utilities",
       "status": "Bestanden",
       "checks": {
         "ueber_vwap": true,
@@ -79,90 +15,154 @@
         "staerker_als_sp500": true,
         "volumen_ueber_schnitt": true
       },
-      "vwap": 129.14,
-      "relatives_volumen": 1.13,
-      "einstieg_heute": "ja",
-      "begruendung": "Alle 4 Checks erfüllt: +0,10 % seit Eröffnung, über VWAP (129,14 $), 1,12 Pkt. stärker als der S&P 500, Volumen 1,13× – Käufer halten den defensiven Wert. Live-Score 75,4 (Kauf – hohe Qualität), Einstieg zum Kurs 119,06 € (Stop 115,73 €, 20 Stück) – nach Matrix ja, wegen RISK-OFF heute aber keine neue Position."
-    },
-    {
-      "ticker": "ZS",
-      "name": "Zscaler",
-      "sector": "Cybersecurity",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": true
-      },
-      "vwap": 271.76,
-      "relatives_volumen": 1.13,
-      "einstieg_heute": "nein",
-      "begruendung": "1 von 4 Checks: Volumen 1,13×, aber Abgabedruck – −1,98 % seit Eröffnung, unter VWAP (271,76 $), 0,96 Pkt. schwächer als der S&P 500. Stufe „Überdehnt“ – kein Einstieg, Limit an der SMA20 bei 219,57 €."
-    },
-    {
-      "ticker": "LIN",
-      "name": "Linde",
-      "sector": "Materials",
-      "status": "Teilweise",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": true
-      },
-      "vwap": 512.61,
+      "vwap": 207.39,
       "relatives_volumen": 1.11,
       "einstieg_heute": "limit",
-      "begruendung": "2 von 4 Checks: 0,76 Pkt. stärker als der S&P 500 bei 1,11× Volumen, aber −0,25 % seit Eröffnung und knapp unter VWAP (512,61 $). Nach Matrix Limit an 470,01 € (Stop 451,58 €); Live-Score auf 60,8 (Beobachten) gefallen, RISK-OFF – keine neue Position."
+      "begruendung": "Alle 4 Checks erfüllt: +0,83 % seit Eröffnung, über VWAP (207,39 $), 0,14 Pkt. stärker als der S&P 500, Volumen 1,11× – Käufer bleiben drin. P4-Stufe Kauf, der Feed setzt den Einstieg wegen RSI 84 (Bulltrap-Flag) und 3,84 % Abstand jetzt aber als Limit an der SMA20 (184,84 €, Stop 178,20 €, 11 Stück) – nicht hinterherlaufen; wegen RISK-OFF heute keine neue Position."
     },
     {
-      "ticker": "CRWD",
-      "name": "CrowdStrike",
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Payments",
+      "status": "Teilweise",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 663.49,
+      "relatives_volumen": 0.95,
+      "einstieg_heute": "limit",
+      "begruendung": "3 von 4 Checks: +0,92 % seit Eröffnung, über VWAP (663,49 $), 0,22 Pkt. stärker als der S&P 500 – nur das Volumen fehlt (0,95×). Nach Matrix Limit an 615,50 € (Stop 592,17 €, 3 Stück); Live-Score 73,8 (Kauf – solide, RSI-Flag) – wegen RISK-OFF heute keine neue Position."
+    },
+    {
+      "ticker": "DUK",
+      "name": "Duke Energy",
+      "sector": "Utilities",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 129.1,
+      "relatives_volumen": 2.16,
+      "einstieg_heute": "nein",
+      "begruendung": "1 von 4 Checks: Volumen 2,16×, aber Abgabedruck – −0,38 % seit Eröffnung, unter VWAP (129,10 $), 1,08 Pkt. schwächer als der S&P 500 (Rotation aus Defensivwerten). Heute kein Einstieg, Kandidat bleibt auf der Liste (Live-Score 78,6, Platz 1)."
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet",
       "sector": "Cybersecurity",
-      "status": "Nicht bestanden",
+      "status": "Teilweise",
       "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": false,
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
         "volumen_ueber_schnitt": false
       },
-      "vwap": 243.85,
+      "vwap": 175.98,
       "relatives_volumen": 0.66,
-      "einstieg_heute": "nein",
-      "begruendung": "Kein Check erfüllt: −2,33 % seit Eröffnung, unter VWAP (243,85 $), 1,32 Pkt. schwächer als der S&P 500, Volumen 0,66×. Live-Score auf 42,0 („Kein Setup“) gefallen, News-Korrektur −1 (Burry-Short) – kein Einstieg."
-    },
-    {
-      "ticker": "TMO",
-      "name": "Thermo Fisher Scientific",
-      "sector": "MedTech",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 684.0,
-      "relatives_volumen": 0.82,
-      "einstieg_heute": "nein",
-      "begruendung": "Kein Check erfüllt: −1,73 % seit Eröffnung, unter VWAP (684,00 $), 0,71 Pkt. schwächer als der S&P 500, Volumen 0,82×. Live-Score 56,0 (Beobachten), jetzt 1,71 % unter der SMA20 – kein Einstieg."
+      "einstieg_heute": "limit",
+      "begruendung": "3 von 4 Checks: +6,74 % seit Eröffnung, deutlich über VWAP (175,98 $), 6,04 Pkt. stärker als der S&P 500 – nur Volumen 0,66×. Nach Matrix (P4 Kauf – solide) Limit an der SMA20 (137,02 €); der Kurs liegt aber 22,18 % darüber, der Feed stuft auf „Überdehnt“ (65,4) – kein Hinterherlaufen, RISK-OFF."
     },
     {
       "ticker": "XOM",
       "name": "ExxonMobil",
       "sector": "Energy",
-      "status": "Teilweise",
+      "status": "Nicht bestanden",
       "checks": {
         "ueber_vwap": false,
         "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 153.28,
+      "relatives_volumen": 2.38,
+      "einstieg_heute": "nein",
+      "begruendung": "1 von 4 Checks: Volumen 2,38×, aber −1,19 % seit Eröffnung, unter VWAP (153,28 $), 1,89 Pkt. schwächer als der S&P 500. Kurs 141,26 € unter dem P4-Stop (143,53 €), Feed „Kein Setup“ (37,5) – Kandidatur hinfällig."
+    },
+    {
+      "ticker": "LMT",
+      "name": "Lockheed Martin",
+      "sector": "Defense",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 616.12,
+      "relatives_volumen": 0.79,
+      "einstieg_heute": "nein",
+      "begruendung": "1 von 4 Checks: nur über der Eröffnung (+0,15 %), aber unter VWAP (616,12 $), 0,55 Pkt. schwächer als der S&P 500, Volumen 0,79×. Heute kein Einstieg; Live-Score 68,7 (Kauf – solide), Kandidat bleibt auf der Liste."
+    },
+    {
+      "ticker": "HD",
+      "name": "Home Depot",
+      "sector": "Consumer Discretionary",
+      "status": "Teilweise",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 349.15,
+      "relatives_volumen": 0.7,
+      "einstieg_heute": "nein",
+      "begruendung": "2 von 4 Checks: +0,60 % seit Eröffnung und über VWAP (349,15 $), aber 0,10 Pkt. schwächer als der S&P 500, Volumen 0,70×. P4-Stufe „Beobachten“ → kein Einstieg."
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "sector": "Cybersecurity",
+      "status": "Teilweise",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 443.59,
+      "relatives_volumen": 0.76,
+      "einstieg_heute": "nein",
+      "begruendung": "3 von 4 Checks: +4,23 % seit Eröffnung, über VWAP (443,59 $), 3,53 Pkt. stärker als der S&P 500, Volumen 0,76×. P4-Stufe „Überdehnt“ (16,01 % über der SMA20); im Live-Feed jetzt wegen bärischem Optionsflow ausgeschlossen – kein Einstieg."
+    },
+    {
+      "ticker": "UNP",
+      "name": "Union Pacific",
+      "sector": "Transportation",
+      "status": "Bestanden",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
         "staerker_als_sp500": true,
         "volumen_ueber_schnitt": true
       },
-      "vwap": 162.14,
-      "relatives_volumen": 1.13,
+      "vwap": 285.99,
+      "relatives_volumen": 1.73,
       "einstieg_heute": "nein",
-      "begruendung": "2 von 4 Checks: 0,17 Pkt. stärker als der S&P 500 bei 1,13× Volumen, aber −0,84 % seit Eröffnung und unter VWAP (162,14 $). P4-Stufe „Beobachten“ → kein Einstieg; im Live-Feed auf 66,5 (Kauf – solide) gestiegen – Hinweis für den nächsten P4-Lauf."
+      "begruendung": "Alle 4 Checks erfüllt: +1,01 % seit Eröffnung, über VWAP (285,99 $), 0,31 Pkt. stärker als der S&P 500, Volumen 1,73×. P4-Stufe „Beobachten“ (Live 58,5) → kein Einstieg, aber positives Zeichen für den nächsten P4-Lauf."
+    },
+    {
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "sector": "MedTech",
+      "status": "Teilweise",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 670.49,
+      "relatives_volumen": 0.63,
+      "einstieg_heute": "nein",
+      "begruendung": "2 von 4 Checks: +0,22 % seit Eröffnung, knapp über VWAP (670,49 $), aber 0,48 Pkt. schwächer als der S&P 500, Volumen 0,63×. P4-Stufe „Beobachten“, Feed jetzt „Kein Setup“ (48,6) → kein Einstieg."
     }
   ]
 }
