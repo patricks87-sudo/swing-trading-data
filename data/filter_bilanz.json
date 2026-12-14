@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-11T16:44:19.673087+00:00",
+  "generated_at_utc": "2026-12-14T16:44:33.803659+00:00",
   "benchmark": "Nasdaq-100 (QQQ)",
   "waehrung": "USD",
   "gruppen": [
     {
       "gruppe": "aktiv",
       "label": "Aktiv beobachtet",
-      "eintraege": 10,
+      "eintraege": 7,
       "seit_aufnahme": {
-        "anzahl": 10,
-        "schnitt_ueberrendite_pct": 0.5,
-        "trefferquote_pct": 50.0
+        "anzahl": 7,
+        "schnitt_ueberrendite_pct": 0.46,
+        "trefferquote_pct": 29.0
       },
       "nach_5_tagen": {
         "anzahl": 7,
-        "schnitt_ueberrendite_pct": 1.01,
-        "trefferquote_pct": 57.0
+        "schnitt_ueberrendite_pct": 0.69,
+        "trefferquote_pct": 43.0
       },
       "nach_10_tagen": {
-        "anzahl": 3,
-        "schnitt_ueberrendite_pct": 3.32,
-        "trefferquote_pct": 100.0
+        "anzahl": 5,
+        "schnitt_ueberrendite_pct": 3.16,
+        "trefferquote_pct": 80.0
       },
       "nach_20_tagen": null
     },
@@ -30,7 +30,7 @@
       "eintraege": 3,
       "seit_aufnahme": {
         "anzahl": 3,
-        "schnitt_ueberrendite_pct": 7.9,
+        "schnitt_ueberrendite_pct": 4.17,
         "trefferquote_pct": 67.0
       },
       "nach_5_tagen": {
@@ -38,32 +38,36 @@
         "schnitt_ueberrendite_pct": 12.41,
         "trefferquote_pct": 100.0
       },
-      "nach_10_tagen": null,
+      "nach_10_tagen": {
+        "anzahl": 1,
+        "schnitt_ueberrendite_pct": 12.2,
+        "trefferquote_pct": 100.0
+      },
       "nach_20_tagen": null
     },
     {
       "gruppe": "invalidiert",
       "label": "Aussortiert – These widerlegt",
-      "eintraege": 56,
+      "eintraege": 60,
       "seit_aufnahme": {
-        "anzahl": 56,
-        "schnitt_ueberrendite_pct": -3.56,
-        "trefferquote_pct": 41.0
+        "anzahl": 60,
+        "schnitt_ueberrendite_pct": -3.65,
+        "trefferquote_pct": 37.0
       },
       "nach_5_tagen": {
-        "anzahl": 56,
-        "schnitt_ueberrendite_pct": 0.28,
-        "trefferquote_pct": 46.0
+        "anzahl": 58,
+        "schnitt_ueberrendite_pct": 0.27,
+        "trefferquote_pct": 47.0
       },
       "nach_10_tagen": {
-        "anzahl": 51,
-        "schnitt_ueberrendite_pct": 2.74,
+        "anzahl": 52,
+        "schnitt_ueberrendite_pct": 2.7,
         "trefferquote_pct": 63.0
       },
       "nach_20_tagen": {
-        "anzahl": 37,
-        "schnitt_ueberrendite_pct": 0.08,
-        "trefferquote_pct": 49.0
+        "anzahl": 39,
+        "schnitt_ueberrendite_pct": -0.23,
+        "trefferquote_pct": 46.0
       }
     },
     {
@@ -72,8 +76,8 @@
       "eintraege": 61,
       "seit_aufnahme": {
         "anzahl": 61,
-        "schnitt_ueberrendite_pct": 4.78,
-        "trefferquote_pct": 72.0
+        "schnitt_ueberrendite_pct": 3.95,
+        "trefferquote_pct": 66.0
       },
       "nach_5_tagen": {
         "anzahl": 61,
@@ -81,16 +85,16 @@
         "trefferquote_pct": 49.0
       },
       "nach_10_tagen": {
-        "anzahl": 57,
-        "schnitt_ueberrendite_pct": 2.7,
-        "trefferquote_pct": 72.0
+        "anzahl": 58,
+        "schnitt_ueberrendite_pct": 2.64,
+        "trefferquote_pct": 71.0
       },
       "nach_20_tagen": {
-        "anzahl": 50,
-        "schnitt_ueberrendite_pct": 3.15,
-        "trefferquote_pct": 66.0
+        "anzahl": 52,
+        "schnitt_ueberrendite_pct": 3.04,
+        "trefferquote_pct": 65.0
       }
     }
   ],
-  "fazit": "Aussortierte Kandidaten lagen 10 Handelstage nach Aufnahme im Schnitt +2,72 Prozentpunkte über dem Nasdaq (n=108) – überwiegend liegengelassene Gewinne."
+  "fazit": "Aussortierte Kandidaten lagen 10 Handelstage nach Aufnahme im Schnitt +2,67 Prozentpunkte über dem Nasdaq (n=110) – überwiegend liegengelassene Gewinne."
 }

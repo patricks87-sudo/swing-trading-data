@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T16:44:21.003112+00:00",
+  "generated_at_utc": "2026-12-14T16:44:35.495353+00:00",
   "waehrung": "EUR",
   "hinweis": "Hypothetisch, ohne Steuern. Depot-Simulation mit 8.000 € Start, 75 € Risiko je Trade, Schutz-Stop 2× ATR, Verkauf nach 10 Handelstagen, max. 5 Positionen / 375 € Gesamtrisiko / 2 je Sektor, 1 € Gebühr je Order. Echte Trades stehen im Trade-Journal.",
   "start": "2026-08-12",
@@ -89,7 +89,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
   ],
   "reihen": [
     {
@@ -181,7 +182,8 @@
         113.23,
         112.74,
         111.35,
-        111.74
+        111.26,
+        111.36
       ]
     },
     {
@@ -273,7 +275,8 @@
         116.08,
         114.97,
         112.16,
-        113.79
+        112.2,
+        112.49
       ]
     },
     {
@@ -365,7 +368,8 @@
         95.43,
         96.06,
         92.74,
-        95.08
+        95.04,
+        95.34
       ]
     },
     {
@@ -457,39 +461,40 @@
         99.72,
         99.82,
         96.59,
-        98.15
+        97.97,
+        97.93
       ]
     }
   ],
   "zusammenfassung": {
     "neu": {
       "label": "Depot-Simulation (deine Regeln)",
-      "gesamt_pct": 11.74
+      "gesamt_pct": 11.36
     },
     "alle": {
       "label": "Alle Kandidaten, 10 Tage gehalten",
-      "gesamt_pct": 13.79
+      "gesamt_pct": 12.49
     },
     "qqq": {
       "label": "Nasdaq-100 (QQQ)",
-      "gesamt_pct": -4.92
+      "gesamt_pct": -4.66
     },
     "urth": {
       "label": "MSCI World (URTH)",
-      "gesamt_pct": -1.85
+      "gesamt_pct": -2.07
     }
   },
   "statistik": {
     "neu": {
       "startkapital_eur": 8000.0,
-      "endwert_eur": 8939.2,
-      "trades_abgeschlossen": 34,
+      "endwert_eur": 8908.8,
+      "trades_abgeschlossen": 35,
       "trades_offen": 4,
-      "trefferquote_pct": 68.0,
-      "schnitt_trade_eur": 30.97,
+      "trefferquote_pct": 66.0,
+      "schnitt_trade_eur": 28.11,
       "bester_trade_eur": 197.65,
       "schlechtester_trade_eur": -105.6,
-      "gebuehren_eur": 72.0,
+      "gebuehren_eur": 74.0,
       "max_gleichzeitig": 5,
       "nicht_gekauft": {
         "plaetze": 21,
@@ -497,17 +502,29 @@
         "sektor": 5,
         "kapital": 0,
         "doppelt": 11,
-        "limit_verfallen": 45
+        "limit_verfallen": 46
       }
     },
     "alle": {
-      "trades": 130,
-      "abgeschlossen": 111,
-      "trefferquote_pct": 72.0,
-      "schnitt_trade_pct": 2.47
+      "trades": 131,
+      "abgeschlossen": 116,
+      "trefferquote_pct": 71.0,
+      "schnitt_trade_pct": 2.49
     }
   },
   "trades_neu": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "start": "2026-12-09",
+      "ende": "2026-12-14",
+      "stueck": 5,
+      "ausstieg": "Stop",
+      "einstieg_eur": 325.38,
+      "ausstieg_eur": 311.99,
+      "ergebnis_eur": -68.98,
+      "rendite_pct": -4.12
+    },
     {
       "ticker": "AMZN",
       "name": "Amazon",
@@ -924,9 +941,9 @@
       "start": "2026-12-03",
       "stueck": 7,
       "einstieg_eur": 209.9,
-      "kurs_eur": 209.7,
-      "tage": 7,
-      "ergebnis_eur": -2.43
+      "kurs_eur": 206.93,
+      "tage": 8,
+      "ergebnis_eur": -21.79
     },
     {
       "ticker": "TSLA",
@@ -934,19 +951,9 @@
       "start": "2026-12-07",
       "stueck": 2,
       "einstieg_eur": 342.66,
-      "kurs_eur": 320.36,
-      "tage": 5,
-      "ergebnis_eur": -45.6
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "start": "2026-12-09",
-      "stueck": 5,
-      "einstieg_eur": 325.38,
-      "kurs_eur": 315.31,
-      "tage": 3,
-      "ergebnis_eur": -51.38
+      "kurs_eur": 337.89,
+      "tage": 6,
+      "ergebnis_eur": -10.54
     },
     {
       "ticker": "TMO",
@@ -954,9 +961,19 @@
       "start": "2026-12-10",
       "stueck": 2,
       "einstieg_eur": 631.84,
-      "kurs_eur": 624.99,
+      "kurs_eur": 629.22,
+      "tage": 3,
+      "ergebnis_eur": -6.24
+    },
+    {
+      "ticker": "XOM",
+      "name": "ExxonMobil",
+      "start": "2026-12-11",
+      "stueck": 13,
+      "einstieg_eur": 143.56,
+      "kurs_eur": 140.8,
       "tage": 2,
-      "ergebnis_eur": -14.68
+      "ergebnis_eur": -36.9
     }
   ]
 }
