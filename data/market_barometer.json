@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-15T16:20:00Z",
+  "generated_at_utc": "2026-12-15T16:55:00Z",
   "status": "RISK-OFF",
-  "begruendung": "P5.5 (Hold-Test, Daten 17:06 MEZ): RISK-OFF bleibt – 0/5 Kriterien, Override S&P 500 unter SMA200 (S&P 500 6,9 % unter der SMA50, Nasdaq 2,3 % unter der SMA20, VIX 24,96, nur 24 % der Watchlist über der SMA50). Die feste Eröffnung hat nicht gehalten: S&P 500 seit Eröffnung −0,73 % (Tag −0,46 %), Nasdaq +0,1 %; 17 Gewinner / 33 Verlierer in der Watchlist. Hold-Test: Visa und Mastercard (je 1/4) fallen unter VWAP und Eröffnung – kein Einstieg heute. Cybersecurity hält: Fortinet, Palo Alto Networks und Zscaler je 3/4 (über VWAP, stärker als der S&P 500), aber ohne überdurchschnittliches Volumen. Einzig Fortinet erfüllt formal die Limit-Regel (Limit an der SMA20, 139,31 €). Amazon und Home Depot fallen bei hohem Volumen – Abgabedruck. Keine neuen Positionen (Regime-Limit 0). Second-Chance: kein Titel. Oracle (Bestand) +9,2 % auf 100,11 €.",
-  "kurzbegruendung": "RISK-OFF (0/5): S&P 500 seit Eröffnung −0,7 %, VIX 25,0. Visa/Mastercard fallen im Hold-Test durch – keine neuen Positionen.",
+  "begruendung": "P1 (Daten 17:35 MEZ): RISK-OFF – 0/5 Kriterien, Override S&P 500 unter SMA200 (S&P 500 6,84 % unter der SMA50, Nasdaq 2,13 % unter der SMA20, VIX 24,65, nur 24 % der Watchlist über der SMA50, 8 % im 5-Tage-Plus, 16 Gewinner / 34 Verlierer). Keine neuen Positionen (Regime-Limit 0). Mastercard ist am nächsten an einem Kauf (65,2, Kauf – solide), fiel im Hold-Test aber durch (1/4). Fortinet im Live-Feed auf 51,9 zurückgefallen, Visa wieder mit bärischem Optionsflow. Depot: keine Swing-Positionen, vier Bestandspositionen; Oracle nach starken Quartalszahlen bei 100,43 €, bleibt wegen Sammelklage auf „Prüfen“. Rohstoff-Ampel ROT (1/6).",
+  "kurzbegruendung": "RISK-OFF (0/5): S&P 500 unter SMA200, VIX 24,7. Kein Trade – Mastercard nächster Kandidat; Depot nur Bestand.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "neutral",
-      "kommentar": "Rang 1 (20 Tage +29,4 %, 5 Tage −8,4 %). Intraday stark: Fortinet +0,3 %, Palo Alto Networks +1,4 %, Zscaler +0,9 % seit Eröffnung, je über VWAP und stärker als der S&P 500 (Hold-Test 3/4), Volumen aber unter Schnitt. Fortinet (12,8 %) und Palo Alto Networks (9,6 % über der SMA20) überdehnt – Limit an der SMA20 behalten.",
+      "kommentar": "Rang 1 (20 Tage +30,7 %, 5 Tage −7,5 %). Fortinet (13,3 %) und Palo Alto Networks (10,6 % über der SMA20) überdehnt – Wiedereinstieg nur an der SMA20 (141,60 € bzw. 374,54 €). Zscaler nach Übernahme durch CrowdStrike kein eigenständiges Setup, aus der Kandidatenliste ausgeschieden (−8,9 % seit Aufnahme).",
       "kandidaten": [
         {"name": "Fortinet", "empfehlung": "Beobachten"},
         {"name": "Palo Alto Networks", "empfehlung": "Beobachten"},
@@ -17,7 +17,7 @@
     {
       "sektor": "Defense/Industrials",
       "trend": "positiv",
-      "kommentar": "Rang 2; RTX (Raytheon) −0,5 %, Feed-Score 72,4, bleibt wegen bärischem Optionsflow ausgeschlossen.",
+      "kommentar": "Rang 2; RTX (Raytheon) Score 72,4, 1,2 % über der SMA20, bleibt wegen bärischem Optionsflow ausgeschlossen.",
       "kandidaten": [
         {"name": "RTX (Raytheon)", "empfehlung": "Kein Einstieg"}
       ]
@@ -25,16 +25,17 @@
     {
       "sektor": "Defense",
       "trend": "positiv",
-      "kommentar": "Rang 3; General Dynamics (Score 84,1) und Northrop Grumman (66,1) wegen Volumen unter 1 Mio., Lockheed Martin wegen bärischem Optionsflow ausgeschlossen – kein Second-Chance-Kandidat.",
+      "kommentar": "Rang 3; General Dynamics (83,9) und Northrop Grumman (66,0) wegen Volumen unter 1 Mio., Lockheed Martin (63,2) wegen bärischem Optionsflow ausgeschlossen – trotz positiver F-35-Meldung.",
       "kandidaten": [
         {"name": "Lockheed Martin", "empfehlung": "Kein Einstieg"},
-        {"name": "General Dynamics", "empfehlung": "Kein Einstieg"}
+        {"name": "General Dynamics", "empfehlung": "Kein Einstieg"},
+        {"name": "Northrop Grumman", "empfehlung": "Kein Einstieg"}
       ]
     },
     {
       "sektor": "Consumer Discretionary",
       "trend": "positiv",
-      "kommentar": "Rang 4; Amazon (−1,1 % seit Eröffnung) und Home Depot (−1,5 %) fallen bei hohem Volumen (1,7× bzw. 1,8×) unter VWAP – Hold-Test nicht bestanden. Home Depot jetzt mit bärischem Optionsflow.",
+      "kommentar": "Rang 4; Amazon 61,6 (Beobachten), knapp unter SMA20 und SMA50, Hold-Test 1/4 bei hohem Volumen. Home Depot mit bärischem Optionsflow ausgeschlossen.",
       "kandidaten": [
         {"name": "Amazon", "empfehlung": "Beobachten"},
         {"name": "Home Depot", "empfehlung": "Kein Einstieg"}
@@ -43,33 +44,33 @@
     {
       "sektor": "Payments",
       "trend": "positiv",
-      "kommentar": "Rang 5; Visa (−1,3 %, 393,26 €) und Mastercard (−1,1 %, 602,02 €) seit Eröffnung unter VWAP und schwächer als der S&P 500 – Hold-Test nicht bestanden (1/4). Bleiben erste Kandidaten für die Wende.",
+      "kommentar": "Rang 5; Mastercard 65,2 (Kauf – solide), 1,5 % unter der SMA20, Hold-Test 1/4 – nächster Kandidat bei Regimewechsel (Einstieg ca. 601,94 €, Stop 579,56 €). Visa mit wieder bärischem Optionsflow ausgeschlossen.",
       "kandidaten": [
-        {"name": "Visa", "empfehlung": "Beobachten"},
-        {"name": "Mastercard", "empfehlung": "Beobachten"}
+        {"name": "Mastercard", "empfehlung": "Beobachten"},
+        {"name": "Visa", "empfehlung": "Kein Einstieg"}
       ]
     },
     {
       "sektor": "Utilities",
       "trend": "neutral",
-      "kommentar": "Rang 6; Duke Energy −0,6 % seit Eröffnung, unter VWAP, Volumen 1,17× (Hold-Test 2/4), 117,35 € knapp 2,8 % über dem Stop. NextEra Energy mit bärischem Optionsflow.",
+      "kommentar": "Rang 6; Duke Energy unter die SMA50 gefallen (Score 49,8, Kein Setup) – aus der Kandidatenliste ausgeschieden.",
       "kandidaten": [
-        {"name": "Duke Energy", "empfehlung": "Beobachten"},
-        {"name": "NextEra Energy", "empfehlung": "Kein Einstieg"}
+        {"name": "Duke Energy", "empfehlung": "Kein Einstieg"}
       ]
     },
     {
       "sektor": "Transportation",
       "trend": "neutral",
-      "kommentar": "Rang 7; Union Pacific −0,8 % seit Eröffnung, Hold-Test 0/4, 4,1 % unter der SMA20.",
+      "kommentar": "Rang 7; Union Pacific 55,6 (Beobachten), 4,2 % unter der SMA20 und unter der SMA50. UPS (United Parcel Service) nach 15 Handelstagen per Zeitlimit ausgeschieden (58,3).",
       "kandidaten": [
-        {"name": "Union Pacific", "empfehlung": "Beobachten"}
+        {"name": "Union Pacific", "empfehlung": "Beobachten"},
+        {"name": "UPS (United Parcel Service)", "empfehlung": "Kein Einstieg"}
       ]
     },
     {
       "sektor": "Semiconductors/AI",
       "trend": "neutral",
-      "kommentar": "Rang 10, 20 Tage −9,9 %. Broadcom +0,6 % seit Eröffnung, knapp unter VWAP, Volumen nur 0,5× (Hold-Test 2/4), 7,5 % über der SMA20 – Limit an der SMA20. AMD (Advanced Micro Devices) mit bärischem Optionsflow.",
+      "kommentar": "Rang 10, 20 Tage −10,0 %. Broadcom 60,9 (Beobachten), 7,9 % über der SMA20 – Limit an der SMA20. AMD (Advanced Micro Devices) mit bärischem Optionsflow.",
       "kandidaten": [
         {"name": "Broadcom", "empfehlung": "Beobachten"},
         {"name": "AMD (Advanced Micro Devices)", "empfehlung": "Kein Einstieg"}
@@ -78,7 +79,7 @@
     {
       "sektor": "Software/Cloud",
       "trend": "negativ",
-      "kommentar": "Rang 15, 20 Tage −11,7 %. Oracle (Bestand) +9,2 % auf 100,11 € (Einstand 162,34 €), bleibt wegen zugelassener Sammelklage ausgeschlossen – Bewertung in P1.",
+      "kommentar": "Rang 15, 20 Tage −11,5 %. Oracle (Bestand) nach starken Quartalszahlen bei 100,43 € (Einstand 162,34 €), wegen zugelassener Sammelklage weiter ausgeschlossen – Depotbewertung „Prüfen“, Entscheidung beim Nutzer.",
       "kandidaten": [
         {"name": "Oracle", "empfehlung": "Halten"}
       ]
