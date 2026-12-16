@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-15T16:20:00Z",
-  "run_date": "2026-12-15",
-  "ergebnis": "Trade möglich",
-  "kurzbegruendung": "Formal Trade möglich: nur Fortinet erfüllt die Limit-Regel (Hold-Test teilweise, Stufe Kauf – solide; Limit an der SMA20 bei 139,31 €, weit unter Kurs). Visa und Mastercard fallen im Hold-Test durch (1/4). Regime RISK-OFF (0/5, S&P 500 unter SMA200, seit Eröffnung −0,73 %) – laut Handelsregeln heute keine neue Position; Entscheidung in P1. Second-Chance: kein Titel außerhalb der P4-Liste mit Score ≥ 65 ohne harten Ausschluss.",
+  "generated_at_utc": "2026-12-16T16:25:00Z",
+  "run_date": "2026-12-16",
+  "ergebnis": "Kein Trade heute",
+  "kurzbegruendung": "RISK-OFF (0/5, S&P 500 unter SMA200), S&P 500 seit Eröffnung −0,39 %. Hold-Test nur bei Mastercard und Thermo Fisher Scientific bestanden – beide P4-Stufe Beobachten. RTX (Raytheon) als einziger Kauf-Kandidat nicht bestanden (1/4). Kein Einstieg heute. Second-Chance-Hinweis für den nächsten P4-Lauf: Visa (Feed-Score 73,0, Kauf – solide, Optionsflow wieder neutral).",
   "kandidaten": [
     {
-      "ticker": "V",
-      "name": "Visa",
-      "sector": "Payments",
+      "ticker": "RTX",
+      "name": "RTX (Raytheon)",
+      "sector": "Defense/Industrials",
       "status": "Nicht bestanden",
       "checks": {
         "ueber_vwap": false,
@@ -15,90 +15,138 @@
         "staerker_als_sp500": false,
         "volumen_ueber_schnitt": true
       },
-      "vwap": 424.61,
-      "relatives_volumen": 1.04,
+      "vwap": 196.05,
+      "relatives_volumen": 1.97,
       "einstieg_heute": "nein",
-      "begruendung": "Hold-Test nicht bestanden (1/4): Kurs unter VWAP (424,61 US-Dollar) und Eröffnung, seit Eröffnung −1,32 % und damit schwächer als der S&P 500; nur das Volumen liegt über dem Schnitt (1,04×) – Verkaufsdruck statt Halten. Heute kein Einstieg, bleibt erster Kandidat für die Wende (Einstieg am Kurs 393,26 €, Stop 379,00 €)."
-    },
-    {
-      "ticker": "FTNT",
-      "name": "Fortinet",
-      "sector": "Cybersecurity",
-      "status": "Teilweise",
-      "checks": {
-        "ueber_vwap": true,
-        "ueber_eroeffnung": true,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 169.76,
-      "relatives_volumen": 0.8,
-      "einstieg_heute": "limit",
-      "begruendung": "Hold-Test teilweise bestanden (3/4): über VWAP (169,76 US-Dollar) und Eröffnung, seit Eröffnung +0,33 % und 1,06 Pkt. stärker als der S&P 500, aber Volumen nur 0,80× des Schnitts. P4-Stufe Kauf – solide → Limit an der SMA20 (P4: 139,31 €; Kurs 159,64 € liegt 12,8 % darüber). Hinweis: Live-Score im P5.5-Feed auf 51,6 (Beobachten) gefallen; RISK-OFF erlaubt in P1 keine neue Position."
-    },
-    {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Payments",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": true
-      },
-      "vwap": 650.23,
-      "relatives_volumen": 1.15,
-      "einstieg_heute": "nein",
-      "begruendung": "Hold-Test nicht bestanden (1/4): Kurs unter VWAP (650,23 US-Dollar) und Eröffnung, seit Eröffnung −1,14 %, schwächer als der S&P 500; nur Volumen über Schnitt (1,15×). Heute kein Einstieg, Kandidat bleibt auf der Liste."
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks",
-      "sector": "Cybersecurity",
-      "status": "Teilweise",
-      "checks": {
-        "ueber_vwap": true,
-        "ueber_eroeffnung": true,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 432.74,
-      "relatives_volumen": 0.85,
-      "einstieg_heute": "nein",
-      "begruendung": "Hold-Test teilweise bestanden (3/4): über VWAP (432,74 US-Dollar) und Eröffnung, +1,43 % seit Eröffnung (2,16 Pkt. stärker als der S&P 500), Volumen nur 0,85×. P4-Stufe Beobachten → kein Einstieg; Kurs 9,6 % über der SMA20 (Feed jetzt: Überdehnt)."
+      "begruendung": "Nicht bestanden (1/4): nur das Volumen liegt über dem Schnitt (rel. Volumen 1,97×), Kurs aber unter VWAP und Eröffnung und 0,44 Prozentpunkte schwächer als der S&P 500 – Verkaufsdruck bei hohem Umsatz. Trotz P4-Stufe „Kauf – hohe Qualität“ heute kein Einstieg; zudem RISK-OFF (Regime-Limit 0). Bleibt erster Kandidat bei Regimewechsel."
     },
     {
       "ticker": "ZS",
       "name": "Zscaler",
       "sector": "Cybersecurity",
-      "status": "Teilweise",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 261.68,
+      "relatives_volumen": 1.55,
+      "einstieg_heute": "nein",
+      "begruendung": "Nicht bestanden (1/4): −2,80 % seit Eröffnung, unter VWAP, nur Volumen über Schnitt. P4-Stufe Beobachten (Übernahme durch CrowdStrike, Kurs folgt dem Deal-Spread) – kein Einstieg."
+    },
+    {
+      "ticker": "UPS",
+      "name": "UPS (United Parcel Service)",
+      "sector": "Transportation",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 106.91,
+      "relatives_volumen": 0.8,
+      "einstieg_heute": "nein",
+      "begruendung": "Nicht bestanden (0/4): knapp unter VWAP und Eröffnung, gleichauf mit dem S&P 500, Volumen unter Schnitt (0,8×). P4-Stufe Beobachten – kein Einstieg."
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "sector": "Cybersecurity",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 451.53,
+      "relatives_volumen": 1.26,
+      "einstieg_heute": "nein",
+      "begruendung": "Nicht bestanden (1/4): Gewinne der Eröffnung abgegeben (−1,44 % seit Eröffnung, unter VWAP). P4-Stufe Überdehnt – kein Einstieg, Limit an der SMA20 bleibt der Plan."
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "sector": "Semiconductors/AI",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 155.5,
+      "relatives_volumen": 1.64,
+      "einstieg_heute": "nein",
+      "begruendung": "Nicht bestanden (1/4): Eröffnungs-Gap wird abverkauft (−3,12 % seit Eröffnung, unter VWAP) bei erhöhtem Volumen (1,64×) – bestätigt „nicht hinterherlaufen“. P4-Stufe Beobachten – kein Einstieg."
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "sector": "Cybersecurity",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": false,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 173.84,
+      "relatives_volumen": 1.02,
+      "einstieg_heute": "nein",
+      "begruendung": "Nicht bestanden (1/4): −2,86 % seit Eröffnung, unter VWAP, schwächer als der S&P 500. P4-Stufe Beobachten (überdehnt, Bulltrap-Flag) – kein Einstieg."
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Payments",
+      "status": "Bestanden",
       "checks": {
         "ueber_vwap": true,
         "ueber_eroeffnung": true,
         "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
+        "volumen_ueber_schnitt": true
       },
-      "vwap": 254.12,
-      "relatives_volumen": 0.75,
+      "vwap": 638.84,
+      "relatives_volumen": 1.82,
       "einstieg_heute": "nein",
-      "begruendung": "Hold-Test teilweise bestanden (3/4): über VWAP (254,12 US-Dollar) und Eröffnung, +0,90 % seit Eröffnung, Volumen 0,75×. P4-Stufe Beobachten (−10 wegen CrowdStrike-Übernahme per Aktientausch) → kein Einstieg, kein eigenständiges Swing-Setup."
+      "begruendung": "Bestanden (4/4): über VWAP und Eröffnung, +1,81 % seit Eröffnung (2,21 Prozentpunkte stärker als der S&P 500) bei 1,82× Volumen – institutionelle Käufer sind dabei. P4-Stufe aber Beobachten, im Live-Feed inzwischen Optionsflow bärisch (Ausschluss) und RISK-OFF – kein Einstieg."
     },
     {
       "ticker": "AVGO",
       "name": "Broadcom",
       "sector": "Semiconductors/AI",
-      "status": "Teilweise",
+      "status": "Nicht bestanden",
       "checks": {
         "ueber_vwap": false,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 360.34,
+      "relatives_volumen": 1.09,
+      "einstieg_heute": "nein",
+      "begruendung": "Nicht bestanden (1/4): Eröffnungs-Gap wird abverkauft (−2,53 % seit Eröffnung, unter VWAP). P4-Stufe Beobachten – kein Einstieg."
+    },
+    {
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "sector": "MedTech",
+      "status": "Bestanden",
+      "checks": {
+        "ueber_vwap": true,
         "ueber_eroeffnung": true,
         "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
+        "volumen_ueber_schnitt": true
       },
-      "vwap": 354.0,
-      "relatives_volumen": 0.5,
+      "vwap": 675.39,
+      "relatives_volumen": 1.41,
       "einstieg_heute": "nein",
-      "begruendung": "Hold-Test teilweise bestanden (2/4): über Eröffnung und stärker als der S&P 500 (+0,58 % seit Eröffnung), aber knapp unter VWAP (354,00 US-Dollar) und Volumen nur 0,50×. P4-Stufe Beobachten → kein Einstieg."
+      "begruendung": "Bestanden (4/4): +1,99 % seit Eröffnung, über VWAP, 2,39 Prozentpunkte stärker als der S&P 500 bei 1,41× Volumen. Feed-Score live auf 65,5 (Kauf – solide) gestiegen, P4-Stufe aber Beobachten und RISK-OFF – heute kein Einstieg, Kandidat für den nächsten P4-Lauf."
     },
     {
       "ticker": "DUK",
@@ -111,58 +159,10 @@
         "staerker_als_sp500": true,
         "volumen_ueber_schnitt": true
       },
-      "vwap": 126.73,
-      "relatives_volumen": 1.17,
+      "vwap": 123.73,
+      "relatives_volumen": 2.12,
       "einstieg_heute": "nein",
-      "begruendung": "Hold-Test teilweise bestanden (2/4): seit Eröffnung −0,63 % und damit knapp stärker als der S&P 500, Volumen 1,17×, aber unter VWAP (126,73 US-Dollar) und Eröffnung. P4-Stufe Beobachten → kein Einstieg."
-    },
-    {
-      "ticker": "UNP",
-      "name": "Union Pacific",
-      "sector": "Transportation",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 283.15,
-      "relatives_volumen": 0.78,
-      "einstieg_heute": "nein",
-      "begruendung": "Hold-Test nicht bestanden (0/4): unter VWAP (283,15 US-Dollar) und Eröffnung, −0,82 % seit Eröffnung, schwächer als der S&P 500, Volumen 0,78×. P4-Stufe Beobachten → kein Einstieg."
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "sector": "Consumer Discretionary",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": true
-      },
-      "vwap": 255.42,
-      "relatives_volumen": 1.7,
-      "einstieg_heute": "nein",
-      "begruendung": "Hold-Test nicht bestanden (1/4): unter VWAP (255,42 US-Dollar) und Eröffnung, −1,13 % seit Eröffnung; hohes Volumen (1,70×) bei fallendem Kurs. P4-Stufe Beobachten → kein Einstieg."
-    },
-    {
-      "ticker": "HD",
-      "name": "Home Depot",
-      "sector": "Consumer Discretionary",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": true
-      },
-      "vwap": 335.59,
-      "relatives_volumen": 1.81,
-      "einstieg_heute": "nein",
-      "begruendung": "Hold-Test nicht bestanden (1/4): unter VWAP (335,59 US-Dollar) und Eröffnung, −1,45 % seit Eröffnung bei hohem Volumen (1,81×) – Abgabedruck. P4-Stufe Beobachten → kein Einstieg; im P5.5-Feed zudem jetzt Optionsflow bärisch (harter Ausschluss)."
+      "begruendung": "Teilweise (2/4): leicht stärker als der S&P 500 bei hohem Volumen (2,12×), aber knapp unter VWAP und Eröffnung. P4-Stufe Beobachten – kein Einstieg."
     }
   ]
 }
