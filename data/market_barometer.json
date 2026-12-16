@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-16T14:50:00Z",
+  "generated_at_utc": "2026-12-16T16:17:00Z",
   "status": "RISK-OFF",
-  "begruendung": "P5 (Eröffnungs-Info, Daten 15:32 MEZ, rund 2 Minuten nach US-Handelsstart): RISK-OFF – 0/5 Kriterien, Override S&P 500 unter SMA200 (S&P 500 7,11 % unter der SMA50, Nasdaq 1,81 % unter der SMA20, VIX 24,43, 18 % der Watchlist über der SMA50, 14 % im 5-Tage-Plus). Regime-Limit 0 – keine neuen Positionen. Eröffnung freundlich: S&P 500 +0,37 %, Nasdaq +1,26 %, Russell 2000 +0,21 %, Halbleiter-ETF +5,44 %; 26 Gewinner / 24 Verlierer in der Watchlist. Kein Kandidat eröffnet mehr als 1 × ATR unter dem Vortagesschluss oder unter dem Stop; RTX (Raytheon) mit −1,27 % (−0,7 × ATR) und Duke Energy mit −1,23 % (−0,89 × ATR) am schwächsten. Palo Alto Networks, Fortinet, Broadcom, Marvell Technology und Zscaler eröffnen über 3 % über der SMA20 – nicht hinterherlaufen, Limit an der SMA20 behalten. Volumen und VWAP zur Eröffnung noch nicht belastbar, Bestätigung durch P5.5. US-10J-Rendite 4,87 % (nur Info). Depot: keine Swing-Positionen, vier Bestandspositionen.",
-  "kurzbegruendung": "RISK-OFF (0/5), freundliche Eröffnung (Nasdaq +1,3 %, Chips +5,4 %). Kein Einstieg; RTX (Raytheon) −1,3 % zur Eröffnung.",
+  "begruendung": "P5.5 (Hold-Test, 5-Minuten-Daten bis ca. 17:06 MEZ): RISK-OFF – 0/5 Kriterien, Override S&P 500 unter SMA200 (S&P 500 7,4 % unter der SMA50, Nasdaq 2,52 % unter der SMA20, VIX 24,84, 14 % der Watchlist über der SMA50, 8 % im 5-Tage-Plus). Regime-Limit 0 – keine neuen Positionen. Die freundliche Eröffnung ist verpufft: S&P 500 seit Eröffnung −0,39 % (Tag +0,05 %), Nasdaq +0,49 %, Russell 2000 −0,37 %, Halbleiter-ETF noch +3,63 % (Tagesveränderung); 22 Gewinner / 28 Verlierer in der Watchlist. Hold-Test: nur Mastercard und Thermo Fisher Scientific bestanden (4/4, je rund 2 % über der Eröffnung bei hohem Volumen), Duke Energy teilweise (2/4); RTX (Raytheon), Zscaler, Palo Alto Networks, Fortinet, Marvell Technology, Broadcom (1/4) und UPS (0/4) nicht bestanden – die Gaps bei Cybersecurity und Halbleitern werden unter VWAP abverkauft. Ergebnis: kein Trade heute. Second-Chance-Hinweis für den nächsten P4-Lauf: Visa (Feed-Score 73,0, Kauf – solide, Optionsflow wieder neutral) und Thermo Fisher Scientific (Feed-Score 65,5). US-10J-Rendite 4,87 % (nur Info). Depot: keine Swing-Positionen, vier Bestandspositionen.",
+  "kurzbegruendung": "RISK-OFF (0/5), S&P 500 seit Eröffnung −0,4 %. Hold-Test nur Mastercard und Thermo Fisher bestanden – kein Trade heute.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "positiv",
-      "kommentar": "Rang 1 (20 Tage +34,4 %). Zur Eröffnung fester: Palo Alto Networks +2,99 % (421,09 €, 10,5 % über der SMA20), Fortinet +2,65 % (163,81 €, 13,8 % über der SMA20), Zscaler +1,81 % (4,3 % über der SMA20) – nicht hinterherlaufen, Limit an der SMA20 behalten (Palo Alto Networks 380,95 €, Fortinet 143,96 €). Zscaler folgt nach der Übernahme durch CrowdStrike dem Deal-Spread.",
+      "kommentar": "Rang 1 (20 Tage +31,6 %), aber intraday schwach: Zscaler −2,80 %, Fortinet −2,86 %, Palo Alto Networks −1,44 % seit Eröffnung, alle unter VWAP – Hold-Test nicht bestanden. Palo Alto Networks (8,8 % über der SMA20) und Fortinet (11,0 %) weiter überdehnt, Limit an der SMA20 (380,61 € bzw. 143,74 €). Zscaler folgt dem CrowdStrike-Deal-Spread.",
       "kandidaten": [
         {"name": "Palo Alto Networks", "empfehlung": "Beobachten"},
         {"name": "Fortinet", "empfehlung": "Beobachten"},
@@ -15,9 +15,26 @@
       ]
     },
     {
-      "sektor": "Defense/Industrials",
+      "sektor": "Payments",
       "trend": "positiv",
-      "kommentar": "Rang 2; RTX (Raytheon) eröffnet −1,27 % (−0,7 × ATR) bei 183,31 € – unter dem P4-Einstieg von 185,67 €, 3,9 % über dem Stop (176,53 €). Kein Warnhinweis. Wegen RISK-OFF heute kein Kauf; erster Kandidat bei Regimewechsel.",
+      "kommentar": "Rang 2. Mastercard besteht den Hold-Test (4/4, +1,81 % seit Eröffnung, 1,82× Volumen), Optionsflow im Live-Feed aber bärisch (Ausschluss). Visa: Optionsflow wieder neutral, Feed-Score 73,0 (Kauf – solide, Einstieg 391,23 €, Stop 377,02 €) – Second-Chance-Hinweis für den nächsten P4-Lauf.",
+      "kandidaten": [
+        {"name": "Mastercard", "empfehlung": "Kein Einstieg"},
+        {"name": "Visa", "empfehlung": "Beobachten"}
+      ]
+    },
+    {
+      "sektor": "MedTech",
+      "trend": "positiv",
+      "kommentar": "Rang 3. Thermo Fisher Scientific besteht den Hold-Test (4/4, +1,99 % seit Eröffnung, 1,41× Volumen), Tag +3,0 %; Feed-Score live 65,5 (Kauf – solide). Wegen RISK-OFF heute kein Einstieg – Kandidat für den nächsten P4-Lauf.",
+      "kandidaten": [
+        {"name": "Thermo Fisher Scientific", "empfehlung": "Beobachten"}
+      ]
+    },
+    {
+      "sektor": "Defense/Industrials",
+      "trend": "neutral",
+      "kommentar": "Rang 4. RTX (Raytheon) Hold-Test nicht bestanden (1/4): −0,84 % seit Eröffnung, unter VWAP, Tag −2,6 % bei 1,97× Volumen – Abgabedruck. Kurs 180,92 €, 4,0 % über dem Stop (173,96 €). Erster Kandidat bei Regimewechsel.",
       "kandidaten": [
         {"name": "RTX (Raytheon)", "empfehlung": "Beobachten"}
       ]
@@ -25,7 +42,7 @@
     {
       "sektor": "Defense",
       "trend": "neutral",
-      "kommentar": "Rang 3; General Dynamics und Northrop Grumman (Volumen unter 1 Mio.) sowie Lockheed Martin (Optionsflow bärisch) weiter ausgeschlossen.",
+      "kommentar": "Rang 5; General Dynamics und Northrop Grumman (Volumen unter 1 Mio.) sowie Lockheed Martin (Optionsflow bärisch) weiter ausgeschlossen.",
       "kandidaten": [
         {"name": "General Dynamics", "empfehlung": "Kein Einstieg"},
         {"name": "Lockheed Martin", "empfehlung": "Kein Einstieg"},
@@ -33,18 +50,9 @@
       ]
     },
     {
-      "sektor": "Payments",
-      "trend": "neutral",
-      "kommentar": "Rang 4; Mastercard eröffnet −0,52 % (591,97 €), 3,0 % unter der SMA20, 3,7 % über dem Stop – kein Warnhinweis. Visa mit bärischem Optionsflow ausgeschlossen.",
-      "kandidaten": [
-        {"name": "Mastercard", "empfehlung": "Beobachten"},
-        {"name": "Visa", "empfehlung": "Kein Einstieg"}
-      ]
-    },
-    {
       "sektor": "Consumer Discretionary",
       "trend": "positiv",
-      "kommentar": "Rang 5; Amazon Beobachten, Tesla und Home Depot mit bärischem Optionsflow ausgeschlossen.",
+      "kommentar": "Rang 6; Amazon −1,96 % ohne Setup, Tesla und Home Depot ausgeschlossen.",
       "kandidaten": [
         {"name": "Amazon", "empfehlung": "Beobachten"},
         {"name": "Tesla", "empfehlung": "Kein Einstieg"},
@@ -52,57 +60,49 @@
       ]
     },
     {
-      "sektor": "Semiconductors/AI",
-      "trend": "neutral",
-      "kommentar": "Rang 6 (zuvor 13) dank starker Eröffnung, Halbleiter-ETF +5,44 %. Marvell Technology +5,67 % (146,59 €, 8,1 % über der SMA20, OBV fällt) und Broadcom +4,06 % (338,66 €, 10,8 % über der SMA20, RSI 72,7) – Gap nach oben, nicht hinterherlaufen, Limit an der SMA20 (135,58 € bzw. 305,74 €).",
-      "kandidaten": [
-        {"name": "Marvell Technology", "empfehlung": "Beobachten"},
-        {"name": "Broadcom", "empfehlung": "Beobachten"}
-      ]
-    },
-    {
-      "sektor": "MedTech",
-      "trend": "positiv",
-      "kommentar": "Rang 7; Thermo Fisher Scientific eröffnet +0,65 % (620,31 €), 2,9 % unter der SMA20, 5,3 % über dem Stop.",
-      "kandidaten": [
-        {"name": "Thermo Fisher Scientific", "empfehlung": "Beobachten"}
-      ]
-    },
-    {
       "sektor": "Transportation",
       "trend": "neutral",
-      "kommentar": "Rang 8; UPS (United Parcel Service) eröffnet +0,49 % (100,16 €), 3,9 % unter der SMA20, 5,1 % über dem Stop.",
+      "kommentar": "Rang 7. UPS (United Parcel Service) Hold-Test nicht bestanden (0/4, Volumen 0,8×), 4,8 % unter der SMA20. Union Pacific Beobachten (Score 59,3).",
       "kandidaten": [
         {"name": "UPS (United Parcel Service)", "empfehlung": "Beobachten"},
         {"name": "Union Pacific", "empfehlung": "Beobachten"}
       ]
     },
     {
-      "sektor": "Software/Cloud",
+      "sektor": "Semiconductors/AI",
       "trend": "neutral",
-      "kommentar": "Rang 10, 20 Tage −7,3 %. Oracle (Bestand, 106,76 € bei Einstand 162,34 €) wegen zugelassener Sammelklage weiter ausgeschlossen.",
+      "kommentar": "Rang 9. Halbleiter-ETF noch +3,63 %, doch die Eröffnungs-Gaps werden abverkauft: Marvell Technology −3,12 % und Broadcom −2,53 % seit Eröffnung, beide unter VWAP – Hold-Test nicht bestanden. Nicht hinterherlaufen, Limit an der SMA20 (135,38 € bzw. 305,29 €).",
       "kandidaten": [
-        {"name": "Oracle", "empfehlung": "Halten"}
+        {"name": "Marvell Technology", "empfehlung": "Beobachten"},
+        {"name": "Broadcom", "empfehlung": "Beobachten"}
       ]
     },
     {
       "sektor": "Utilities",
       "trend": "neutral",
-      "kommentar": "Rang 11; Duke Energy eröffnet −1,23 % (−0,89 × ATR, 115,18 €), knapp innerhalb der Warnschwelle, 2,9 % über dem Stop (111,95 €), RSI 15 stark überverkauft.",
+      "kommentar": "Rang 10. Duke Energy Hold-Test teilweise (2/4): stärker als der S&P 500 bei 2,12× Volumen, aber knapp unter VWAP; Tag −1,48 %, 2,9 % über dem Stop (111,60 €).",
       "kandidaten": [
         {"name": "Duke Energy", "empfehlung": "Beobachten"}
       ]
     },
     {
+      "sektor": "Software/Cloud",
+      "trend": "negativ",
+      "kommentar": "Rang 12, 20 Tage −9,1 %. Oracle (Bestand, 100,64 € bei Einstand 162,34 €) wegen zugelassener Sammelklage weiter ausgeschlossen.",
+      "kandidaten": [
+        {"name": "Oracle", "empfehlung": "Halten"}
+      ]
+    },
+    {
       "sektor": "Financials",
       "trend": "negativ",
-      "kommentar": "Rang 15, 20 Tage −12,1 %. Kein Titel mit Setup.",
+      "kommentar": "Rang 16, 20 Tage −12,1 %. Kein Titel mit Setup.",
       "kandidaten": []
     },
     {
       "sektor": "Healthcare",
       "trend": "negativ",
-      "kommentar": "Rang 18, 20 Tage −15,0 % – schwach wie Fintech/Brokerage (Rang 19, 20 Tage −15,3 %).",
+      "kommentar": "Rang 17, 20 Tage −13,6 % – schwach wie Energy (Rang 18) und Fintech/Brokerage (Rang 19, 20 Tage −17,2 %).",
       "kandidaten": []
     }
   ]
