@@ -1,50 +1,51 @@
 {
-  "generated_at_utc": "2026-12-15T16:55:00Z",
+  "generated_at_utc": "2026-12-16T14:05:00Z",
   "status": "RISK-OFF",
-  "begruendung": "P1 (Daten 17:35 MEZ): RISK-OFF – 0/5 Kriterien, Override S&P 500 unter SMA200 (S&P 500 6,84 % unter der SMA50, Nasdaq 2,13 % unter der SMA20, VIX 24,65, nur 24 % der Watchlist über der SMA50, 8 % im 5-Tage-Plus, 16 Gewinner / 34 Verlierer). Keine neuen Positionen (Regime-Limit 0). Mastercard ist am nächsten an einem Kauf (65,2, Kauf – solide), fiel im Hold-Test aber durch (1/4). Fortinet im Live-Feed auf 51,9 zurückgefallen, Visa wieder mit bärischem Optionsflow. Depot: keine Swing-Positionen, vier Bestandspositionen; Oracle nach starken Quartalszahlen bei 100,43 €, bleibt wegen Sammelklage auf „Prüfen“. Rohstoff-Ampel ROT (1/6).",
-  "kurzbegruendung": "RISK-OFF (0/5): S&P 500 unter SMA200, VIX 24,7. Kein Trade – Mastercard nächster Kandidat; Depot nur Bestand.",
+  "begruendung": "P4 (Daten 14:51 MEZ, Tageskerzen bis Schlusskurs 15.12.): RISK-OFF – 0/5 Kriterien, Override S&P 500 unter SMA200 (S&P 500 7,67 % unter der SMA50, Nasdaq 3,19 % unter der SMA20, VIX 24,42, nur 22 % der Watchlist über der SMA50, 8 % im 5-Tage-Plus, 13 Gewinner / 37 Verlierer). Keine neuen Positionen (Regime-Limit 0). US-10J-Rendite 4,88 % (nur Info). RTX (Raytheon) erstmals ohne bärischen Optionsflow und mit 83,6 (inkl. News +6 aus NATO-Patriot- und F135-Aufträgen) einziges Kauf-Setup – erster Kandidat bei Regimewechsel. Mastercard auf 57,4 zurückgefallen, Visa weiter mit bärischem Optionsflow. Depot: keine Swing-Positionen, vier Bestandspositionen. Rohstoff-Ampel ROT (1/6), keine Rotation in Edelmetalle.",
+  "kurzbegruendung": "RISK-OFF (0/5): S&P 500 unter SMA200, VIX 24,4. Kein Einstieg – RTX (Raytheon) 83,6 bestes Setup für die Wende.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "neutral",
-      "kommentar": "Rang 1 (20 Tage +30,7 %, 5 Tage −7,5 %). Fortinet (13,3 %) und Palo Alto Networks (10,6 % über der SMA20) überdehnt – Wiedereinstieg nur an der SMA20 (141,60 € bzw. 374,54 €). Zscaler nach Übernahme durch CrowdStrike kein eigenständiges Setup, aus der Kandidatenliste ausgeschieden (−8,9 % seit Aufnahme).",
+      "kommentar": "Rang 1 (20 Tage +29,4 %, 5 Tage −8,4 %). Palo Alto Networks (9,2 % über der SMA20, 2 Bulltrap-Flags) und Fortinet (12,7 %) überdehnt – Einstieg nur per Limit an der SMA20 (374,28 € bzw. 141,55 €). Zscaler nach Übernahme durch CrowdStrike kein eigenständiges Setup (63,6 nach −10).",
       "kandidaten": [
-        {"name": "Fortinet", "empfehlung": "Beobachten"},
         {"name": "Palo Alto Networks", "empfehlung": "Beobachten"},
+        {"name": "Fortinet", "empfehlung": "Beobachten"},
         {"name": "Zscaler", "empfehlung": "Kein Einstieg"}
       ]
     },
     {
       "sektor": "Defense/Industrials",
       "trend": "positiv",
-      "kommentar": "Rang 2; RTX (Raytheon) Score 72,4, 1,2 % über der SMA20, bleibt wegen bärischem Optionsflow ausgeschlossen.",
+      "kommentar": "Rang 2; RTX (Raytheon) 83,6 (Kauf – hohe Qualität), Optionsflow jetzt neutral, Kurs 0,3 % unter der SMA20 – Einstieg 185,67 €, Stop 178,80 €, 10 Stück. Wegen RISK-OFF heute kein Kauf.",
       "kandidaten": [
-        {"name": "RTX (Raytheon)", "empfehlung": "Kein Einstieg"}
+        {"name": "RTX (Raytheon)", "empfehlung": "Beobachten"}
       ]
     },
     {
       "sektor": "Defense",
       "trend": "positiv",
-      "kommentar": "Rang 3; General Dynamics (83,9) und Northrop Grumman (66,0) wegen Volumen unter 1 Mio., Lockheed Martin (63,2) wegen bärischem Optionsflow ausgeschlossen – trotz positiver F-35-Meldung.",
+      "kommentar": "Rang 3; General Dynamics (71,8) und Northrop Grumman (56,6) wegen Volumen unter 1 Mio., Lockheed Martin (57,2) wegen bärischem Optionsflow ausgeschlossen.",
       "kandidaten": [
-        {"name": "Lockheed Martin", "empfehlung": "Kein Einstieg"},
         {"name": "General Dynamics", "empfehlung": "Kein Einstieg"},
+        {"name": "Lockheed Martin", "empfehlung": "Kein Einstieg"},
         {"name": "Northrop Grumman", "empfehlung": "Kein Einstieg"}
       ]
     },
     {
       "sektor": "Consumer Discretionary",
       "trend": "positiv",
-      "kommentar": "Rang 4; Amazon 61,6 (Beobachten), knapp unter SMA20 und SMA50, Hold-Test 1/4 bei hohem Volumen. Home Depot mit bärischem Optionsflow ausgeschlossen.",
+      "kommentar": "Rang 4; Amazon 52,5 (Beobachten, knapp nicht unter den Top-10), Tesla und Home Depot mit bärischem Optionsflow ausgeschlossen.",
       "kandidaten": [
         {"name": "Amazon", "empfehlung": "Beobachten"},
+        {"name": "Tesla", "empfehlung": "Kein Einstieg"},
         {"name": "Home Depot", "empfehlung": "Kein Einstieg"}
       ]
     },
     {
       "sektor": "Payments",
-      "trend": "positiv",
-      "kommentar": "Rang 5; Mastercard 65,2 (Kauf – solide), 1,5 % unter der SMA20, Hold-Test 1/4 – nächster Kandidat bei Regimewechsel (Einstieg ca. 601,94 €, Stop 579,56 €). Visa mit wieder bärischem Optionsflow ausgeschlossen.",
+      "trend": "neutral",
+      "kommentar": "Rang 5, Trend von positiv auf neutral. Mastercard auf 57,4 gefallen (Kapitalfluss 12), Kurs 2,6 % unter der SMA20. Visa mit bärischem Optionsflow ausgeschlossen.",
       "kandidaten": [
         {"name": "Mastercard", "empfehlung": "Beobachten"},
         {"name": "Visa", "empfehlung": "Kein Einstieg"}
@@ -53,36 +54,56 @@
     {
       "sektor": "Utilities",
       "trend": "neutral",
-      "kommentar": "Rang 6; Duke Energy unter die SMA50 gefallen (Score 49,8, Kein Setup) – aus der Kandidatenliste ausgeschieden.",
+      "kommentar": "Rang 6; Duke Energy 52,5 wieder knapp in der Beobachten-Zone, RSI 25 überverkauft, Kapitalfluss 8.",
       "kandidaten": [
-        {"name": "Duke Energy", "empfehlung": "Kein Einstieg"}
+        {"name": "Duke Energy", "empfehlung": "Beobachten"}
       ]
     },
     {
       "sektor": "Transportation",
       "trend": "neutral",
-      "kommentar": "Rang 7; Union Pacific 55,6 (Beobachten), 4,2 % unter der SMA20 und unter der SMA50. UPS (United Parcel Service) nach 15 Handelstagen per Zeitlimit ausgeschieden (58,3).",
+      "kommentar": "Rang 7; UPS (United Parcel Service) 59,3 mit bullischem Optionsflow, 4,5 % unter der SMA20. Union Pacific 50,7 knapp über der Schwelle.",
       "kandidaten": [
-        {"name": "Union Pacific", "empfehlung": "Beobachten"},
-        {"name": "UPS (United Parcel Service)", "empfehlung": "Kein Einstieg"}
+        {"name": "UPS (United Parcel Service)", "empfehlung": "Beobachten"},
+        {"name": "Union Pacific", "empfehlung": "Beobachten"}
+      ]
+    },
+    {
+      "sektor": "MedTech",
+      "trend": "neutral",
+      "kommentar": "Rang 8; Thermo Fisher Scientific 54,0 mit intaktem Trendkontext und bullischem Optionsflow, aber Kapitalfluss schwach.",
+      "kandidaten": [
+        {"name": "Thermo Fisher Scientific", "empfehlung": "Beobachten"}
       ]
     },
     {
       "sektor": "Semiconductors/AI",
       "trend": "neutral",
-      "kommentar": "Rang 10, 20 Tage −10,0 %. Broadcom 60,9 (Beobachten), 7,9 % über der SMA20 – Limit an der SMA20. AMD (Advanced Micro Devices) mit bärischem Optionsflow.",
+      "kommentar": "Rang 13, 20 Tage −10,9 %, 5 Tage relativ stärker (+2,7 Pkt. vs. S&P 500). Marvell Technology 57,5 und Broadcom 55,2 (inkl. News +3) mit starkem Kapitalfluss, aber Trendkontext 0.",
       "kandidaten": [
-        {"name": "Broadcom", "empfehlung": "Beobachten"},
-        {"name": "AMD (Advanced Micro Devices)", "empfehlung": "Kein Einstieg"}
+        {"name": "Marvell Technology", "empfehlung": "Beobachten"},
+        {"name": "Broadcom", "empfehlung": "Beobachten"}
       ]
     },
     {
       "sektor": "Software/Cloud",
       "trend": "negativ",
-      "kommentar": "Rang 15, 20 Tage −11,5 %. Oracle (Bestand) nach starken Quartalszahlen bei 100,43 € (Einstand 162,34 €), wegen zugelassener Sammelklage weiter ausgeschlossen – Depotbewertung „Prüfen“, Entscheidung beim Nutzer.",
+      "kommentar": "Rang 15, 20 Tage −11,8 %. Oracle (Bestand, 100,74 € bei Einstand 162,34 €) wegen zugelassener Sammelklage weiter ausgeschlossen.",
       "kandidaten": [
         {"name": "Oracle", "empfehlung": "Halten"}
       ]
+    },
+    {
+      "sektor": "Financials",
+      "trend": "negativ",
+      "kommentar": "Rang 16, 20 Tage −14,0 %. Kein Titel mit Setup.",
+      "kandidaten": []
+    },
+    {
+      "sektor": "Healthcare",
+      "trend": "negativ",
+      "kommentar": "Rang 18, 20 Tage −18,0 % – schwächster Sektor neben Fintech/Brokerage (Rang 19, −18,0 %).",
+      "kandidaten": []
     }
   ]
 }
