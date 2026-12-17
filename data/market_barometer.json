@@ -1,16 +1,141 @@
 {
-  "generated_at_utc": "2026-12-16T16:55:00Z",
+  "generated_at_utc": "2026-12-17T14:02:34Z",
   "status": "RISK-OFF",
-  "begruendung": "RISK-OFF: 0/5 Kriterien erfüllt, Override S&P 500 unter SMA200. S&P 500 7,33 % unter der SMA50, Nasdaq 2,49 % unter der SMA20, VIX 24,97, nur 14 % der Watchlist über der SMA50 und 6 % im 5-Tage-Plus. Keine neuen Positionen; RTX (Raytheon) fiel im Hold-Test durch und unter die SMA50. Stärkste Sektoren bleiben Cybersecurity, Payments und MedTech.",
-  "kurzbegruendung": "RISK-OFF (0/5, S&P 500 unter SMA200, VIX 24,97) – kein Trade heute, keine Swing-Positionen offen.",
+  "begruendung": "RISK-OFF: 0/5 Kriterien erfüllt, Override S&P 500 unter SMA200. S&P 500 6,44 % unter der SMA50, Nasdaq 1,14 % unter der SMA20, VIX 22,2 (über 20, aber 7,26 % unter seiner SMA20), 24 % der Watchlist über der SMA50, nur 14 % im 5-Tage-Plus. US-10J-Rendite 4,95 % (nur Info). Gegenüber gestern leichte Entspannung (VIX von 24,97 auf 22,2, Breite über SMA50 von 14 auf 24 %), aber keine neuen Positionen. Sieben Titel erreichen Kauf-Niveau (Thermo Fisher Scientific 76,7 vorn) – sie stehen für einen Regimewechsel bereit. Rohstoffe: Ampel ROT, keine Rotation in Edelmetalle.",
+  "kurzbegruendung": "RISK-OFF (0/5, S&P 500 unter SMA200, VIX 22,2) – keine neuen Positionen; Thermo Fisher Scientific bestes Setup.",
   "sektor_rotation": [
-    {"sektor": "Cybersecurity", "trend": "positiv", "kommentar": "Rang 1, aber Titel überdehnt bzw. durch Übernahme verzerrt; Hold-Tests heute alle nicht bestanden.", "kandidaten": [{"name": "Fortinet", "empfehlung": "Beobachten"}, {"name": "Palo Alto Networks", "empfehlung": "Kein Einstieg"}, {"name": "Zscaler", "empfehlung": "Kein Einstieg"}]},
-    {"sektor": "Payments", "trend": "positiv", "kommentar": "Rang 2; Visa mit Feed-Score 72,9, Mastercard mit bestandenem Hold-Test – beide warten auf einen Regimewechsel.", "kandidaten": [{"name": "Visa", "empfehlung": "Beobachten"}, {"name": "Mastercard", "empfehlung": "Beobachten"}]},
-    {"sektor": "MedTech", "trend": "positiv", "kommentar": "Rang 3; Thermo Fisher Scientific mit Hold-Test 4/4, Kapitalfluss aber rot.", "kandidaten": [{"name": "Thermo Fisher Scientific", "empfehlung": "Beobachten"}]},
-    {"sektor": "Defense/Industrials", "trend": "neutral", "kommentar": "RTX (Raytheon) trotz Großaufträgen unter die SMA50 gefallen, Hold-Test 1/4 bei hohem Volumen.", "kandidaten": [{"name": "RTX (Raytheon)", "empfehlung": "Kein Einstieg"}]},
-    {"sektor": "Defense", "trend": "neutral", "kommentar": "Lockheed Martin mit bärischem Optionsflow und unter der SMA50, General Dynamics mit zu geringem Volumen.", "kandidaten": [{"name": "Lockheed Martin", "empfehlung": "Kein Einstieg"}, {"name": "General Dynamics", "empfehlung": "Kein Einstieg"}]},
-    {"sektor": "Transportation", "trend": "neutral", "kommentar": "Union Pacific mit bullischem Optionsflow, Kurs aber rund 5 % unter der SMA20; UPS ohne Setup.", "kandidaten": [{"name": "Union Pacific", "empfehlung": "Beobachten"}, {"name": "UPS (United Parcel Service)", "empfehlung": "Kein Einstieg"}]},
-    {"sektor": "Semiconductors/AI", "trend": "neutral", "kommentar": "Broadcom mit starkem Kapitalfluss, aber Trendkontext rot und Eröffnungs-Gap abverkauft; Marvell ohne Setup.", "kandidaten": [{"name": "Broadcom", "empfehlung": "Beobachten"}, {"name": "Marvell Technology", "empfehlung": "Kein Einstieg"}]},
-    {"sektor": "Utilities", "trend": "neutral", "kommentar": "Duke Energy überverkauft, aber ohne institutionellen Zufluss (Kein Setup).", "kandidaten": [{"name": "Duke Energy", "empfehlung": "Kein Einstieg"}]}
+    {
+      "sektor": "Cybersecurity",
+      "trend": "positiv",
+      "kommentar": "Rang 1 (RS 20 Tage +38,88 Pkt.), aber Fortinet und Palo Alto Networks überdehnt, Zscaler durch Übernahme verzerrt.",
+      "kandidaten": [
+        {
+          "name": "Fortinet",
+          "empfehlung": "Beobachten"
+        },
+        {
+          "name": "Zscaler",
+          "empfehlung": "Kein Einstieg"
+        },
+        {
+          "name": "Palo Alto Networks",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
+      "sektor": "MedTech",
+      "trend": "positiv",
+      "kommentar": "Rang 2; Thermo Fisher Scientific mit dem besten Score des Tages (76,7), Kapitalfluss aber rot.",
+      "kandidaten": [
+        {
+          "name": "Thermo Fisher Scientific",
+          "empfehlung": "Beobachten"
+        }
+      ]
+    },
+    {
+      "sektor": "Payments",
+      "trend": "neutral",
+      "kommentar": "Rang 3; Visa (70,4) und Mastercard (65,6) jeweils Kauf – solide, warten auf einen Regimewechsel.",
+      "kandidaten": [
+        {
+          "name": "Visa",
+          "empfehlung": "Beobachten"
+        },
+        {
+          "name": "Mastercard",
+          "empfehlung": "Beobachten"
+        }
+      ]
+    },
+    {
+      "sektor": "Defense/Industrials",
+      "trend": "neutral",
+      "kommentar": "Rang 4; RTX (Raytheon) dank Großaufträgen (News +6) bei 67,1, Kapitalfluss-Ampel rot.",
+      "kandidaten": [
+        {
+          "name": "RTX (Raytheon)",
+          "empfehlung": "Beobachten"
+        }
+      ]
+    },
+    {
+      "sektor": "Semiconductors/AI",
+      "trend": "positiv",
+      "kommentar": "Rang 5, 5 Tage +0,93 % (stärkster Sektor kurzfristig); Broadcom und Marvell Technology aber über 9 % über der SMA20.",
+      "kandidaten": [
+        {
+          "name": "Broadcom",
+          "empfehlung": "Beobachten"
+        },
+        {
+          "name": "Marvell Technology",
+          "empfehlung": "Beobachten"
+        }
+      ]
+    },
+    {
+      "sektor": "Consumer Discretionary",
+      "trend": "positiv",
+      "kommentar": "Rang 6; Amazon und Tesla ausgeschlossen, Home Depot ebenfalls – kein Kandidat.",
+      "kandidaten": []
+    },
+    {
+      "sektor": "Defense",
+      "trend": "neutral",
+      "kommentar": "Rang 7; General Dynamics mit 72,5 Kauf – solide, Lockheed Martin und Northrop Grumman ausgeschlossen.",
+      "kandidaten": [
+        {
+          "name": "General Dynamics",
+          "empfehlung": "Beobachten"
+        }
+      ]
+    },
+    {
+      "sektor": "Transportation",
+      "trend": "neutral",
+      "kommentar": "Rang 9; UPS mit bullischem Optionsflow, Kurs 3,91 % unter der SMA20.",
+      "kandidaten": [
+        {
+          "name": "UPS (United Parcel Service)",
+          "empfehlung": "Beobachten"
+        }
+      ]
+    },
+    {
+      "sektor": "Insurance",
+      "trend": "negativ",
+      "kommentar": "Rang 10, Trend negativ; Progressive mit bärischem Optionsflow ausgeschlossen.",
+      "kandidaten": [
+        {
+          "name": "Progressive",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
+      "sektor": "Software/Cloud",
+      "trend": "neutral",
+      "kommentar": "Rang 11, 20 Tage −7,33 %; Oracle (Bestand) ausgeschlossen wegen Sammelklage, Palantir nur knapp Beobachten.",
+      "kandidaten": [
+        {
+          "name": "Oracle",
+          "empfehlung": "Halten"
+        }
+      ]
+    },
+    {
+      "sektor": "Energy",
+      "trend": "negativ",
+      "kommentar": "Rang 18, 20 Tage −11,47 %.",
+      "kandidaten": []
+    },
+    {
+      "sektor": "Fintech/Brokerage",
+      "trend": "negativ",
+      "kommentar": "Schwächster Sektor (5 Tage −16,25 %).",
+      "kandidaten": []
+    }
   ]
 }
