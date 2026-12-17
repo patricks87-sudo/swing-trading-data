@@ -1,20 +1,20 @@
 {
-  "generated_at_utc": "2026-12-17T16:20:00Z",
+  "generated_at_utc": "2026-12-17T16:48:49Z",
   "status": "RISK-OFF",
-  "begruendung": "RISK-OFF: 2/5 Kriterien erfüllt, Override S&P 500 unter SMA200 – keine neuen Positionen. Starke Sitzung: S&P 500 seit Eröffnung +1,23 % (Tag +2,37 %), Nasdaq +3,23 %, Halbleiter (SOXX) +6,2 %; 48 von 50 Watchlist-Werten im Plus. Nasdaq 2,05 % über der SMA20 und 52 % der Watchlist im 5-Tage-Plus (beide Kriterien erfüllt), aber S&P 500 4,06 % unter der SMA50, VIX 21,14 (über 20) und nur 28 % der Watchlist über der SMA50. US-10J-Rendite 4,97 % (nur Info). Hold-Test: Die Rally wird von Halbleitern getragen – Broadcom, Marvell Technology und UPS bestehen 4/4, sind aber überdehnt bzw. Beobachten. Die defensiven Kauf-Kandidaten (Thermo Fisher Scientific, General Dynamics, RTX) bleiben hinter dem Markt zurück und fallen durch; Visa, Mastercard und Zscaler nur Teilweise (Limit). Bei Regimewechsel bleibt Thermo Fisher Scientific erster Kandidat. Rohstoffe: Ampel ROT (1/6), keine Rotation in Edelmetalle.",
-  "kurzbegruendung": "RISK-OFF (2/5, S&P 500 unter SMA200) trotz Rally (S&P 500 +1,23 % seit Eröffnung) – keine neuen Positionen.",
+  "begruendung": "RISK-OFF: 2/5 Kriterien erfüllt, Override S&P 500 unter SMA200 – keine neuen Positionen. Starke Erholung zum Abend: S&P 500 +2,73 %, Nasdaq +3,72 %, Halbleiter-Proxy +6,6 %, 47 von 50 Watchlist-Werten im Plus. Nasdaq 2,51 % über der SMA20 und 52 % der Watchlist im 5-Tage-Plus (erfüllt), aber S&P 500 3,73 % unter der SMA50, VIX 20,95 (knapp über 20) und nur 28 % der Watchlist über der SMA50. US-10J-Rendite 4,97 % (nur Info). P1: Kein Trade heute; keine Swing-Positionen offen, freies Risiko 375 €. Erster Kandidat bei Regimewechsel bleibt Thermo Fisher Scientific. Rohstoff-Ampel ROT (1/6), keine Rotation in Edelmetalle.",
+  "kurzbegruendung": "RISK-OFF (2/5, S&P 500 unter SMA200) trotz Rally (S&P 500 +2,73 %) – kein Trade, Thermo Fisher bleibt erster Kandidat.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "positiv",
-      "kommentar": "Rang 1 (RS 20 Tage +28,84 Pkt.); Zscaler Teilweise (3/4) – Limit an der SMA20 (239,09 €); Fortinet nicht bestanden (1/4), 12,43 % über der SMA20; Palo Alto Networks wegen bärischem Optionsflow ausgeschlossen.",
+      "kommentar": "Rang 1 (RS 20 Tage +29,08 Pkt.); Fortinet live Kauf – solide, aber 13,24 % über der SMA20; Zscaler überdehnt (Deal-Spread CrowdStrike); Palo Alto Networks wegen bärischem Optionsflow ausgeschlossen.",
       "kandidaten": [
         {
-          "name": "Zscaler",
+          "name": "Fortinet",
           "empfehlung": "Beobachten"
         },
         {
-          "name": "Fortinet",
+          "name": "Zscaler",
           "empfehlung": "Beobachten"
         },
         {
@@ -26,7 +26,7 @@
     {
       "sektor": "Semiconductors/AI",
       "trend": "positiv",
-      "kommentar": "Rang 2, 5 Tage +12,79 %, SOXX heute +6,2 %; Broadcom und Marvell Technology bestehen den Hold-Test 4/4, sind aber 14,79 % bzw. 17,05 % über der SMA20 – nicht hinterherlaufen, Limit an der SMA20.",
+      "kommentar": "Rang 2, 5 Tage +13,05 %, heute +6,6 %; Broadcom (15,11 % über der SMA20) und Marvell Technology (16,86 %) überdehnt – Limit an der SMA20, nicht hinterherlaufen.",
       "kandidaten": [
         {
           "name": "Broadcom",
@@ -41,7 +41,7 @@
     {
       "sektor": "MedTech",
       "trend": "positiv",
-      "kommentar": "Rang 3; Thermo Fisher Scientific (Feed-Score 81,1, Kauf – hohe Qualität) fällt im Hold-Test durch (1/4, −0,97 % seit Eröffnung) – bestes Setup, wartet auf Regimewechsel.",
+      "kommentar": "Rang 3; Thermo Fisher Scientific live 81,0 (Kauf – hohe Qualität) – bestes Setup, Hold-Test heute 1/4, wartet auf Regimewechsel.",
       "kandidaten": [
         {
           "name": "Thermo Fisher Scientific",
@@ -50,15 +50,9 @@
       ]
     },
     {
-      "sektor": "Industrials/Infrastructure",
-      "trend": "positiv",
-      "kommentar": "Rang 5; United Rentals wegen Ø-Volumen unter 1 Mio. ausgeschlossen, kein P4-Kandidat.",
-      "kandidaten": []
-    },
-    {
       "sektor": "Payments",
       "trend": "neutral",
-      "kommentar": "Rang 6 (5 Tage −2,53 %); Visa und Mastercard Teilweise (2/4) über VWAP, aber schwächer als der S&P 500 – im Feed nur noch Beobachten (63,6 bzw. 54,7).",
+      "kommentar": "Rang 8, 5 Tage −2,78 %; Visa (61,6) und Mastercard (52,7) live nur Beobachten, Kapitalfluss rot, Trend über der SMA50 intakt.",
       "kandidaten": [
         {
           "name": "Visa",
@@ -71,20 +65,9 @@
       ]
     },
     {
-      "sektor": "Defense",
-      "trend": "neutral",
-      "kommentar": "Rang 9, 5 Tage −5,11 %; General Dynamics nicht bestanden (1/4) und im Feed ausgeschlossen (Ø-Volumen unter 1 Mio.).",
-      "kandidaten": [
-        {
-          "name": "General Dynamics",
-          "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
       "sektor": "Software/Cloud",
       "trend": "neutral",
-      "kommentar": "Rang 10; Oracle (Bestand) +5,32 %, bleibt wegen Sammelklage ausgeschlossen.",
+      "kommentar": "Rang 9; Oracle (Bestand) live 13,58 % über der SMA20, wegen Sammelklage weiter ausgeschlossen – Bestandsposition zur Prüfung.",
       "kandidaten": [
         {
           "name": "Oracle",
@@ -93,9 +76,20 @@
       ]
     },
     {
+      "sektor": "Defense",
+      "trend": "neutral",
+      "kommentar": "Rang 10, 5 Tage −5,2 %; General Dynamics live 75,9, aber ausgeschlossen (Ø-Volumen unter 1 Mio. Aktien).",
+      "kandidaten": [
+        {
+          "name": "General Dynamics",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
       "sektor": "Defense/Industrials",
       "trend": "neutral",
-      "kommentar": "Rang 11; RTX (Raytheon) zum zweiten Mal nicht bestanden (1/4), im Feed jetzt wegen bärischem Optionsflow ausgeschlossen.",
+      "kommentar": "Rang 11; RTX (Raytheon) live 44,4 und ausgeschlossen (Optionsflow bärisch).",
       "kandidaten": [
         {
           "name": "RTX (Raytheon)",
@@ -104,32 +98,15 @@
       ]
     },
     {
-      "sektor": "Insurance",
-      "trend": "negativ",
-      "kommentar": "Rang 12; Progressive mit bärischem Optionsflow ausgeschlossen.",
-      "kandidaten": [
-        {
-          "name": "Progressive",
-          "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
       "sektor": "Transportation",
       "trend": "negativ",
-      "kommentar": "Rang 14; UPS besteht den Hold-Test 4/4 mit erhöhtem Volumen (1,42×), P4-Stufe aber nur Beobachten.",
+      "kommentar": "Rang 13; UPS (United Parcel Service) live 62,8 (Beobachten), Hold-Test 4/4 mit 1,42× Volumen – für den nächsten P4-Lauf vormerken.",
       "kandidaten": [
         {
           "name": "UPS (United Parcel Service)",
           "empfehlung": "Beobachten"
         }
       ]
-    },
-    {
-      "sektor": "Energy",
-      "trend": "negativ",
-      "kommentar": "Schwächster Sektor (Rang 19, 5 Tage −6,8 %).",
-      "kandidaten": []
     }
   ]
 }
