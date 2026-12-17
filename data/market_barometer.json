@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-17T14:02:34Z",
+  "generated_at_utc": "2026-12-17T14:45:00Z",
   "status": "RISK-OFF",
-  "begruendung": "RISK-OFF: 0/5 Kriterien erfüllt, Override S&P 500 unter SMA200. S&P 500 6,44 % unter der SMA50, Nasdaq 1,14 % unter der SMA20, VIX 22,2 (über 20, aber 7,26 % unter seiner SMA20), 24 % der Watchlist über der SMA50, nur 14 % im 5-Tage-Plus. US-10J-Rendite 4,95 % (nur Info). Gegenüber gestern leichte Entspannung (VIX von 24,97 auf 22,2, Breite über SMA50 von 14 auf 24 %), aber keine neuen Positionen. Sieben Titel erreichen Kauf-Niveau (Thermo Fisher Scientific 76,7 vorn) – sie stehen für einen Regimewechsel bereit. Rohstoffe: Ampel ROT, keine Rotation in Edelmetalle.",
-  "kurzbegruendung": "RISK-OFF (0/5, S&P 500 unter SMA200, VIX 22,2) – keine neuen Positionen; Thermo Fisher Scientific bestes Setup.",
+  "begruendung": "RISK-OFF: 1/5 Kriterien erfüllt, Override S&P 500 unter SMA200. Zur Eröffnung klar freundlich: S&P 500 +1,38 %, Nasdaq +1,96 %, Halbleiter (SOXX) +4,21 %; 39 von 50 Watchlist-Werten im Plus. Damit liegt der Nasdaq wieder 0,87 % über der SMA20 (Kriterium erfüllt), S&P 500 aber weiter 4,97 % unter der SMA50, VIX 22,02 (über 20), nur 22 % der Watchlist über der SMA50 und 48 % im 5-Tage-Plus. US-10J-Rendite 4,95 % (nur Info). Keine neuen Positionen. Eröffnung der P4-Kandidaten ohne Warnhinweis: keiner mehr als 1 × ATR unter dem Vortagesschluss, keiner unter dem Stop. Thermo Fisher Scientific eröffnet +0,71 % am geplanten Einstieg (657,67 €). Fortinet, Broadcom, Marvell Technology (je über 12 % über der SMA20) und Zscaler (4,8 %) eröffnen fester – nicht hinterherlaufen, Limit an der SMA20 behalten. Neu im Feed: General Dynamics (Ø-Volumen unter 1 Mio.) und Marvell Technology (Optionsflow bärisch) ausgeschlossen, RTX (Raytheon) auf Kein Setup gefallen. Rohstoffe: Ampel ROT, keine Rotation in Edelmetalle.",
+  "kurzbegruendung": "RISK-OFF (1/5, S&P 500 unter SMA200) trotz freundlicher Eröffnung (Nasdaq +1,96 %) – keine neuen Positionen.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "positiv",
-      "kommentar": "Rang 1 (RS 20 Tage +38,88 Pkt.), aber Fortinet und Palo Alto Networks überdehnt, Zscaler durch Übernahme verzerrt.",
+      "kommentar": "Rang 1 (RS 20 Tage +29,82 Pkt.); Fortinet (+1,76 %, 12,89 % über der SMA20) und Zscaler (+2,22 %, 4,8 % über der SMA20, Übernahme durch CrowdStrike) eröffnen fester – Limit an der SMA20 behalten.",
       "kandidaten": [
         {
           "name": "Fortinet",
@@ -24,9 +24,24 @@
       ]
     },
     {
+      "sektor": "Semiconductors/AI",
+      "trend": "positiv",
+      "kommentar": "Rang 2, 5 Tage +10,77 %; Broadcom (+2,57 %) und Marvell Technology (+4,11 %) eröffnen über 12 % über der SMA20 – nicht hinterherlaufen. Marvell Technology jetzt wegen bärischem Optionsflow ausgeschlossen.",
+      "kandidaten": [
+        {
+          "name": "Broadcom",
+          "empfehlung": "Beobachten"
+        },
+        {
+          "name": "Marvell Technology",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
       "sektor": "MedTech",
       "trend": "positiv",
-      "kommentar": "Rang 2; Thermo Fisher Scientific mit dem besten Score des Tages (76,7), Kapitalfluss aber rot.",
+      "kommentar": "Rang 3; Thermo Fisher Scientific eröffnet +0,71 % am Einstieg 657,67 € (Stop 621,59 €), Feed-Score 82,9 – bestes Setup, wartet auf Regimewechsel.",
       "kandidaten": [
         {
           "name": "Thermo Fisher Scientific",
@@ -37,7 +52,7 @@
     {
       "sektor": "Payments",
       "trend": "neutral",
-      "kommentar": "Rang 3; Visa (70,4) und Mastercard (65,6) jeweils Kauf – solide, warten auf einen Regimewechsel.",
+      "kommentar": "Rang 4; Visa (−0,09 %) und Mastercard (−0,30 %) eröffnen kaum verändert unter der SMA20, Mastercard im Feed auf Beobachten (56,5).",
       "kandidaten": [
         {
           "name": "Visa",
@@ -50,66 +65,18 @@
       ]
     },
     {
-      "sektor": "Defense/Industrials",
-      "trend": "neutral",
-      "kommentar": "Rang 4; RTX (Raytheon) dank Großaufträgen (News +6) bei 67,1, Kapitalfluss-Ampel rot.",
-      "kandidaten": [
-        {
-          "name": "RTX (Raytheon)",
-          "empfehlung": "Beobachten"
-        }
-      ]
-    },
-    {
-      "sektor": "Semiconductors/AI",
+      "sektor": "Industrials",
       "trend": "positiv",
-      "kommentar": "Rang 5, 5 Tage +0,93 % (stärkster Sektor kurzfristig); Broadcom und Marvell Technology aber über 9 % über der SMA20.",
-      "kandidaten": [
-        {
-          "name": "Broadcom",
-          "empfehlung": "Beobachten"
-        },
-        {
-          "name": "Marvell Technology",
-          "empfehlung": "Beobachten"
-        }
-      ]
-    },
-    {
-      "sektor": "Consumer Discretionary",
-      "trend": "positiv",
-      "kommentar": "Rang 6; Amazon und Tesla ausgeschlossen, Home Depot ebenfalls – kein Kandidat.",
+      "kommentar": "Rang 5; Caterpillar nur Beobachten (56,6), kein P4-Kandidat.",
       "kandidaten": []
     },
     {
       "sektor": "Defense",
       "trend": "neutral",
-      "kommentar": "Rang 7; General Dynamics mit 72,5 Kauf – solide, Lockheed Martin und Northrop Grumman ausgeschlossen.",
+      "kommentar": "Rang 7, 5 Tage −5,48 %; General Dynamics eröffnet +0,13 %, im Feed jetzt ausgeschlossen (Ø-Volumen unter 1 Mio. Aktien).",
       "kandidaten": [
         {
           "name": "General Dynamics",
-          "empfehlung": "Beobachten"
-        }
-      ]
-    },
-    {
-      "sektor": "Transportation",
-      "trend": "neutral",
-      "kommentar": "Rang 9; UPS mit bullischem Optionsflow, Kurs 3,91 % unter der SMA20.",
-      "kandidaten": [
-        {
-          "name": "UPS (United Parcel Service)",
-          "empfehlung": "Beobachten"
-        }
-      ]
-    },
-    {
-      "sektor": "Insurance",
-      "trend": "negativ",
-      "kommentar": "Rang 10, Trend negativ; Progressive mit bärischem Optionsflow ausgeschlossen.",
-      "kandidaten": [
-        {
-          "name": "Progressive",
           "empfehlung": "Kein Einstieg"
         }
       ]
@@ -117,7 +84,7 @@
     {
       "sektor": "Software/Cloud",
       "trend": "neutral",
-      "kommentar": "Rang 11, 20 Tage −7,33 %; Oracle (Bestand) ausgeschlossen wegen Sammelklage, Palantir nur knapp Beobachten.",
+      "kommentar": "Rang 8; Oracle (Bestand) eröffnet +4,58 %, bleibt wegen Sammelklage ausgeschlossen.",
       "kandidaten": [
         {
           "name": "Oracle",
@@ -126,15 +93,48 @@
       ]
     },
     {
+      "sektor": "Defense/Industrials",
+      "trend": "neutral",
+      "kommentar": "Rang 10; RTX (Raytheon) eröffnet −0,15 %, Feed-Score auf 45,9 (Kein Setup) gefallen.",
+      "kandidaten": [
+        {
+          "name": "RTX (Raytheon)",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
+      "sektor": "Insurance",
+      "trend": "negativ",
+      "kommentar": "Rang 12; Progressive mit bärischem Optionsflow ausgeschlossen.",
+      "kandidaten": [
+        {
+          "name": "Progressive",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
+      "sektor": "Transportation",
+      "trend": "negativ",
+      "kommentar": "Rang 13; UPS eröffnet +1,69 % (0,66 × ATR), weiter 2,22 % unter der SMA20, Beobachten (64,3).",
+      "kandidaten": [
+        {
+          "name": "UPS (United Parcel Service)",
+          "empfehlung": "Beobachten"
+        }
+      ]
+    },
+    {
       "sektor": "Energy",
       "trend": "negativ",
-      "kommentar": "Rang 18, 20 Tage −11,47 %.",
+      "kommentar": "Rang 18, 20 Tage −6,2 %.",
       "kandidaten": []
     },
     {
       "sektor": "Fintech/Brokerage",
       "trend": "negativ",
-      "kommentar": "Schwächster Sektor (5 Tage −16,25 %).",
+      "kommentar": "Schwächster Sektor (20 Tage −10,87 %).",
       "kandidaten": []
     }
   ]
