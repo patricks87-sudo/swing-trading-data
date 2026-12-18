@@ -1,109 +1,125 @@
 {
-  "generated_at_utc": "2026-12-17T16:20:00Z",
-  "run_date": "2026-12-17",
+  "generated_at_utc": "2026-12-18T16:17:17Z",
+  "run_date": "2026-12-18",
   "ergebnis": "Trade möglich",
-  "kurzbegruendung": "Formal Trade möglich (nur Limit-Orders), praktisch aber kein Einstieg: Regime RISK-OFF (2/5, S&P 500 unter SMA200) erlaubt 0 neue Positionen. S&P 500 seit Eröffnung +1,23 %. Hold-Test bestanden nur bei Broadcom, UPS und Marvell Technology (alle P4-Stufe Beobachten/Überdehnt → nein); Visa, Zscaler und Mastercard Teilweise → Limit; Thermo Fisher Scientific, General Dynamics, Fortinet und RTX (Raytheon) nicht bestanden. Kein Second-Chance-Kandidat (Score ≥ 65 ohne Ausschluss außerhalb der P4-Liste).",
+  "kurzbegruendung": "Formal Trade möglich (nur Limit-Orders), praktisch aber kein Einstieg: Regime RISK-OFF (3/5, Override S&P 500 unter SMA200) erlaubt 0 neue Positionen. S&P 500 seit Eröffnung +1,21 %. Hold-Test bestanden bei 8 von 10 Kandidaten, nur Marvell Technology und Progressive Teilweise; kein Kandidat mit Einstieg am aktuellen Kurs (Amazon und CrowdStrike laufen von der SMA20 weg, General Dynamics wieder wegen Volumen ausgeschlossen). Limit an der SMA20: Thermo Fisher Scientific, Amazon, Palantir Technologies, Zscaler, CrowdStrike. Second-Chance-Hinweis für den nächsten P4-Lauf: UPS (United Parcel Service, 69,5, Kauf – solide) und Broadcom (66,4, Überdehnt).",
   "kandidaten": [
     {
       "ticker": "TMO",
       "name": "Thermo Fisher Scientific",
       "sector": "MedTech",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": true
-      },
-      "vwap": 704.71,
-      "relatives_volumen": 1.0,
-      "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (1/4): −0,97 % seit Eröffnung, unter VWAP (658,90 €) und 2,21 Prozentpunkte schwächer als der S&P 500, nur das Volumen liegt im Schnitt (1,00×). Trotz P4-Stufe „Kauf – hohe Qualität“ heute kein Einstieg; bleibt bestes Setup und erster Kandidat bei Regimewechsel."
-    },
-    {
-      "ticker": "GD",
-      "name": "General Dynamics",
-      "sector": "Defense",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": true,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 359.55,
-      "relatives_volumen": 0.81,
-      "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (1/4): zwar über der Eröffnung (+0,88 %), aber knapp unter VWAP (336,18 €), schwächer als der S&P 500 und Volumen unter Schnitt (0,81×). Im heutigen Feed zudem ausgeschlossen (Ø-Volumen unter 1 Mio. Aktien)."
-    },
-    {
-      "ticker": "V",
-      "name": "Visa",
-      "sector": "Payments",
-      "status": "Teilweise",
+      "status": "Bestanden",
       "checks": {
         "ueber_vwap": true,
         "ueber_eroeffnung": true,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": false
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": true
       },
-      "vwap": 420.52,
-      "relatives_volumen": 0.93,
+      "vwap": 712.16,
+      "relatives_volumen": 1.76,
       "einstieg_heute": "limit",
-      "begruendung": "Teilweise (2/4): über VWAP (393,19 €) und Eröffnung (+0,89 %), aber 0,35 Prozentpunkte schwächer als der S&P 500 und Volumen unter Schnitt (0,93×). P4-Stufe „Kauf – solide“ → Limit-Order am Einstieg 394,07 € (Stop 380,23 €); im aktuellen Feed nur noch Beobachten (63,6), wegen RISK-OFF in P1 keine neue Position."
+      "begruendung": "Bestanden (4/4): +1,33 % seit Eröffnung, VWAP 664,45 €, 0,12 Prozentpunkte stärker als der S&P 500, Volumen 1,76×. P4-Stufe „Kauf – hohe Qualität“, Einstieg als Limit an der SMA20 → Limit-Order bei 644,60 € (Stop 607,51 €); im Feed weiter bestes Setup (81,3). Wegen RISK-OFF in P1 keine neue Position – erster Kandidat bei Regimewechsel."
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "sector": "Cybersecurity",
+      "status": "Bestanden",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 494.46,
+      "relatives_volumen": 1.91,
+      "einstieg_heute": "nein",
+      "begruendung": "Bestanden (4/4): +4,21 % seit Eröffnung, VWAP 461,33 €, 3,00 Prozentpunkte stärker als der S&P 500, Volumen 1,91×. P4-Stufe Überdehnt (Kurs 18,13 % über der SMA20) – kein Einstieg, nicht hinterherlaufen; Limit an der SMA20 (394,61 €)."
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "sector": "Consumer Discretionary",
+      "status": "Bestanden",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 261.96,
+      "relatives_volumen": 1.68,
+      "einstieg_heute": "limit",
+      "begruendung": "Bestanden (4/4): +1,70 % seit Eröffnung, VWAP 244,41 €, 0,49 Prozentpunkte stärker als der S&P 500, Volumen 1,68×. P4-Stufe „Kauf – solide“; durch den Anstieg liegt der Einstieg im Feed jetzt als Limit an der SMA20 (238,11 €, Stop 224,51 €) statt am aktuellen Kurs, im Feed nur noch Beobachten (56,5). Wegen RISK-OFF in P1 keine neue Position."
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies",
+      "sector": "Software/Cloud",
+      "status": "Bestanden",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 203.51,
+      "relatives_volumen": 5.31,
+      "einstieg_heute": "limit",
+      "begruendung": "Bestanden (4/4): +5,58 % seit Eröffnung, VWAP 189,87 €, 4,37 Prozentpunkte stärker als der S&P 500, Volumen 5,31×. P4-Stufe „Kauf – solide“ → Limit an der SMA20 (165,13 €, Stop 149,25 €); Kurs inzwischen 15,72 % über der SMA20 und im Feed Überdehnt (68,0) – nicht hinterherlaufen. Wegen RISK-OFF in P1 keine neue Position."
     },
     {
       "ticker": "FTNT",
       "name": "Fortinet",
       "sector": "Cybersecurity",
-      "status": "Nicht bestanden",
+      "status": "Bestanden",
       "checks": {
         "ueber_vwap": true,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 176.21,
-      "relatives_volumen": 0.8,
-      "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (1/4): leicht unter der Eröffnung (−0,46 %), nur knapp über VWAP (164,76 €), 1,70 Prozentpunkte schwächer als der S&P 500, Volumen 0,80×. Kein Einstieg heute; Kurs weiter 12,43 % über der SMA20 – Limit an der SMA20 (146,72 €) bleibt der Plan."
-    },
-    {
-      "ticker": "RTX",
-      "name": "RTX (Raytheon)",
-      "sector": "Defense/Industrials",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
         "ueber_eroeffnung": true,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": false
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": true
       },
-      "vwap": 197.1,
-      "relatives_volumen": 0.96,
+      "vwap": 190.97,
+      "relatives_volumen": 3.2,
       "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (1/4): +0,53 % seit Eröffnung, aber unter VWAP (184,29 €), schwächer als der S&P 500 und Volumen unter Schnitt (0,96×) – zweiter Tag in Folge durchgefallen. Im heutigen Feed zudem ausgeschlossen (Optionsflow bärisch)."
+      "begruendung": "Bestanden (4/4): +6,56 % seit Eröffnung, VWAP 178,18 €, 5,35 Prozentpunkte stärker als der S&P 500, Volumen 3,20×. P4-Stufe Überdehnt (Kurs 22,33 % über der SMA20) – kein Einstieg; Limit an der SMA20 (149,57 €) bleibt der Plan."
     },
     {
       "ticker": "ZS",
       "name": "Zscaler",
       "sector": "Cybersecurity",
-      "status": "Teilweise",
+      "status": "Bestanden",
       "checks": {
         "ueber_vwap": true,
         "ueber_eroeffnung": true,
-        "staerker_als_sp500": false,
+        "staerker_als_sp500": true,
         "volumen_ueber_schnitt": true
       },
-      "vwap": 267.64,
-      "relatives_volumen": 1.01,
+      "vwap": 287.15,
+      "relatives_volumen": 1.65,
       "einstieg_heute": "limit",
-      "begruendung": "Teilweise (3/4): über VWAP (250,24 €) und Eröffnung (+0,65 %), Volumen leicht über Schnitt (1,01×), nur schwächer als der S&P 500. P4-Stufe „Kauf – solide“ → Limit an der SMA20 (239,09 €, Kurs 5,01 % darüber); Kurs folgt wegen der CrowdStrike-Übernahme dem Deal-Spread, in P1 wegen RISK-OFF keine neue Position."
+      "begruendung": "Bestanden (4/4): +4,73 % seit Eröffnung, VWAP 267,91 €, 3,52 Prozentpunkte stärker als der S&P 500, Volumen 1,65×. P4-Stufe „Kauf – solide“ → Limit an der SMA20 (242,60 €, Stop 208,37 €); Kurs folgt wegen der CrowdStrike-Übernahme dem Deal-Spread, im Feed inzwischen Überdehnt. Wegen RISK-OFF in P1 keine neue Position."
     },
     {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Payments",
+      "ticker": "GD",
+      "name": "General Dynamics",
+      "sector": "Defense",
+      "status": "Bestanden",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 361.99,
+      "relatives_volumen": 1.13,
+      "einstieg_heute": "nein",
+      "begruendung": "Bestanden (4/4): +1,34 % seit Eröffnung, VWAP 337,74 €, 0,12 Prozentpunkte stärker als der S&P 500, Volumen 1,13×. Trotz P4-Stufe „Kauf – solide“ und Einstieg am aktuellen Kurs kein Einstieg: Im heutigen Feed wieder hart ausgeschlossen (Ø-Volumen 991.088, unter 1 Mio. Aktien)."
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "sector": "Semiconductors/AI",
       "status": "Teilweise",
       "checks": {
         "ueber_vwap": true,
@@ -111,58 +127,42 @@
         "staerker_als_sp500": false,
         "volumen_ueber_schnitt": false
       },
-      "vwap": 643.11,
-      "relatives_volumen": 0.97,
+      "vwap": 172.87,
+      "relatives_volumen": 0.99,
+      "einstieg_heute": "nein",
+      "begruendung": "Teilweise (2/4): +0,50 % seit Eröffnung, VWAP 161,29 €, 0,71 Prozentpunkte schwächer als der S&P 500, Volumen 0,99×; nicht erfüllt: stärker als S&P 500, Volumen über Schnitt. P4-Stufe Überdehnt (Kurs 16,04 % über der SMA20) – kein Einstieg; Limit an der SMA20 (139,15 €)."
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "sector": "Cybersecurity",
+      "status": "Bestanden",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 256.41,
+      "relatives_volumen": 1.84,
       "einstieg_heute": "limit",
-      "begruendung": "Teilweise (2/4): über VWAP (601,31 €) und Eröffnung (+0,52 %), aber 0,71 Prozentpunkte schwächer als der S&P 500 und Volumen unter Schnitt (0,97×). P4-Stufe „Kauf – solide“ → Limit-Order am Einstieg 601,93 € (Stop 579,95 €); im aktuellen Feed nur Beobachten (54,7), wegen RISK-OFF in P1 keine neue Position."
+      "begruendung": "Bestanden (4/4): +6,07 % seit Eröffnung, VWAP 239,23 €, 4,86 Prozentpunkte stärker als der S&P 500, Volumen 1,84×. P4-Stufe „Kauf – solide“; nach dem Anstieg liegt der Einstieg im Feed jetzt als Limit an der SMA20 (220,82 €, Stop 190,15 €), im Feed nur Beobachten (62,7). Wegen RISK-OFF in P1 keine neue Position; max. 2 je Sektor beachten."
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom",
-      "sector": "Semiconductors/AI",
-      "status": "Bestanden",
+      "ticker": "PGR",
+      "name": "Progressive",
+      "sector": "Insurance",
+      "status": "Teilweise",
       "checks": {
         "ueber_vwap": true,
         "ueber_eroeffnung": true,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": true
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": false
       },
-      "vwap": 377.66,
-      "relatives_volumen": 1.02,
+      "vwap": 226.95,
+      "relatives_volumen": 0.81,
       "einstieg_heute": "nein",
-      "begruendung": "Bestanden (4/4): +2,85 % seit Eröffnung, über VWAP (353,11 €), 1,62 Prozentpunkte stärker als der S&P 500, Volumen 1,02×. P4-Stufe Überdehnt (Kurs 14,79 % über der SMA20, drei Bulltrap-Flags) – kein Einstieg, nicht hinterherlaufen; Limit an der SMA20 (308,37 €)."
-    },
-    {
-      "ticker": "UPS",
-      "name": "UPS (United Parcel Service)",
-      "sector": "Transportation",
-      "status": "Bestanden",
-      "checks": {
-        "ueber_vwap": true,
-        "ueber_eroeffnung": true,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": true
-      },
-      "vwap": 109.6,
-      "relatives_volumen": 1.42,
-      "einstieg_heute": "nein",
-      "begruendung": "Bestanden (4/4): +1,56 % seit Eröffnung, über VWAP (102,48 €), stärker als der S&P 500 und deutlich erhöhtes Volumen (1,42×). P4-Stufe Beobachten – heute kein Einstieg, institutionelles Interesse aber für den nächsten P4-Lauf vormerken."
-    },
-    {
-      "ticker": "MRVL",
-      "name": "Marvell Technology",
-      "sector": "Semiconductors/AI",
-      "status": "Bestanden",
-      "checks": {
-        "ueber_vwap": true,
-        "ueber_eroeffnung": true,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": true
-      },
-      "vwap": 168.86,
-      "relatives_volumen": 1.56,
-      "einstieg_heute": "nein",
-      "begruendung": "Bestanden (4/4): +4,87 % seit Eröffnung, klar über VWAP (157,88 €), 3,64 Prozentpunkte stärker als der S&P 500, Volumen 1,56×. P4-Stufe Beobachten, Kurs inzwischen 17,05 % über der SMA20 (im Feed Überdehnt) – kein Einstieg, Limit an der SMA20 (137,63 €)."
+      "begruendung": "Teilweise (2/4): +0,67 % seit Eröffnung, VWAP 211,74 €, 0,54 Prozentpunkte schwächer als der S&P 500, Volumen 0,81×; nicht erfüllt: stärker als S&P 500, Volumen über Schnitt. P4-Stufe Beobachten – kein Einstieg; im heutigen Feed zudem ausgeschlossen (Optionsflow bärisch)."
     }
   ]
 }
