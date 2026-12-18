@@ -1,14 +1,18 @@
 {
-  "generated_at_utc": "2026-12-17T16:48:49Z",
+  "generated_at_utc": "2026-12-18T14:03:22Z",
   "status": "RISK-OFF",
-  "begruendung": "RISK-OFF: 2/5 Kriterien erfüllt, Override S&P 500 unter SMA200 – keine neuen Positionen. Starke Erholung zum Abend: S&P 500 +2,73 %, Nasdaq +3,72 %, Halbleiter-Proxy +6,6 %, 47 von 50 Watchlist-Werten im Plus. Nasdaq 2,51 % über der SMA20 und 52 % der Watchlist im 5-Tage-Plus (erfüllt), aber S&P 500 3,73 % unter der SMA50, VIX 20,95 (knapp über 20) und nur 28 % der Watchlist über der SMA50. US-10J-Rendite 4,97 % (nur Info). P1: Kein Trade heute; keine Swing-Positionen offen, freies Risiko 375 €. Erster Kandidat bei Regimewechsel bleibt Thermo Fisher Scientific. Rohstoff-Ampel ROT (1/6), keine Rotation in Edelmetalle.",
-  "kurzbegruendung": "RISK-OFF (2/5, S&P 500 unter SMA200) trotz Rally (S&P 500 +2,73 %) – kein Trade, Thermo Fisher bleibt erster Kandidat.",
+  "begruendung": "RISK-OFF: 2/5 Kriterien erfüllt, Override S&P 500 unter SMA200 – keine neuen Positionen. Erfüllt: Nasdaq 3,2 % über der SMA20 und 50 % der Watchlist im 5-Tage-Plus; nicht erfüllt: S&P 500 3,2 % unter der SMA50, VIX 20,77 (knapp über 20, aber 10 % unter seiner SMA20) und nur 30 % der Watchlist über der SMA50. US-10J-Rendite 4,99 % (nur Info). Die Erholung setzt sich fort (49 von 50 Watchlist-Werten zuletzt im Plus), das Regime bleibt aber wegen S&P 500 unter SMA200 gesperrt. Bestes Setup: Thermo Fisher Scientific (76,2, Kauf – hohe Qualität), dahinter Amazon (74,3) und Palantir Technologies (72,8); Zscaler wegen laufender Übernahme durch CrowdStrike um 10 Punkte korrigiert. Rohstoffe: Ampel ROT (1/6), keine Rotation in Edelmetalle.",
+  "kurzbegruendung": "RISK-OFF (2/5, S&P 500 unter SMA200) – kein Trade. Thermo Fisher bleibt erster Kandidat, dahinter Amazon.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "positiv",
-      "kommentar": "Rang 1 (RS 20 Tage +29,08 Pkt.); Fortinet live Kauf – solide, aber 13,24 % über der SMA20; Zscaler überdehnt (Deal-Spread CrowdStrike); Palo Alto Networks wegen bärischem Optionsflow ausgeschlossen.",
+      "kommentar": "Rang 1 (RS 20 Tage +29,24 Pkt.); Palo Alto Networks (Optionsflow nicht mehr bärisch) und Fortinet überdehnt, Zscaler wegen Übernahme durch CrowdStrike korrigiert (69,0), CrowdStrike Kauf – solide (65,2). Max. 2 Positionen je Sektor.",
       "kandidaten": [
+        {
+          "name": "Palo Alto Networks",
+          "empfehlung": "Beobachten"
+        },
         {
           "name": "Fortinet",
           "empfehlung": "Beobachten"
@@ -18,20 +22,16 @@
           "empfehlung": "Beobachten"
         },
         {
-          "name": "Palo Alto Networks",
-          "empfehlung": "Kein Einstieg"
+          "name": "CrowdStrike",
+          "empfehlung": "Beobachten"
         }
       ]
     },
     {
       "sektor": "Semiconductors/AI",
       "trend": "positiv",
-      "kommentar": "Rang 2, 5 Tage +13,05 %, heute +6,6 %; Broadcom (15,11 % über der SMA20) und Marvell Technology (16,86 %) überdehnt – Limit an der SMA20, nicht hinterherlaufen.",
+      "kommentar": "Rang 2, 5 Tage +15,36 %; Marvell Technology (19,86 % über der SMA20) überdehnt – Limit an der SMA20, nicht hinterherlaufen.",
       "kandidaten": [
-        {
-          "name": "Broadcom",
-          "empfehlung": "Beobachten"
-        },
         {
           "name": "Marvell Technology",
           "empfehlung": "Beobachten"
@@ -41,7 +41,7 @@
     {
       "sektor": "MedTech",
       "trend": "positiv",
-      "kommentar": "Rang 3; Thermo Fisher Scientific live 81,0 (Kauf – hohe Qualität) – bestes Setup, Hold-Test heute 1/4, wartet auf Regimewechsel.",
+      "kommentar": "Rang 3; Thermo Fisher Scientific 76,2 (Kauf – hohe Qualität), alle Ampeln grün – wartet auf Regimewechsel, Limit an der SMA20.",
       "kandidaten": [
         {
           "name": "Thermo Fisher Scientific",
@@ -52,23 +52,27 @@
     {
       "sektor": "Payments",
       "trend": "neutral",
-      "kommentar": "Rang 8, 5 Tage −2,78 %; Visa (61,6) und Mastercard (52,7) live nur Beobachten, Kapitalfluss rot, Trend über der SMA50 intakt.",
+      "kommentar": "Rang 7; Visa und Mastercard wieder wegen bärischem Optionsflow ausgeschlossen.",
       "kandidaten": [
         {
           "name": "Visa",
-          "empfehlung": "Beobachten"
+          "empfehlung": "Kein Einstieg"
         },
         {
           "name": "Mastercard",
-          "empfehlung": "Beobachten"
+          "empfehlung": "Kein Einstieg"
         }
       ]
     },
     {
       "sektor": "Software/Cloud",
       "trend": "neutral",
-      "kommentar": "Rang 9; Oracle (Bestand) live 13,58 % über der SMA20, wegen Sammelklage weiter ausgeschlossen – Bestandsposition zur Prüfung.",
+      "kommentar": "Rang 8; Palantir Technologies 72,8 (Kauf – solide), aber 11,68 % über der SMA20 – Limit an der SMA20. Oracle (Bestand) 14,15 % über der SMA20, überdehnt.",
       "kandidaten": [
+        {
+          "name": "Palantir Technologies",
+          "empfehlung": "Beobachten"
+        },
         {
           "name": "Oracle",
           "empfehlung": "Halten"
@@ -76,37 +80,43 @@
       ]
     },
     {
-      "sektor": "Defense",
+      "sektor": "Consumer Discretionary",
       "trend": "neutral",
-      "kommentar": "Rang 10, 5 Tage −5,2 %; General Dynamics live 75,9, aber ausgeschlossen (Ø-Volumen unter 1 Mio. Aktien).",
+      "kommentar": "Rang 9; Amazon 74,3 (Kauf – solide), alle Ampeln grün, nur 1,82 % über der SMA20 – Einstieg am aktuellen Kurs möglich, sobald das Regime es erlaubt.",
       "kandidaten": [
         {
-          "name": "General Dynamics",
-          "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
-      "sektor": "Defense/Industrials",
-      "trend": "neutral",
-      "kommentar": "Rang 11; RTX (Raytheon) live 44,4 und ausgeschlossen (Optionsflow bärisch).",
-      "kandidaten": [
-        {
-          "name": "RTX (Raytheon)",
-          "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
-      "sektor": "Transportation",
-      "trend": "negativ",
-      "kommentar": "Rang 13; UPS (United Parcel Service) live 62,8 (Beobachten), Hold-Test 4/4 mit 1,42× Volumen – für den nächsten P4-Lauf vormerken.",
-      "kandidaten": [
-        {
-          "name": "UPS (United Parcel Service)",
+          "name": "Amazon",
           "empfehlung": "Beobachten"
         }
       ]
+    },
+    {
+      "sektor": "Defense",
+      "trend": "neutral",
+      "kommentar": "Rang 10, 5 Tage −5,08 %; General Dynamics 66,9 (Kauf – solide), heute nicht mehr wegen Volumen ausgeschlossen, Kapitalfluss-Ampel rot.",
+      "kandidaten": [
+        {
+          "name": "General Dynamics",
+          "empfehlung": "Beobachten"
+        }
+      ]
+    },
+    {
+      "sektor": "Insurance",
+      "trend": "negativ",
+      "kommentar": "Rang 12; Progressive 63,7 (Beobachten), starker Kapitalfluss, aber schwacher Sektor.",
+      "kandidaten": [
+        {
+          "name": "Progressive",
+          "empfehlung": "Beobachten"
+        }
+      ]
+    },
+    {
+      "sektor": "Energy",
+      "trend": "negativ",
+      "kommentar": "Letzter Rang (19), 5 Tage −6,56 %; zusammen mit Technology (Rang 18) und Fintech/Brokerage (17) die schwächsten Sektoren.",
+      "kandidaten": []
     }
   ]
 }
