@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-18T14:03:22Z",
+  "generated_at_utc": "2026-12-18T14:43:00Z",
   "status": "RISK-OFF",
-  "begruendung": "RISK-OFF: 2/5 Kriterien erfüllt, Override S&P 500 unter SMA200 – keine neuen Positionen. Erfüllt: Nasdaq 3,2 % über der SMA20 und 50 % der Watchlist im 5-Tage-Plus; nicht erfüllt: S&P 500 3,2 % unter der SMA50, VIX 20,77 (knapp über 20, aber 10 % unter seiner SMA20) und nur 30 % der Watchlist über der SMA50. US-10J-Rendite 4,99 % (nur Info). Die Erholung setzt sich fort (49 von 50 Watchlist-Werten zuletzt im Plus), das Regime bleibt aber wegen S&P 500 unter SMA200 gesperrt. Bestes Setup: Thermo Fisher Scientific (76,2, Kauf – hohe Qualität), dahinter Amazon (74,3) und Palantir Technologies (72,8); Zscaler wegen laufender Übernahme durch CrowdStrike um 10 Punkte korrigiert. Rohstoffe: Ampel ROT (1/6), keine Rotation in Edelmetalle.",
-  "kurzbegruendung": "RISK-OFF (2/5, S&P 500 unter SMA200) – kein Trade. Thermo Fisher bleibt erster Kandidat, dahinter Amazon.",
+  "begruendung": "RISK-OFF: 2/5 Kriterien erfüllt, Override S&P 500 unter SMA200 – keine neuen Positionen. Erfüllt: Nasdaq 2,73 % über der SMA20 und 60 % der Watchlist im 5-Tage-Plus; nicht erfüllt: S&P 500 3,33 % unter der SMA50, VIX 20,26 (knapp über 20, 12 % unter seiner SMA20) und nur 32 % der Watchlist über der SMA50. US-10J-Rendite 4,98 % (nur Info). Eröffnung: S&P 500 und Nasdaq je −0,29 %, Halbleiter-Proxy −2,31 %. Cybersecurity eröffnet mit Gap auf (Palo Alto Networks +5,18 %, CrowdStrike +5,15 %, Fortinet +5,03 %, Zscaler +4,93 %) und entfernt sich weiter von den SMA20-Limits – nicht hinterherlaufen. Thermo Fisher Scientific eröffnet leicht schwächer (−0,46 %), steigt im Feed auf 91,6 (Kauf – hohe Qualität, Einstieg am aktuellen Kurs 661,30 €, Stop 625,49 €) und bleibt erster Kandidat bei Regimewechsel. Kein Kandidat mehr als 1 × ATR unter dem Vortagesschluss oder unter dem Stop. General Dynamics ist im P5-Feed wieder wegen Ø-Volumen unter 1 Mio. ausgeschlossen. Rohstoffe: Ampel ROT (0/6), keine Rotation in Edelmetalle.",
+  "kurzbegruendung": "RISK-OFF (2/5, S&P 500 unter SMA200) – kein Trade. Cybersecurity mit Gap auf, Thermo Fisher bleibt erster Kandidat.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "positiv",
-      "kommentar": "Rang 1 (RS 20 Tage +29,24 Pkt.); Palo Alto Networks (Optionsflow nicht mehr bärisch) und Fortinet überdehnt, Zscaler wegen Übernahme durch CrowdStrike korrigiert (69,0), CrowdStrike Kauf – solide (65,2). Max. 2 Positionen je Sektor.",
+      "kommentar": "Rang 1 (RS 20 Tage +29,88 Pkt.); alle vier Titel eröffnen rund 5 % höher. Palo Alto Networks (16,01 % über der SMA20), Fortinet (17,87 %) und Zscaler (8,72 %) überdehnt, CrowdStrike (7,29 %) nur noch Beobachten (52,6) – Limits an der SMA20 behalten, nicht hinterherlaufen. Max. 2 Positionen je Sektor.",
       "kandidaten": [
         {
           "name": "Palo Alto Networks",
@@ -30,7 +30,7 @@
     {
       "sektor": "Semiconductors/AI",
       "trend": "positiv",
-      "kommentar": "Rang 2, 5 Tage +15,36 %; Marvell Technology (19,86 % über der SMA20) überdehnt – Limit an der SMA20, nicht hinterherlaufen.",
+      "kommentar": "Rang 2; Halbleiter-Proxy eröffnet −2,31 %. Marvell Technology −1,51 % zur Eröffnung, aber weiter 16,64 % über der SMA20 – überdehnt, Limit an der SMA20 (139,20 €).",
       "kandidaten": [
         {
           "name": "Marvell Technology",
@@ -41,7 +41,7 @@
     {
       "sektor": "MedTech",
       "trend": "positiv",
-      "kommentar": "Rang 3; Thermo Fisher Scientific 76,2 (Kauf – hohe Qualität), alle Ampeln grün – wartet auf Regimewechsel, Limit an der SMA20.",
+      "kommentar": "Rang 4; Thermo Fisher Scientific eröffnet −0,46 % (0,17 × ATR), nur 2,66 % über der SMA20 – Score 91,6, Einstieg am aktuellen Kurs möglich, sobald das Regime es erlaubt.",
       "kandidaten": [
         {
           "name": "Thermo Fisher Scientific",
@@ -52,7 +52,7 @@
     {
       "sektor": "Payments",
       "trend": "neutral",
-      "kommentar": "Rang 7; Visa und Mastercard wieder wegen bärischem Optionsflow ausgeschlossen.",
+      "kommentar": "Rang 7; Visa und Mastercard weiter wegen bärischem Optionsflow ausgeschlossen.",
       "kandidaten": [
         {
           "name": "Visa",
@@ -67,7 +67,7 @@
     {
       "sektor": "Software/Cloud",
       "trend": "neutral",
-      "kommentar": "Rang 8; Palantir Technologies 72,8 (Kauf – solide), aber 11,68 % über der SMA20 – Limit an der SMA20. Oracle (Bestand) 14,15 % über der SMA20, überdehnt.",
+      "kommentar": "Rang 8; Palantir Technologies eröffnet +0,64 %, 11,04 % über der SMA20 – Limit an der SMA20 (164,72 €). Oracle (Bestand) +0,21 %, 13,87 % über der SMA20.",
       "kandidaten": [
         {
           "name": "Palantir Technologies",
@@ -81,8 +81,8 @@
     },
     {
       "sektor": "Consumer Discretionary",
-      "trend": "neutral",
-      "kommentar": "Rang 9; Amazon 74,3 (Kauf – solide), alle Ampeln grün, nur 1,82 % über der SMA20 – Einstieg am aktuellen Kurs möglich, sobald das Regime es erlaubt.",
+      "trend": "positiv",
+      "kommentar": "Rang 9; Amazon eröffnet +0,52 %, 2,29 % über der SMA20, Score 65,3 (neues Flag: Kurs steigt, OBV fällt) – Einstieg am aktuellen Kurs erst bei Regimewechsel.",
       "kandidaten": [
         {
           "name": "Amazon",
@@ -93,18 +93,18 @@
     {
       "sektor": "Defense",
       "trend": "neutral",
-      "kommentar": "Rang 10, 5 Tage −5,08 %; General Dynamics 66,9 (Kauf – solide), heute nicht mehr wegen Volumen ausgeschlossen, Kapitalfluss-Ampel rot.",
+      "kommentar": "Rang 10, 5 Tage −3,56 %; General Dynamics eröffnet +0,40 %, im P5-Feed aber wieder wegen Ø-Volumen unter 1 Mio. ausgeschlossen.",
       "kandidaten": [
         {
           "name": "General Dynamics",
-          "empfehlung": "Beobachten"
+          "empfehlung": "Kein Einstieg"
         }
       ]
     },
     {
       "sektor": "Insurance",
       "trend": "negativ",
-      "kommentar": "Rang 12; Progressive 63,7 (Beobachten), starker Kapitalfluss, aber schwacher Sektor.",
+      "kommentar": "Rang 14; Progressive eröffnet +0,14 % (62,9, Beobachten), starker Kapitalfluss, aber schwacher Sektor.",
       "kandidaten": [
         {
           "name": "Progressive",
@@ -113,9 +113,9 @@
       ]
     },
     {
-      "sektor": "Energy",
+      "sektor": "Technology",
       "trend": "negativ",
-      "kommentar": "Letzter Rang (19), 5 Tage −6,56 %; zusammen mit Technology (Rang 18) und Fintech/Brokerage (17) die schwächsten Sektoren.",
+      "kommentar": "Letzter Rang (19), 5 Tage −3,43 %; zusammen mit Fintech/Brokerage (18) und Energy (17) die schwächsten Sektoren.",
       "kandidaten": []
     }
   ]
