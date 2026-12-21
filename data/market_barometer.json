@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-18T16:55:00Z",
+  "generated_at_utc": "2026-12-21T14:02:06Z",
   "status": "RISK-OFF",
-  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt, Override S&P 500 unter SMA200 – keine neuen Positionen. Erfüllt: Nasdaq 4,03 % über der SMA20, VIX 18,22 (unter 20, 20,66 % unter seiner SMA20), 70 % der Watchlist im 5-Tage-Plus; nicht erfüllt: S&P 500 2,07 % unter der SMA50, nur 40 % der Watchlist über der SMA50. US-10J-Rendite 4,98 % (nur Info). Breite stark (44 Gewinner zu 6 Verlierern). Hold-Test 8 von 10 P4-Kandidaten bestanden. Im Abendfeed ist nur Thermo Fisher Scientific (81,4) in einer Kauf-Stufe aus der P4-Auswahl; Amazon und CrowdStrike sind auf Beobachten gefallen, Palantir Technologies und Zscaler überdehnt, General Dynamics (Volumen), Visa, Mastercard und Progressive (Optionsflow bärisch) ausgeschlossen, Marvell Technology unter der SMA50 aus der Kandidatenliste ausgeschieden. Kein Depot-Swing offen; Bestand unverändert Halten. Second-Chance-Hinweis: UPS (United Parcel Service, 68,5, Kauf – solide).",
-  "kurzbegruendung": "RISK-OFF (3/5, S&P 500 unter SMA200) – kein Trade. Thermo Fisher bleibt erster Kandidat bei Regimewechsel.",
+  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt, Override S&P 500 unter SMA200 – keine neuen Positionen. Erfüllt: Nasdaq 4,56 % über der SMA20, VIX 17,34 (unter 20, 22,79 % unter seiner SMA20), 68 % der Watchlist im 5-Tage-Plus; nicht erfüllt: S&P 500 1,97 % unter der SMA50, nur 40 % der Watchlist über der SMA50. US-10J-Rendite 5,01 % (nur Info). Breite stark (46 Gewinner zu 4 Verlierern) – die Erholung läuft, das Regime bleibt aber durch den S&P 500 unter der SMA200 blockiert. Kauf-Stufen im Feed: General Dynamics (82,8), Thermo Fisher Scientific (80,9), Amazon (76,5), CrowdStrike (69,1), Tesla (67,0); Cybersecurity-Werte, Palantir Technologies und Broadcom überdehnt. Rohstoffe: Ampel ROT, keine Rotation in Edelmetalle. Kein Depot-Swing offen; Bestand Halten.",
+  "kurzbegruendung": "RISK-OFF (3/5, S&P 500 unter SMA200) – kein Trade. General Dynamics und Thermo Fisher führen die Beobachtungsliste.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "positiv",
-      "kommentar": "Rang 1 (RS 20 Tage +31,48 Pkt.). Fortinet (20,96 % über der SMA20), Palo Alto Networks (17,33 %) und Zscaler (11,43 %, Übernahme durch CrowdStrike) überdehnt, CrowdStrike live nur Beobachten (54,7) – Limits an der SMA20, max. 2 Positionen je Sektor.",
+      "kommentar": "Rang 1 (RS 20 Tage +28,95 Pkt.). Fortinet (18,64 % über der SMA20), Palo Alto Networks (15,42 %) und Zscaler (9,54 %) überdehnt; CrowdStrike Kauf – solide (69,1) mit Limit an der SMA20. Max. 2 Positionen je Sektor.",
       "kandidaten": [
         {
           "name": "Fortinet",
@@ -18,24 +18,20 @@
           "empfehlung": "Beobachten"
         },
         {
-          "name": "CrowdStrike",
+          "name": "Zscaler",
           "empfehlung": "Beobachten"
         },
         {
-          "name": "Zscaler",
-          "empfehlung": "Kein Einstieg"
+          "name": "CrowdStrike",
+          "empfehlung": "Beobachten"
         }
       ]
     },
     {
       "sektor": "Semiconductors/AI",
       "trend": "positiv",
-      "kommentar": "Rang 2. Marvell Technology trotz +21 % in 5 Tagen weiter 3,61 % unter der SMA50 (Trend rot) – aus der Kandidatenliste ausgeschieden. Broadcom (66,4) überdehnt, 17,16 % über der SMA20.",
+      "kommentar": "Rang 2 (+13,46 % in 5 Tagen). Broadcom (71,2) 17,59 % über der SMA20 überdehnt; Super Micro Computer, Marvell Technology und AMD (Advanced Micro Devices) nach mehr als 15 % in 5 Tagen ebenfalls überdehnt.",
       "kandidaten": [
-        {
-          "name": "Marvell Technology",
-          "empfehlung": "Kein Einstieg"
-        },
         {
           "name": "Broadcom",
           "empfehlung": "Beobachten"
@@ -43,20 +39,20 @@
       ]
     },
     {
-      "sektor": "MedTech",
+      "sektor": "Industrials/Infrastructure",
       "trend": "positiv",
-      "kommentar": "Rang 4. Thermo Fisher Scientific live 81,4 (Kauf – hohe Qualität), Hold-Test 4/4 – Limit an der SMA20 (644,73 €), erster Kandidat bei Regimewechsel.",
+      "kommentar": "Rang 3. United Rentals (80,9) wegen bärischem Optionsflow und Volumen unter 1 Mio. ausgeschlossen.",
       "kandidaten": [
         {
-          "name": "Thermo Fisher Scientific",
-          "empfehlung": "Beobachten"
+          "name": "United Rentals",
+          "empfehlung": "Kein Einstieg"
         }
       ]
     },
     {
       "sektor": "Software/Cloud",
       "trend": "neutral",
-      "kommentar": "Rang 7. Palantir Technologies nach +5,58 % 15,67 % über der SMA20 (überdehnt, Wiedereinstieg 165,13 €). Oracle (Bestand) 14,03 % über der SMA20, im Feed überdehnt.",
+      "kommentar": "Rang 4. Palantir Technologies 15,43 % über der SMA20 (überdehnt, Wiedereinstieg 165,64 €). Oracle (Bestand) 14,04 % über der SMA20, im Feed überdehnt.",
       "kandidaten": [
         {
           "name": "Palantir Technologies",
@@ -69,31 +65,35 @@
       ]
     },
     {
-      "sektor": "Consumer Discretionary",
+      "sektor": "MedTech",
       "trend": "positiv",
-      "kommentar": "Rang 9. Amazon besteht den Hold-Test, live aber nur 56,1 (Beobachten, Kapitalfluss rot) – Limit an der SMA20 (238,12 €).",
+      "kommentar": "Rang 5. Thermo Fisher Scientific 80,9 (Kauf – hohe Qualität), Limit an der SMA20 (646,43 €) – erster Kandidat bei Regimewechsel.",
       "kandidaten": [
         {
-          "name": "Amazon",
+          "name": "Thermo Fisher Scientific",
           "empfehlung": "Beobachten"
         }
       ]
     },
     {
-      "sektor": "Defense",
-      "trend": "neutral",
-      "kommentar": "Rang 10. General Dynamics an der SMA20, aber wegen Ø-Volumen unter 1 Mio. Aktien ausgeschlossen.",
+      "sektor": "Consumer Discretionary",
+      "trend": "positiv",
+      "kommentar": "Rang 8. Amazon wieder Kauf – hohe Qualität (76,5), Tesla Kauf – solide (67,0, Trendkontext rot) – beide mit Limit an der SMA20.",
       "kandidaten": [
         {
-          "name": "General Dynamics",
-          "empfehlung": "Kein Einstieg"
+          "name": "Amazon",
+          "empfehlung": "Beobachten"
+        },
+        {
+          "name": "Tesla",
+          "empfehlung": "Beobachten"
         }
       ]
     },
     {
       "sektor": "Payments",
       "trend": "neutral",
-      "kommentar": "Rang 8. Visa und Mastercard mit intaktem Trend, aber Optionsflow bärisch (harter Ausschluss).",
+      "kommentar": "Rang 9. Visa und Mastercard mit intaktem Trend, aber Optionsflow bärisch (harter Ausschluss).",
       "kandidaten": [
         {
           "name": "Visa",
@@ -106,26 +106,32 @@
       ]
     },
     {
-      "sektor": "Insurance",
-      "trend": "negativ",
-      "kommentar": "Rang 12. Progressive nur Teilweise im Hold-Test (2/4) und wegen bärischem Optionsflow ausgeschlossen.",
+      "sektor": "Defense",
+      "trend": "neutral",
+      "kommentar": "Rang 10. General Dynamics bester Score des Tages (82,8), Einstieg am aktuellen Kurs möglich, Volumen-Ausschluss entfallen. Northrop Grumman (Volumen) und Lockheed Martin (Optionsflow) ausgeschlossen.",
       "kandidaten": [
         {
-          "name": "Progressive",
-          "empfehlung": "Kein Einstieg"
+          "name": "General Dynamics",
+          "empfehlung": "Beobachten"
         }
       ]
     },
     {
       "sektor": "Transportation",
       "trend": "negativ",
-      "kommentar": "Rang 14. UPS (United Parcel Service) live 68,5 (Kauf – solide) ohne Ausschluss, Einstieg am aktuellen Kurs – Second-Chance-Hinweis für den nächsten P4-Lauf, heute kein Kauf.",
+      "kommentar": "Rang 13. UPS (United Parcel Service) auf 61,7 (Beobachten) zurückgefallen – Second-Chance-Hinweis vom Freitag nicht bestätigt.",
       "kandidaten": [
         {
           "name": "UPS (United Parcel Service)",
           "empfehlung": "Beobachten"
         }
       ]
+    },
+    {
+      "sektor": "Technology",
+      "trend": "negativ",
+      "kommentar": "Rang 19 (schwächster Sektor), dahinter Energy, Financials, Fintech/Brokerage und Insurance – alle negativ.",
+      "kandidaten": []
     }
   ]
 }
