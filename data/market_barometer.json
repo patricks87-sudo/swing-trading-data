@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-21T16:16:28Z",
+  "generated_at_utc": "2026-12-21T16:55:00Z",
   "status": "RISK-OFF",
-  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt, Override S&P 500 unter SMA200 – keine neuen Positionen (P5.5-Hold-Test, kein Veto). Erfüllt: Nasdaq 3,90 % über der SMA20, VIX 17,15 (unter 20, 23,61 % unter seiner SMA20), 84 % der Watchlist im 5-Tage-Plus; nicht erfüllt: S&P 500 1,16 % unter der SMA50, nur 40 % der Watchlist über der SMA50. US-10J-Rendite 5,02 % (nur Info). Die freundliche Eröffnung ist verpufft: S&P 500 seit Eröffnung nur +0,04 % (Tag +0,70 %), Nasdaq −0,11 %, Halbleiter (SOXX) −2,03 %; Breite 33 Gewinner zu 17 Verlierern. Hold-Test: General Dynamics und Thermo Fisher Scientific Teilweise (3/4, über VWAP und Eröffnung, stärker als der S&P 500, aber Volumen nur 0,57× bzw. 0,56×) → Limit-Order (350,20 € bzw. 648,95 €). Alle übrigen acht Kandidaten Nicht bestanden: Cybersecurity drehte nach der Eröffnung ins Minus (Palo Alto Networks −2,86 %, Zscaler −1,94 %, CrowdStrike −1,38 % seit Eröffnung), ebenso Tesla, Broadcom und Palantir Technologies; Amazon nur auf Eröffnungsniveau. Palo Alto Networks im P5.5-Feed neu ausgeschlossen (Optionsflow bärisch). Second-Chance-Hinweis für P4: Visa (74,4, bärischer Optionsflow entfallen) und UPS (United Parcel Service, 68,7). Rohstoffe: Ampel ROT (0/6), keine Rotation. Kein Depot-Swing offen; Bestand Halten.",
-  "kurzbegruendung": "RISK-OFF (3/5, S&P 500 unter SMA200) – kein Trade. Eröffnungsschwung verpufft; nur General Dynamics und Thermo Fisher Teilweise.",
+  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt (Nasdaq 3,45 % über SMA20, VIX 17,55, 84 % der Watchlist im 5-Tage-Plus), nicht erfüllt: S&P 500 1,47 % unter SMA50 und nur 38 % der Watchlist über SMA50; Override S&P 500 unter SMA200 → 0 neue Positionen. Die freundliche Eröffnung ist laut P5.5 verpufft (S&P 500 seit Eröffnung +0,04 %). Führend: Cybersecurity, Semiconductors/AI, Industrials/Infrastructure – viele Spitzenwerte aber überdehnt. Keine Swing-Positionen offen; vier Bestandspositionen, alle Halten. US-10J-Rendite 5,01 % (nur Info). Rohstoff-Ampel ROT (0/6).",
+  "kurzbegruendung": "RISK-OFF (3/5, S&P 500 unter SMA200): kein neuer Trade. Nächster Kandidat: General Dynamics, danach Thermo Fisher Scientific.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "positiv",
-      "kommentar": "Rang 1 (RS 20 Tage +31,69 Pkt.), intraday aber schwach: alle vier Kandidaten Hold-Test Nicht bestanden, unter VWAP und Eröffnung (Palo Alto Networks −2,86 %, Zscaler −1,94 %, CrowdStrike −1,38 %, Fortinet −0,26 % seit Eröffnung). Palo Alto Networks im Feed neu ausgeschlossen (Optionsflow bärisch). Limits an der SMA20 bleiben der Plan (CrowdStrike 222,41 €).",
+      "kommentar": "Stärkster Sektor (Rang 1, +12,29 % in 5 Tagen), aber Fortinet, Palo Alto Networks und Zscaler deutlich überdehnt, CrowdStrike unter VWAP; Palo Alto Networks im Abendfeed mit bärischem Optionsflow ausgeschlossen.",
       "kandidaten": [
         {
           "name": "Fortinet",
@@ -30,7 +30,7 @@
     {
       "sektor": "Semiconductors/AI",
       "trend": "positiv",
-      "kommentar": "Rang 2, SOXX heute −2,03 %. Broadcom Nicht bestanden (−0,28 % seit Eröffnung, unter VWAP, Volumen 1,31×), 16,75 % über der SMA20 – Limit an der SMA20 (315,43 €).",
+      "kommentar": "Rang 2, breiter Kapitalzufluss; Broadcom 16,5 % über der SMA20 – überdehnt, Rücksetzer abwarten.",
       "kandidaten": [
         {
           "name": "Broadcom",
@@ -39,20 +39,9 @@
       ]
     },
     {
-      "sektor": "Industrials/Infrastructure",
-      "trend": "positiv",
-      "kommentar": "Rang 3. United Rentals (Feed-Score 86,6) bleibt wegen bärischem Optionsflow und Volumen unter 1 Mio. ausgeschlossen.",
-      "kandidaten": [
-        {
-          "name": "United Rentals",
-          "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
       "sektor": "Software/Cloud",
       "trend": "positiv",
-      "kommentar": "Rang 5. Palantir Technologies Nicht bestanden (unter VWAP und Eröffnung, Volumen 1,71×), 14,68 % über der SMA20 – Limit an der SMA20 (168,59 €). Oracle (Bestand) 13,84 % über der SMA20.",
+      "kommentar": "Rang 5; Palantir Technologies überdehnt. Oracle (Bestand) nach den Zahlen deutlich erholt, Trend langfristig noch rot.",
       "kandidaten": [
         {
           "name": "Palantir Technologies",
@@ -67,7 +56,7 @@
     {
       "sektor": "MedTech",
       "trend": "positiv",
-      "kommentar": "Rang 7. Thermo Fisher Scientific Teilweise (3/4): +2,00 % seit Eröffnung, über VWAP (670,92 €), Volumen nur 0,56× – Limit an der SMA20 (648,95 €, Stop 611,60 €). Erster Kandidat bei Regimewechsel.",
+      "kommentar": "Rang 6; Thermo Fisher Scientific Kauf – hohe Qualität, Hold-Test 3/4 – erster Kandidat bei Regimewechsel.",
       "kandidaten": [
         {
           "name": "Thermo Fisher Scientific",
@@ -78,7 +67,7 @@
     {
       "sektor": "Consumer Discretionary",
       "trend": "neutral",
-      "kommentar": "Rang 8. Amazon Nicht bestanden (1/4, auf Eröffnungsniveau, knapp unter VWAP), Tesla Nicht bestanden (0/4, −1,42 % seit Eröffnung). Limits an der SMA20 (239,83 € bzw. 359,67 €).",
+      "kommentar": "Neutral (Rang 8); Amazon und Tesla mit Kauf-Stufe, beide Hold-Test nicht bestanden.",
       "kandidaten": [
         {
           "name": "Amazon",
@@ -93,7 +82,7 @@
     {
       "sektor": "Defense",
       "trend": "neutral",
-      "kommentar": "Rang 10. General Dynamics Teilweise (3/4): +1,25 % seit Eröffnung, über VWAP (349,11 €), 1,21 Pkt. stärker als der S&P 500, Volumen nur 0,57× – Limit-Order an 350,20 € (Stop 337,04 €, 5 Stück); im RISK-OFF kein Kauf.",
+      "kommentar": "Neutral (Rang 9), schwächere 5-Tage-Bilanz; General Dynamics bester P4-Score des Tages, Hold-Test 3/4.",
       "kandidaten": [
         {
           "name": "General Dynamics",
@@ -104,7 +93,7 @@
     {
       "sektor": "Payments",
       "trend": "neutral",
-      "kommentar": "Rang 12. Visa im P5.5-Feed ohne Ausschluss (74,4, Kauf – solide, Einstieg am aktuellen Kurs 404,99 €) – Second-Chance-Hinweis für P4. Mastercard weiter mit bärischem Optionsflow ausgeschlossen.",
+      "kommentar": "Neutral (Rang 11); Visa und Mastercard im Abendfeed wieder ohne bärischen Optionsflow – beobachten.",
       "kandidaten": [
         {
           "name": "Visa",
@@ -112,26 +101,9 @@
         },
         {
           "name": "Mastercard",
-          "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
-      "sektor": "Transportation",
-      "trend": "negativ",
-      "kommentar": "Rang 15. UPS (United Parcel Service) im Feed Kauf – solide (68,7), Einstieg am aktuellen Kurs (103,98 €) – Second-Chance-Hinweis für P4, kein heutiger Kauf.",
-      "kandidaten": [
-        {
-          "name": "UPS (United Parcel Service)",
           "empfehlung": "Beobachten"
         }
       ]
-    },
-    {
-      "sektor": "Utilities",
-      "trend": "negativ",
-      "kommentar": "Rang 18, davor Energy und Technology, dahinter Insurance (Rang 19) – alle negativ.",
-      "kandidaten": []
     }
   ]
 }
