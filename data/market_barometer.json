@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-21T14:02:06Z",
+  "generated_at_utc": "2026-12-21T14:43:10Z",
   "status": "RISK-OFF",
-  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt, Override S&P 500 unter SMA200 – keine neuen Positionen. Erfüllt: Nasdaq 4,56 % über der SMA20, VIX 17,34 (unter 20, 22,79 % unter seiner SMA20), 68 % der Watchlist im 5-Tage-Plus; nicht erfüllt: S&P 500 1,97 % unter der SMA50, nur 40 % der Watchlist über der SMA50. US-10J-Rendite 5,01 % (nur Info). Breite stark (46 Gewinner zu 4 Verlierern) – die Erholung läuft, das Regime bleibt aber durch den S&P 500 unter der SMA200 blockiert. Kauf-Stufen im Feed: General Dynamics (82,8), Thermo Fisher Scientific (80,9), Amazon (76,5), CrowdStrike (69,1), Tesla (67,0); Cybersecurity-Werte, Palantir Technologies und Broadcom überdehnt. Rohstoffe: Ampel ROT, keine Rotation in Edelmetalle. Kein Depot-Swing offen; Bestand Halten.",
-  "kurzbegruendung": "RISK-OFF (3/5, S&P 500 unter SMA200) – kein Trade. General Dynamics und Thermo Fisher führen die Beobachtungsliste.",
+  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt, Override S&P 500 unter SMA200 – keine neuen Positionen (P5-Eröffnungs-Check, reine Info ohne Veto). Erfüllt: Nasdaq 4,34 % über der SMA20, VIX 17,36 (unter 20, 22,71 % unter seiner SMA20), 80 % der Watchlist im 5-Tage-Plus; nicht erfüllt: S&P 500 1,14 % unter der SMA50, nur 38 % der Watchlist über der SMA50. US-10J-Rendite 5,03 % (nur Info). Eröffnung freundlich: S&P 500 +0,72 %, Nasdaq +0,35 %, Russell 2000 +0,43 %, Halbleiter (SOXX) −0,44 %; Breite 41 Gewinner zu 9 Verlierern. Alle zehn P4-Kandidaten eröffnen im Plus (+0,35 % bis +2,54 %), keiner mehr als 1 × ATR unter dem Vortagesschluss oder unter dem Stop – keine Warnhinweise. Nur General Dynamics notiert am geplanten Einstieg (347,92 €, Stop 335,19 €, 1,16 % über der SMA20); alle übrigen liegen mehr als 3 % über der SMA20 – nicht hinterherlaufen, Limit an der SMA20 behalten. Palantir Technologies ist im P5-Feed wegen bärischem Optionsflow neu ausgeschlossen. Volumen und VWAP zur Eröffnung noch nicht belastbar – Bestätigung durch P5.5. Rohstoffe: Ampel ROT, keine Rotation. Kein Depot-Swing offen; Bestand Halten.",
+  "kurzbegruendung": "RISK-OFF (3/5, S&P 500 unter SMA200) – kein Trade. Freundliche Eröffnung, alle Kandidaten im Plus; nur General Dynamics am Einstieg.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "positiv",
-      "kommentar": "Rang 1 (RS 20 Tage +28,95 Pkt.). Fortinet (18,64 % über der SMA20), Palo Alto Networks (15,42 %) und Zscaler (9,54 %) überdehnt; CrowdStrike Kauf – solide (69,1) mit Limit an der SMA20. Max. 2 Positionen je Sektor.",
+      "kommentar": "Rang 1 (RS 20 Tage +34,11 Pkt.). Eröffnung: Palo Alto Networks und Zscaler je +1,90 %, Fortinet +1,77 %, CrowdStrike +1,38 %. Alle über 3 % über der SMA20 (Fortinet 18,21 %, Palo Alto Networks 15,52 %, Zscaler 9,62 %, CrowdStrike 8,76 %) – nicht hinterherlaufen, Limit an der SMA20 behalten (CrowdStrike 222,62 €). Max. 2 Positionen je Sektor.",
       "kandidaten": [
         {
           "name": "Fortinet",
@@ -30,7 +30,7 @@
     {
       "sektor": "Semiconductors/AI",
       "trend": "positiv",
-      "kommentar": "Rang 2 (+13,46 % in 5 Tagen). Broadcom (71,2) 17,59 % über der SMA20 überdehnt; Super Micro Computer, Marvell Technology und AMD (Advanced Micro Devices) nach mehr als 15 % in 5 Tagen ebenfalls überdehnt.",
+      "kommentar": "Rang 2. Broadcom eröffnet +2,54 % und liegt 18,86 % über der SMA20 – überdehnt, Limit an der SMA20 (315,79 €). Sektor-Proxy SOXX zur Eröffnung −0,44 %.",
       "kandidaten": [
         {
           "name": "Broadcom",
@@ -41,7 +41,7 @@
     {
       "sektor": "Industrials/Infrastructure",
       "trend": "positiv",
-      "kommentar": "Rang 3. United Rentals (80,9) wegen bärischem Optionsflow und Volumen unter 1 Mio. ausgeschlossen.",
+      "kommentar": "Rang 3. United Rentals (+0,46 %) bleibt wegen bärischem Optionsflow und Volumen unter 1 Mio. ausgeschlossen.",
       "kandidaten": [
         {
           "name": "United Rentals",
@@ -51,12 +51,12 @@
     },
     {
       "sektor": "Software/Cloud",
-      "trend": "neutral",
-      "kommentar": "Rang 4. Palantir Technologies 15,43 % über der SMA20 (überdehnt, Wiedereinstieg 165,64 €). Oracle (Bestand) 14,04 % über der SMA20, im Feed überdehnt.",
+      "trend": "positiv",
+      "kommentar": "Rang 4. Palantir Technologies eröffnet +1,61 % (15,20 % über der SMA20), im P5-Feed jetzt wegen bärischem Optionsflow ausgeschlossen. Oracle (Bestand) +1,56 %, 14,68 % über der SMA20.",
       "kandidaten": [
         {
           "name": "Palantir Technologies",
-          "empfehlung": "Beobachten"
+          "empfehlung": "Kein Einstieg"
         },
         {
           "name": "Oracle",
@@ -65,20 +65,9 @@
       ]
     },
     {
-      "sektor": "MedTech",
-      "trend": "positiv",
-      "kommentar": "Rang 5. Thermo Fisher Scientific 80,9 (Kauf – hohe Qualität), Limit an der SMA20 (646,43 €) – erster Kandidat bei Regimewechsel.",
-      "kandidaten": [
-        {
-          "name": "Thermo Fisher Scientific",
-          "empfehlung": "Beobachten"
-        }
-      ]
-    },
-    {
       "sektor": "Consumer Discretionary",
-      "trend": "positiv",
-      "kommentar": "Rang 8. Amazon wieder Kauf – hohe Qualität (76,5), Tesla Kauf – solide (67,0, Trendkontext rot) – beide mit Limit an der SMA20.",
+      "trend": "neutral",
+      "kommentar": "Rang 5. Amazon +1,69 % (4,91 % über der SMA20, im Feed jetzt Kauf – solide 74,9) und Tesla +2,16 % (4,49 % über der SMA20) – nicht hinterherlaufen, Limits an der SMA20 (239,84 € bzw. 359,93 €).",
       "kandidaten": [
         {
           "name": "Amazon",
@@ -91,9 +80,31 @@
       ]
     },
     {
-      "sektor": "Payments",
+      "sektor": "MedTech",
+      "trend": "negativ",
+      "kommentar": "Rang 8. Thermo Fisher Scientific eröffnet +0,35 %, 3,17 % über der SMA20 (Feed-Score 76,0) – Limit an der SMA20 (648,55 €) behalten.",
+      "kandidaten": [
+        {
+          "name": "Thermo Fisher Scientific",
+          "empfehlung": "Beobachten"
+        }
+      ]
+    },
+    {
+      "sektor": "Defense",
       "trend": "neutral",
-      "kommentar": "Rang 9. Visa und Mastercard mit intaktem Trend, aber Optionsflow bärisch (harter Ausschluss).",
+      "kommentar": "Rang 9. General Dynamics eröffnet +1,17 % (0,63 × ATR) und notiert am geplanten Einstieg (347,92 €, Stop 335,19 €, 5 Stück) – einziger Kandidat am Einstieg, im RISK-OFF aber kein Kauf.",
+      "kandidaten": [
+        {
+          "name": "General Dynamics",
+          "empfehlung": "Beobachten"
+        }
+      ]
+    },
+    {
+      "sektor": "Payments",
+      "trend": "negativ",
+      "kommentar": "Rang 10. Visa (+0,48 %) und Mastercard (+0,37 %) weiter mit bärischem Optionsflow (harter Ausschluss).",
       "kandidaten": [
         {
           "name": "Visa",
@@ -106,20 +117,9 @@
       ]
     },
     {
-      "sektor": "Defense",
-      "trend": "neutral",
-      "kommentar": "Rang 10. General Dynamics bester Score des Tages (82,8), Einstieg am aktuellen Kurs möglich, Volumen-Ausschluss entfallen. Northrop Grumman (Volumen) und Lockheed Martin (Optionsflow) ausgeschlossen.",
-      "kandidaten": [
-        {
-          "name": "General Dynamics",
-          "empfehlung": "Beobachten"
-        }
-      ]
-    },
-    {
       "sektor": "Transportation",
       "trend": "negativ",
-      "kommentar": "Rang 13. UPS (United Parcel Service) auf 61,7 (Beobachten) zurückgefallen – Second-Chance-Hinweis vom Freitag nicht bestätigt.",
+      "kommentar": "Rang 15. UPS (United Parcel Service) im P5-Feed wieder Kauf – solide (68,0), Eröffnung +0,66 % – kein P4-Kandidat.",
       "kandidaten": [
         {
           "name": "UPS (United Parcel Service)",
@@ -128,9 +128,9 @@
       ]
     },
     {
-      "sektor": "Technology",
+      "sektor": "Utilities",
       "trend": "negativ",
-      "kommentar": "Rang 19 (schwächster Sektor), dahinter Energy, Financials, Fintech/Brokerage und Insurance – alle negativ.",
+      "kommentar": "Rang 19 (schwächster Sektor), davor Energy, Insurance und Technology – alle negativ.",
       "kandidaten": []
     }
   ]
