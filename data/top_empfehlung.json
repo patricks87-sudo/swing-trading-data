@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-18T16:55:00Z",
+  "generated_at_utc": "2026-12-21T16:55:00Z",
   "top3": [
+    {
+      "ticker": "GD",
+      "name": "General Dynamics",
+      "aktion": "Beobachten",
+      "begruendung": "Bester P4-Score des Tages (82,8, Kauf – hohe Qualität), Hold-Test 3/4 (nur Volumen 0,57× fehlt) – P5.5 hätte eine Limit-Order an 350,20 € (Stop 337,04 €, 5 Stück) erlaubt. Kein Kauf, weil RISK-OFF (Override S&P 500 unter SMA200) 0 neue Positionen zulässt. Hinweis: Morgan-Stanley-Doppelabstufung vom 16.12."
+    },
     {
       "ticker": "TMO",
       "name": "Thermo Fisher Scientific",
       "aktion": "Beobachten",
-      "begruendung": "Kein Trade heute. #1 und dem Kauf am nächsten: P4-Score 76,2 (Kauf – hohe Qualität, live 81,4), alle Kauf-Kriterien erfüllt (Hold-Test 4/4, keine Bulltrap-Flags, Earnings erst 28.01.2027) – es fehlt nur der Regimewechsel (RISK-OFF erlaubt 0 neue Positionen). Setup bei Freigabe: Limit-Order an der SMA20 644,73 €, Schutz-Stop 607,47 €, 2 Stück (rund 1.289 €, Risiko 75 €), Verkauf spätestens nach 10 Handelstagen."
+      "begruendung": "Kauf – hohe Qualität (80,9; Abendfeed 80,6), Hold-Test 3/4 ohne Volumenbestätigung (0,56×), Limit laut P5.5 an der SMA20 648,95 € (Stop 611,60 €, 2 Stück). Truist startet heute mit „Buy“. Erster Kandidat bei einem Regimewechsel – heute kein Kauf wegen RISK-OFF."
     },
     {
       "ticker": "AMZN",
       "name": "Amazon",
       "aktion": "Beobachten",
-      "begruendung": "#2: P4-Score 74,3 (Kauf – solide), Hold-Test 4/4 → wäre heute eine Limit-Order an der SMA20 (238,12 €, Stop 224,47 €, 5 Stück, Risiko 68 €). Live aber nur noch 56,1 (Beobachten), Kapitalfluss rot. Wegen RISK-OFF keine Order."
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Palantir Technologies",
-      "aktion": "Beobachten",
-      "begruendung": "#3 Watchlist: P4-Score 72,8 (Kauf – solide), Hold-Test 4/4 bei 5,31× Volumen, nach +5,58 % seit Eröffnung aber 15,67 % über der SMA20 und live überdehnt (68,0) – Rücksetzer an die SMA20 (165,13 €) abwarten."
+      "begruendung": "Kauf – hohe Qualität (76,5; Abendfeed 77,7), aber Hold-Test nicht bestanden (1/4, unter VWAP). Watchlist-Kandidat mit Limit an der SMA20 (ca. 239,80 €), sobald das Regime neue Positionen erlaubt."
     }
   ],
-  "gesamteinschaetzung": "Kein Trade heute: Regime RISK-OFF (3/5 Kriterien, Override S&P 500 unter SMA200) erlaubt keine neuen Positionen – obwohl der Hold-Test bei 8 von 10 P4-Kandidaten bestanden wurde und der VIX mit 18,22 unter 20 liegt. Nicht erfüllt: S&P 500 2,07 % unter der SMA50, nur 40 % der Watchlist über der SMA50. Keine Swing-Positionen offen (gebundenes Risiko 0 €, freies Risiko 375 €, freie Plätze 0 wegen RISK-OFF); vier Bestandspositionen, alle Halten – bei Oracle ist der harte News-Ausschluss (Sammelklage vom 03.12.) aus dem 14-Tage-Fenster gefallen. Cybersecurity (Rang 1) läuft weiter von den SMA20-Limits weg. Second-Chance-Hinweis: UPS (United Parcel Service, live 68,5, Kauf – solide) für den nächsten P4-Lauf. Rohstoff-Ampel ROT (0/6), eine Gold/Silber-Empfehlung liefert der Feed heute nicht (Datenbasis unvollständig) – nur Information. Filter-Bilanz: aussortierte Kandidaten +2,21 Pkt. über dem Nasdaq nach 10 Tagen (n=124) – die Ausstiegsregeln der Kandidatenliste könnten zu streng sein (Hinweis, keine Regeländerung).",
-  "filter_bilanz": "Aussortierte Kandidaten lagen 10 Handelstage nach Aufnahme im Schnitt +2,21 Prozentpunkte über dem Nasdaq (n=124) – überwiegend liegengelassene Gewinne."
+  "gesamteinschaetzung": "Kein Trade heute. Regime RISK-OFF (3/5 Kriterien, Override S&P 500 unter SMA200) – 0 neue Positionen erlaubt, keine Swing-Positionen offen, freies Risiko 375 €. Am nächsten an einem Kauf ist General Dynamics (Score 82,8, Hold-Test 3/4); es fehlt nur der Regimewechsel (S&P 500 zurück über SMA200) und eine Volumenbestätigung. Das Depot besteht aus vier Bestandspositionen (Oracle, Rheinmetall, Alphabet, Bloom Energy) – alle „Halten“, keine Ausschlüsse. Rohstoff-Ampel ROT (0/6 Kriterien, alle Metalle mit Gegenwind); eine Gold/Silber-Empfehlung liefert der Feed heute nicht (Datenbasis unvollständig) – nur Information, kein System-Trade. Filter-Bilanz: aussortierte Kandidaten lagen nach 10 Handelstagen im Schnitt +2,12 Prozentpunkte über dem Nasdaq (n=125) – Hinweis: die Ausstiegsregeln könnten zu streng sein (Regeln unverändert).",
+  "filter_bilanz": "Aussortierte Kandidaten lagen 10 Handelstage nach Aufnahme im Schnitt +2,12 Prozentpunkte über dem Nasdaq (n=125) – überwiegend liegengelassene Gewinne."
 }
