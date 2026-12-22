@@ -1,28 +1,28 @@
 {
-  "generated_at_utc": "2026-12-21T16:55:00Z",
+  "generated_at_utc": "2026-12-22T14:00:52Z",
   "status": "RISK-OFF",
-  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt (Nasdaq 3,45 % über SMA20, VIX 17,55, 84 % der Watchlist im 5-Tage-Plus), nicht erfüllt: S&P 500 1,47 % unter SMA50 und nur 38 % der Watchlist über SMA50; Override S&P 500 unter SMA200 → 0 neue Positionen. Die freundliche Eröffnung ist laut P5.5 verpufft (S&P 500 seit Eröffnung +0,04 %). Führend: Cybersecurity, Semiconductors/AI, Industrials/Infrastructure – viele Spitzenwerte aber überdehnt. Keine Swing-Positionen offen; vier Bestandspositionen, alle Halten. US-10J-Rendite 5,01 % (nur Info). Rohstoff-Ampel ROT (0/6).",
-  "kurzbegruendung": "RISK-OFF (3/5, S&P 500 unter SMA200): kein neuer Trade. Nächster Kandidat: General Dynamics, danach Thermo Fisher Scientific.",
+  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt (Nasdaq 4,02 % über SMA20, VIX 17,71, 84 % der Watchlist im 5-Tage-Plus), nicht erfüllt: S&P 500 1,29 % unter SMA50 und nur 38 % der Watchlist über SMA50; Override S&P 500 unter SMA200 → 0 neue Positionen. Führend: Cybersecurity, Semiconductors/AI, Industrials/Infrastructure, Fintech/Brokerage, MedTech; am schwächsten: Insurance, Utilities, Energy. Vorbörslich belastet das Chip-Exportgesetz die Halbleiterwerte (Nasdaq-Futures rund −1 %, Stand 12:04 Uhr); in den Tageskerzen des Feeds (Schluss 21.12.) ist das noch nicht enthalten. US-10J-Rendite 5,02 % (nur Info). Rohstoffe: Ampel ROT (0/6), keine Rotation in Edelmetalle.",
+  "kurzbegruendung": "RISK-OFF (3/5, S&P 500 unter SMA200): keine neuen Trades. Beobachtungsliste: General Dynamics, Tesla, CrowdStrike.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "positiv",
-      "kommentar": "Stärkster Sektor (Rang 1, +12,29 % in 5 Tagen), aber Fortinet, Palo Alto Networks und Zscaler deutlich überdehnt, CrowdStrike unter VWAP; Palo Alto Networks im Abendfeed mit bärischem Optionsflow ausgeschlossen.",
+      "kommentar": "Stärkster Sektor (Rang 1, +14,01 % in 5 Tagen); Fortinet, Palo Alto Networks und Zscaler überdehnt, CrowdStrike nur per Limit an der SMA20 interessant.",
       "kandidaten": [
         {
-          "name": "Fortinet",
+          "name": "CrowdStrike",
           "empfehlung": "Beobachten"
         },
         {
-          "name": "Palo Alto Networks",
-          "empfehlung": "Kein Einstieg"
+          "name": "Fortinet",
+          "empfehlung": "Beobachten"
         },
         {
           "name": "Zscaler",
           "empfehlung": "Beobachten"
         },
         {
-          "name": "CrowdStrike",
+          "name": "Palo Alto Networks",
           "empfehlung": "Beobachten"
         }
       ]
@@ -30,10 +30,51 @@
     {
       "sektor": "Semiconductors/AI",
       "trend": "positiv",
-      "kommentar": "Rang 2, breiter Kapitalzufluss; Broadcom 16,5 % über der SMA20 – überdehnt, Rücksetzer abwarten.",
+      "kommentar": "Rang 2 (+16,13 % in 5 Tagen), aber vorbörslich deutlicher Gegenwind durch das Chip-Exportgesetz; Broadcom überdehnt, AMD (Advanced Micro Devices) mit bärischem Optionsflow ausgeschlossen.",
       "kandidaten": [
         {
           "name": "Broadcom",
+          "empfehlung": "Beobachten"
+        },
+        {
+          "name": "NVIDIA",
+          "empfehlung": "Beobachten"
+        },
+        {
+          "name": "AMD (Advanced Micro Devices)",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
+      "sektor": "Industrials/Infrastructure",
+      "trend": "positiv",
+      "kommentar": "Rang 3; United Rentals mit höchstem Feed-Score (84,2), aber wegen bärischem Optionsflow und zu geringem Volumen ausgeschlossen.",
+      "kandidaten": [
+        {
+          "name": "United Rentals",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
+      "sektor": "Fintech/Brokerage",
+      "trend": "positiv",
+      "kommentar": "Rang 4 (+7,18 % in 5 Tagen); Robinhood Markets auf Beobachtungsniveau.",
+      "kandidaten": [
+        {
+          "name": "Robinhood Markets",
+          "empfehlung": "Beobachten"
+        }
+      ]
+    },
+    {
+      "sektor": "MedTech",
+      "trend": "positiv",
+      "kommentar": "Rang 5; Thermo Fisher Scientific „Kauf – solide“ (74,6), Limit an der SMA20.",
+      "kandidaten": [
+        {
+          "name": "Thermo Fisher Scientific",
           "empfehlung": "Beobachten"
         }
       ]
@@ -41,7 +82,7 @@
     {
       "sektor": "Software/Cloud",
       "trend": "positiv",
-      "kommentar": "Rang 5; Palantir Technologies überdehnt. Oracle (Bestand) nach den Zahlen deutlich erholt, Trend langfristig noch rot.",
+      "kommentar": "Rang 7; Palantir Technologies überdehnt. Oracle (Bestand) 22,70 % im Plus in 5 Tagen, langfristiger Trend aber noch fallend.",
       "kandidaten": [
         {
           "name": "Palantir Technologies",
@@ -54,27 +95,16 @@
       ]
     },
     {
-      "sektor": "MedTech",
-      "trend": "positiv",
-      "kommentar": "Rang 6; Thermo Fisher Scientific Kauf – hohe Qualität, Hold-Test 3/4 – erster Kandidat bei Regimewechsel.",
-      "kandidaten": [
-        {
-          "name": "Thermo Fisher Scientific",
-          "empfehlung": "Beobachten"
-        }
-      ]
-    },
-    {
       "sektor": "Consumer Discretionary",
       "trend": "neutral",
-      "kommentar": "Neutral (Rang 8); Amazon und Tesla mit Kauf-Stufe, beide Hold-Test nicht bestanden.",
+      "kommentar": "Rang 8; Tesla mit Kauf-Stufe am aktuellen Kurs, Amazon per Limit an der SMA20.",
       "kandidaten": [
         {
-          "name": "Amazon",
+          "name": "Tesla",
           "empfehlung": "Beobachten"
         },
         {
-          "name": "Tesla",
+          "name": "Amazon",
           "empfehlung": "Beobachten"
         }
       ]
@@ -82,10 +112,14 @@
     {
       "sektor": "Defense",
       "trend": "neutral",
-      "kommentar": "Neutral (Rang 9), schwächere 5-Tage-Bilanz; General Dynamics bester P4-Score des Tages, Hold-Test 3/4.",
+      "kommentar": "Rang 10, 5-Tage-Bilanz leicht negativ (−0,29 %); General Dynamics dennoch bester zulässiger Score des Tages (82,1).",
       "kandidaten": [
         {
           "name": "General Dynamics",
+          "empfehlung": "Beobachten"
+        },
+        {
+          "name": "Lockheed Martin",
           "empfehlung": "Beobachten"
         }
       ]
@@ -93,7 +127,7 @@
     {
       "sektor": "Payments",
       "trend": "neutral",
-      "kommentar": "Neutral (Rang 11); Visa und Mastercard im Abendfeed wieder ohne bärischen Optionsflow – beobachten.",
+      "kommentar": "Rang 12; Visa wieder Kandidat, Mastercard wegen bärischem Optionsflow ausgeschlossen.",
       "kandidaten": [
         {
           "name": "Visa",
@@ -101,9 +135,15 @@
         },
         {
           "name": "Mastercard",
-          "empfehlung": "Beobachten"
+          "empfehlung": "Kein Einstieg"
         }
       ]
+    },
+    {
+      "sektor": "Insurance",
+      "trend": "negativ",
+      "kommentar": "Schwächster Sektor (Rang 19, −3,28 % in 20 Tagen).",
+      "kandidaten": []
     }
   ]
 }
