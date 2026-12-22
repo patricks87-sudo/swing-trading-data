@@ -1,43 +1,28 @@
 {
-  "generated_at_utc": "2026-12-22T14:41:39Z",
+  "generated_at_utc": "2026-12-22T16:15:39Z",
   "status": "RISK-OFF",
-  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt (Nasdaq 2,53 % über SMA20, VIX 17,56, 96 % der Watchlist im 5-Tage-Plus), nicht erfüllt: S&P 500 1,53 % unter SMA50 und nur 38 % der Watchlist über SMA50; Override S&P 500 unter SMA200 → 0 neue Positionen. Eröffnung mit Abwärts-Gap: S&P 500 −0,38 %, Nasdaq −1,29 %, Halbleiter (SOXX) −5,81 %, Russell 2000 −0,29 %; 22 Werte der Watchlist im Plus, 28 im Minus. Fester sind Energie, Rüstung und Zahlungsdienste. Kein P4-Kandidat eröffnet mehr als 1 × ATR unter dem Vortagesschluss oder unter dem Stop. Kursstand kurz nach Börsenstart (Datenabruf 15:32 Uhr), Volumen noch nicht aussagekräftig. US-10J-Rendite 5,02 % (nur Info). Rohstoffe: Ampel ROT (0/6), keine Rotation.",
-  "kurzbegruendung": "RISK-OFF (3/5, S&P 500 unter SMA200): keine neuen Trades. Eröffnung schwächer: Nasdaq −1,29 %, Halbleiter −5,81 %.",
+  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt (Nasdaq 2,20 % über SMA20, VIX 17,50, 96 % der Watchlist im 5-Tage-Plus), nicht erfüllt: S&P 500 1,73 % unter SMA50 und nur 36 % der Watchlist über SMA50; Override S&P 500 unter SMA200 → 0 neue Positionen. Zum Vortag: S&P 500 −0,58 %, Nasdaq −1,62 %, Halbleiter (SOXX) −5,46 %, Russell 2000 −0,63 %; seit Eröffnung S&P 500 −0,27 %. 21 Werte der Watchlist im Plus, 29 im Minus. Hold-Test: 0 Bestanden, 5 Teilweise, 5 Nicht bestanden, Volumen bei allen Kandidaten unter dem Schnitt. US-10J-Rendite 5,02 % (nur Info). Rohstoffe: Ampel ROT (0/6), keine Rotation.",
+  "kurzbegruendung": "RISK-OFF (3/5, S&P 500 unter SMA200): keine neuen Trades. Hold-Test: kein Kandidat bestanden, Volumen dünn.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "positiv",
-      "kommentar": "Rang 1 (+10,46 % in 5 Tagen), zur Eröffnung leichte Gewinnmitnahmen: Palo Alto Networks −1,46 %, CrowdStrike −1,61 %, Zscaler −1,44 %, Fortinet −0,24 %. Alle deutlich über der SMA20 – nicht hinterherlaufen, Limit an SMA20 behalten.",
+      "kommentar": "Rang 1 (+11,13 % in 5 Tagen). Hold-Test gemischt: Fortinet und Palo Alto Networks Teilweise (3/4), CrowdStrike und Zscaler Nicht bestanden (1/4). Kurse 5,70 bis 17,00 % über der SMA20 – nicht hinterherlaufen.",
       "kandidaten": [
-        {
-          "name": "CrowdStrike",
-          "empfehlung": "Beobachten"
-        },
         {
           "name": "Fortinet",
           "empfehlung": "Beobachten"
         },
         {
-          "name": "Zscaler",
-          "empfehlung": "Beobachten"
-        },
-        {
           "name": "Palo Alto Networks",
           "empfehlung": "Beobachten"
-        }
-      ]
-    },
-    {
-      "sektor": "MedTech",
-      "trend": "positiv",
-      "kommentar": "Auf Rang 2 vorgerückt; Thermo Fisher Scientific eröffnet +0,21 % und liegt 4,04 % über der SMA20 – Limit an der SMA20 behalten.",
-      "kandidaten": [
+        },
         {
-          "name": "Thermo Fisher Scientific",
+          "name": "CrowdStrike",
           "empfehlung": "Beobachten"
         },
         {
-          "name": "Intuitive Surgical",
+          "name": "Zscaler",
           "empfehlung": "Beobachten"
         }
       ]
@@ -45,7 +30,7 @@
     {
       "sektor": "Industrials/Infrastructure",
       "trend": "positiv",
-      "kommentar": "Rang 3; United Rentals (−0,86 %) bleibt wegen bärischem Optionsflow und zu geringem Volumen ausgeschlossen.",
+      "kommentar": "Rang 2 (+7,45 % in 5 Tagen). United Rentals bleibt wegen bärischem Optionsflow und zu geringem Volumen ausgeschlossen.",
       "kandidaten": [
         {
           "name": "United Rentals",
@@ -56,7 +41,7 @@
     {
       "sektor": "Defense",
       "trend": "neutral",
-      "kommentar": "Von Rang 10 auf Rang 4; General Dynamics eröffnet +0,50 % nahe am geplanten Einstieg und führt mit Score 89,0 das Ranking an.",
+      "kommentar": "Rang 3 (+3,62 % in 5 Tagen). General Dynamics (+0,79 %) führt mit Score 90,6, Hold-Test Teilweise (2/4) bei nur 0,39× Volumen. Lockheed Martin (+0,64 %, Score 74,8) als Hinweis für den nächsten P4-Lauf.",
       "kandidaten": [
         {
           "name": "General Dynamics",
@@ -69,9 +54,24 @@
       ]
     },
     {
+      "sektor": "MedTech",
+      "trend": "positiv",
+      "kommentar": "Rang 4 (+8,01 % in 5 Tagen). Thermo Fisher Scientific (−0,27 %) verliert seit Eröffnung 0,78 % und besteht den Hold-Test nicht (0/4).",
+      "kandidaten": [
+        {
+          "name": "Thermo Fisher Scientific",
+          "empfehlung": "Beobachten"
+        },
+        {
+          "name": "Intuitive Surgical",
+          "empfehlung": "Beobachten"
+        }
+      ]
+    },
+    {
       "sektor": "Payments",
       "trend": "neutral",
-      "kommentar": "Von Rang 12 auf Rang 5; Visa eröffnet +1,07 % (Score 81,2), Mastercard bleibt wegen bärischem Optionsflow ausgeschlossen.",
+      "kommentar": "Rang 5 (+4,79 % in 5 Tagen). Heute gefragt: Visa +1,39 % (Hold-Test Teilweise, 3/4), Mastercard +1,36 % – der bärische Optionsflow ist im P5.5-Feed entfallen (Score 80,7), Hinweis für den nächsten P4-Lauf.",
       "kandidaten": [
         {
           "name": "Visa",
@@ -79,14 +79,14 @@
         },
         {
           "name": "Mastercard",
-          "empfehlung": "Kein Einstieg"
+          "empfehlung": "Beobachten"
         }
       ]
     },
     {
       "sektor": "Semiconductors/AI",
       "trend": "positiv",
-      "kommentar": "Schwächster Sektor zur Eröffnung (Halbleiter-ETF SOXX −5,81 %), von Rang 2 auf Rang 6: Marvell −7,48 %, AMD (Advanced Micro Devices) −6,90 %, NVIDIA −5,10 %, Broadcom −4,05 %. 5-Tage-Bilanz noch +10,88 %.",
+      "kommentar": "Rang 6 (+10,94 % in 5 Tagen). Heute schwächster Bereich (Halbleiter-ETF SOXX −5,46 %): Marvell −9,14 %, AMD (Advanced Micro Devices) −6,75 %, NVIDIA −4,10 %, Broadcom −3,92 %.",
       "kandidaten": [
         {
           "name": "Broadcom",
@@ -97,19 +97,19 @@
           "empfehlung": "Beobachten"
         },
         {
-          "name": "NVIDIA",
-          "empfehlung": "Kein Einstieg"
+          "name": "Marvell",
+          "empfehlung": "Beobachten"
         },
         {
-          "name": "Marvell",
+          "name": "NVIDIA",
           "empfehlung": "Kein Einstieg"
         }
       ]
     },
     {
       "sektor": "Energy",
-      "trend": "neutral",
-      "kommentar": "Rang 10, zur Eröffnung fest: Chevron +1,58 %, ExxonMobil +1,47 %.",
+      "trend": "positiv",
+      "kommentar": "Rang 8 (+8,93 % in 5 Tagen). Heute stärkster Bereich neben Zahlungsdiensten: ExxonMobil +2,28 %, Chevron +2,23 %; Scores noch unter der Kaufschwelle.",
       "kandidaten": [
         {
           "name": "Chevron",
@@ -122,16 +122,27 @@
       ]
     },
     {
-      "sektor": "Consumer Discretionary",
-      "trend": "negativ",
-      "kommentar": "Auf Rang 12 zurückgefallen; Tesla −1,08 % und im Feed nur noch „Beobachten“ (Score 61,6), Amazon +0,38 % mit Limit an der SMA20.",
+      "sektor": "Transportation",
+      "trend": "neutral",
+      "kommentar": "Rang 12 (+3,70 % in 5 Tagen). UPS (United Parcel Service) +0,52 % mit Score 73,6 (Kauf – solide) – Hinweis für den nächsten P4-Lauf.",
       "kandidaten": [
         {
-          "name": "Tesla",
+          "name": "UPS (United Parcel Service)",
+          "empfehlung": "Beobachten"
+        }
+      ]
+    },
+    {
+      "sektor": "Consumer Discretionary",
+      "trend": "negativ",
+      "kommentar": "Rang 13 (+4,45 % in 5 Tagen). Amazon +0,69 % mit Hold-Test Teilweise (3/4), Limit an der SMA20. Tesla −1,04 %, Hold-Test Nicht bestanden (1/4).",
+      "kandidaten": [
+        {
+          "name": "Amazon",
           "empfehlung": "Beobachten"
         },
         {
-          "name": "Amazon",
+          "name": "Tesla",
           "empfehlung": "Beobachten"
         }
       ]
@@ -139,11 +150,11 @@
     {
       "sektor": "Software/Cloud",
       "trend": "negativ",
-      "kommentar": "Von Rang 7 auf Rang 15; Palantir Technologies −0,98 % und weiter überdehnt, Oracle (Bestand) −2,80 %.",
+      "kommentar": "Rang 15 (+5,04 % in 5 Tagen). Palantir Technologies −1,25 %, Hold-Test Nicht bestanden und im P5.5-Feed wegen bärischem Optionsflow ausgeschlossen. Oracle (Bestand) −2,93 %.",
       "kandidaten": [
         {
           "name": "Palantir Technologies",
-          "empfehlung": "Beobachten"
+          "empfehlung": "Kein Einstieg"
         },
         {
           "name": "Oracle",
@@ -154,7 +165,7 @@
     {
       "sektor": "Insurance",
       "trend": "negativ",
-      "kommentar": "Weiter schwächster Sektor im Ranking (Rang 19, −2,41 % in 20 Tagen), zur Eröffnung aber leicht im Plus.",
+      "kommentar": "Rang 19 (+2,56 % in 5 Tagen). Schwächster Sektor im Ranking (−2,53 % in 20 Tagen), heute aber leicht im Plus.",
       "kandidaten": []
     }
   ]
