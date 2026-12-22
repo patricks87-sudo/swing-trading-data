@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-21T14:02:06Z",
-  "run_date": "2026-12-21",
+  "generated_at_utc": "2026-12-22T14:00:52Z",
+  "run_date": "2026-12-22",
   "regime": "RISK-OFF",
   "candidates": [
     {
       "ticker": "GD",
       "name": "General Dynamics",
       "sector": "Defense",
-      "score": 82.8,
-      "feed_score": 82.8,
+      "score": 82.1,
+      "feed_score": 82.1,
       "score_korrektur": 0,
       "stufe": "Kauf – hohe Qualität",
       "ampel": {
@@ -17,13 +17,13 @@
         "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 343.91,
+        "einstieg_eur": 350.51,
         "einstieg_typ": "am aktuellen Kurs",
-        "stop_eur": 330.88,
+        "stop_eur": 337.23,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 5,
-        "kapitalbedarf_eur": 1720.0,
-        "risiko_eur": 65.0
+        "kapitalbedarf_eur": 1753.0,
+        "risiko_eur": 66.0
       },
       "news": {
         "positiv": 0,
@@ -32,59 +32,28 @@
       },
       "bulltrap_flags": [],
       "earnings": "2027-01-27",
-      "begruendung": "Bester Score des Tages (82,8) mit Kapitalfluss, Trendkontext, Setup, Optionsflow und CRV jeweils 100; Kurs nur 0,4 % über der SMA20, Einstieg am aktuellen Kurs. Schwächen sind die mittlere relative Stärke (51) und die Sektorstärke Defense (50, Rang 10). Das Ø-Volumen liegt jetzt knapp über 1 Mio. Aktien, der Volumen-Ausschluss vom Freitag entfällt. Morgan-Stanley-Doppelabstufung vom 16.12. liegt außerhalb des 3-Tage-Fensters (keine Korrektur); im RISK-OFF kein Kauf."
-    },
-    {
-      "ticker": "TMO",
-      "name": "Thermo Fisher Scientific",
-      "sector": "MedTech",
-      "score": 80.9,
-      "feed_score": 80.9,
-      "score_korrektur": 0,
-      "stufe": "Kauf – hohe Qualität",
-      "ampel": {
-        "kapitalfluss": "gruen",
-        "trendkontext": "gruen",
-        "optionsflow": "gruen"
-      },
-      "levels": {
-        "einstieg_eur": 646.43,
-        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 608.83,
-        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 1,
-        "kapitalbedarf_eur": 646.0,
-        "risiko_eur": 38.0
-      },
-      "news": {
-        "positiv": 0,
-        "negativ": 0,
-        "wichtigste": ""
-      },
-      "bulltrap_flags": [],
-      "earnings": "2027-01-28",
-      "begruendung": "Kauf – hohe Qualität (80,9) mit Kapitalfluss, Trendkontext und Optionsflow 100, MedTech auf Sektor-Rang 5. Kurs 3,15 % über der SMA20, daher Limit an der SMA20 (646,43 €); CRV am aktuellen Kurs schwach. Eigene Suche ohne ausschlussrelevante Meldung. Erster Kandidat bei Regimewechsel, im RISK-OFF kein Kauf."
+      "begruendung": "Bester zulässiger Score (82,1) mit Trendkontext, Setup, Optionsflow und CRV jeweils 100, Kapitalfluss 96; Kurs nur 1,98 % über der SMA20, Einstieg am aktuellen Kurs. Schwächen sind Sektorstärke Defense (50, Rang 10) und relative Stärke (52). Die Doppelabstufung durch Morgan Stanley vom 16.12. liegt außerhalb des 3-Tage-Fensters (keine Korrektur). Im RISK-OFF kein Kauf."
     },
     {
       "ticker": "FTNT",
       "name": "Fortinet",
       "sector": "Cybersecurity",
-      "score": 80.0,
-      "feed_score": 80.0,
+      "score": 76.6,
+      "feed_score": 76.6,
       "score_korrektur": 0,
       "stufe": "Überdehnt – auf Rücksetzer warten",
       "ampel": {
-        "kapitalfluss": "gruen",
+        "kapitalfluss": "gelb",
         "trendkontext": "gruen",
         "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 149.75,
+        "einstieg_eur": 152.89,
         "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 127.82,
+        "stop_eur": 130.74,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 3,
-        "kapitalbedarf_eur": 449.0,
+        "kapitalbedarf_eur": 459.0,
         "risiko_eur": 66.0
       },
       "news": {
@@ -95,65 +64,187 @@
       "bulltrap_flags": [
         "Abstand SMA20 > 8 %",
         "Abstand SMA50 > 15 %",
-        "RSI14 > 72"
+        "RSI14 > 72",
+        "Anstieg > 15 % in 5 Tagen"
       ],
       "earnings": "2027-02-04",
-      "begruendung": "Stärkster Sektor Cybersecurity (Rang 1) und Spitzenwerte bei Kapitalfluss, relativer Stärke und Trend, aber 18,64 % über der SMA20 mit drei Bulltrap-Flags. Überdehnt – Wiedereinstieg erst an der SMA20 (149,75 €). Keine News-Korrektur."
+      "begruendung": "Relative Stärke, Trendkontext, Sektorstärke und Optionsflow 100, aber Setup und CRV 0. Kurs 19,33 % über der SMA20 mit vier Bulltrap-Flags – überdehnt, Wiedereinstieg erst an der SMA20 (152,89 €). Keine News-Korrektur."
     },
     {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks",
-      "sector": "Cybersecurity",
-      "score": 79.1,
-      "feed_score": 79.1,
-      "score_korrektur": 0,
-      "stufe": "Überdehnt – auf Rücksetzer warten",
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "sector": "Consumer Discretionary",
+      "score": 76.3,
+      "feed_score": 75.3,
+      "score_korrektur": 1,
+      "stufe": "Kauf – hohe Qualität",
       "ampel": {
-        "kapitalfluss": "gruen",
-        "trendkontext": "gruen",
+        "kapitalfluss": "gelb",
+        "trendkontext": "rot",
         "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 395.31,
-        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 344.41,
+        "einstieg_eur": 366.09,
+        "einstieg_typ": "am aktuellen Kurs",
+        "stop_eur": 331.98,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 1,
-        "kapitalbedarf_eur": 395.0,
-        "risiko_eur": 51.0
+        "stueck": 2,
+        "kapitalbedarf_eur": 732.0,
+        "risiko_eur": 68.0
       },
       "news": {
-        "positiv": 0,
+        "positiv": 1,
         "negativ": 0,
-        "wichtigste": "Palo Alto Networks übernimmt laut Calcalist und SDxCentral drei israelische Sicherheits-Start-ups (Tamnoon, Beacon Security, Botanica Software Labs) – achte Übernahme im Jahr 2026"
+        "wichtigste": "Deutsche Bank bekräftigt „Buy“ für Tesla – Auslieferungen im vierten Quartal laufen dank Europa und übriger Welt besser als erwartet"
       },
-      "bulltrap_flags": [
-        "Abstand SMA20 > 8 %",
-        "Abstand SMA50 > 15 %"
-      ],
-      "earnings": "2027-02-16",
-      "begruendung": "Cybersecurity-Führer mit Kapitalfluss, Trend und Sektorstärke 100, relative Stärke 96. 15,42 % über der SMA20 und zwei Bulltrap-Flags – auf Rücksetzer zur SMA20 (395,31 €) warten. Übernahme dreier israelischer Start-ups neutral gewertet."
+      "bulltrap_flags": [],
+      "earnings": "2027-01-27",
+      "begruendung": "Relative Stärke, Setup, Optionsflow und CRV 100; Kurs 1,96 % über der SMA20, Einstieg am aktuellen Kurs. Schwächen sind der rote Trendkontext (0) und die mittlere Sektorstärke (61). News-Korrektur +1 (Deutsche Bank bekräftigt „Buy“). Im RISK-OFF kein Kauf."
     },
     {
-      "ticker": "ZS",
-      "name": "Zscaler",
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
       "sector": "Cybersecurity",
-      "score": 77.6,
-      "feed_score": 77.6,
-      "score_korrektur": 0,
-      "stufe": "Überdehnt – auf Rücksetzer warten",
+      "score": 75.2,
+      "feed_score": 74.2,
+      "score_korrektur": 1,
+      "stufe": "Kauf – hohe Qualität",
       "ampel": {
         "kapitalfluss": "gelb",
         "trendkontext": "gruen",
         "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 243.05,
+        "einstieg_eur": 222.27,
         "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 208.68,
+        "stop_eur": 191.19,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 2,
-        "kapitalbedarf_eur": 486.0,
+        "kapitalbedarf_eur": 445.0,
+        "risiko_eur": 62.0
+      },
+      "news": {
+        "positiv": 1,
+        "negativ": 0,
+        "wichtigste": "Analyst Dan Ives zählt CrowdStrike zu seinen Top-Technologiewerten für 2027"
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-03-02",
+      "begruendung": "Durch die News-Korrektur +1 (Top-Technologiewert 2027 bei Dan Ives) knapp in die höchste Stufe gehoben, Feed-Stufe ohne Korrektur „Kauf – solide“ (74,2). Trendkontext, Sektorstärke und Optionsflow 100, dagegen CRV 0 und Setup 30. Kurs 7,74 % über der SMA20, daher Limit an der SMA20 (222,27 €). Im RISK-OFF kein Kauf."
+    },
+    {
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "sector": "MedTech",
+      "score": 74.6,
+      "feed_score": 71.6,
+      "score_korrektur": 3,
+      "stufe": "Kauf – solide",
+      "ampel": {
+        "kapitalfluss": "gelb",
+        "trendkontext": "gruen",
+        "optionsflow": "gelb"
+      },
+      "levels": {
+        "einstieg_eur": 648.17,
+        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
+        "stop_eur": 609.91,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 1,
+        "kapitalbedarf_eur": 648.0,
+        "risiko_eur": 38.0
+      },
+      "news": {
+        "positiv": 1,
+        "negativ": 0,
+        "wichtigste": "Truist nimmt Thermo Fisher Scientific mit „Buy“ und Kursziel 825 US-Dollar in die Bewertung auf (rund 16 % Aufwärtspotenzial)"
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-01-28",
+      "begruendung": "Trendkontext 100, Kapitalfluss 83 und Sektorstärke 78 (MedTech Rang 5); schwach sind CRV (0) und der nur noch neutrale Optionsflow (50). News-Korrektur +3 (Truist startet mit „Buy“, Kursziel 825 US-Dollar), damit knapp unter der höchsten Stufe. Kurs 4,09 % über der SMA20 – Limit an der SMA20 (648,17 €). Im RISK-OFF kein Kauf."
+    },
+    {
+      "ticker": "V",
+      "name": "Visa",
+      "sector": "Payments",
+      "score": 71.5,
+      "feed_score": 70.5,
+      "score_korrektur": 1,
+      "stufe": "Kauf – solide",
+      "ampel": {
+        "kapitalfluss": "gelb",
+        "trendkontext": "gruen",
+        "optionsflow": "gelb"
+      },
+      "levels": {
+        "einstieg_eur": 404.57,
+        "einstieg_typ": "am aktuellen Kurs",
+        "stop_eur": 389.71,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 5,
+        "kapitalbedarf_eur": 2023.0,
+        "risiko_eur": 74.0
+      },
+      "news": {
+        "positiv": 1,
+        "negativ": 0,
+        "wichtigste": "Truist hebt das Kursziel für Visa von 470 auf 482 US-Dollar an und bestätigt „Buy“"
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-01-26",
+      "begruendung": "Zurück unter den Kandidaten, da der Optionsflow nicht mehr bärisch, sondern neutral (50) ist. Trendkontext, Setup und CRV 100; Schwächen sind Sektorstärke Payments (39, Rang 12) und relative Stärke (43). Kurs 1,24 % über der SMA20, Einstieg am aktuellen Kurs; News-Korrektur +1 (Truist erhöht das Kursziel). Im RISK-OFF kein Kauf."
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "sector": "Consumer Discretionary",
+      "score": 71.4,
+      "feed_score": 71.4,
+      "score_korrektur": 0,
+      "stufe": "Kauf – solide",
+      "ampel": {
+        "kapitalfluss": "gelb",
+        "trendkontext": "gruen",
+        "optionsflow": "gelb"
+      },
+      "levels": {
+        "einstieg_eur": 239.62,
+        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
+        "stop_eur": 226.67,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 5,
+        "kapitalbedarf_eur": 1198.0,
+        "risiko_eur": 65.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": "Bloomberg: Amazon will in zwölf kleine modulare Kernreaktoren (bis zu 960 MW) am Vistra-Kraftwerk Beaver Valley investieren und erwägt einen 20-jährigen Stromabnahmevertrag"
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-02-04",
+      "begruendung": "Trendkontext 100, Kapitalfluss 87 und relative Stärke 76; schwach sind CRV (0) und der nur noch neutrale Optionsflow (50). Limit an der SMA20 (239,62 €). Meldung zu Kernreaktor-Investitionen neutral, keine Korrektur. Im RISK-OFF kein Kauf."
+    },
+    {
+      "ticker": "ZS",
+      "name": "Zscaler",
+      "sector": "Cybersecurity",
+      "score": 71.0,
+      "feed_score": 71.0,
+      "score_korrektur": 0,
+      "stufe": "Überdehnt – auf Rücksetzer warten",
+      "ampel": {
+        "kapitalfluss": "gelb",
+        "trendkontext": "gruen",
+        "optionsflow": "gelb"
+      },
+      "levels": {
+        "einstieg_eur": 247.06,
+        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
+        "stop_eur": 212.62,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 2,
+        "kapitalbedarf_eur": 494.0,
         "risiko_eur": 69.0
       },
       "news": {
@@ -166,46 +257,50 @@
         "Abstand SMA50 > 15 %"
       ],
       "earnings": "2027-02-25",
-      "begruendung": "Relative Stärke, Trend und Sektor 100, Kapitalfluss 88 (gelb). 9,54 % über der SMA20 und mehr als 15 % über der SMA50 – überdehnt, Limit an der SMA20 (243,05 €). Kurs wird durch die laufende Übernahme durch CrowdStrike mitbestimmt."
+      "begruendung": "Relative Stärke, Trendkontext und Sektorstärke 100, Setup und CRV 0. Kurs 8,31 % über der SMA20 und 21,02 % über der SMA50 – überdehnt, Limit an der SMA20 (247,06 €). Keine News-Signale im Feed; die laufende Übernahme durch CrowdStrike bestimmt den Kurs mit."
     },
     {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "sector": "Consumer Discretionary",
-      "score": 76.5,
-      "feed_score": 76.5,
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "sector": "Cybersecurity",
+      "score": 70.8,
+      "feed_score": 70.8,
       "score_korrektur": 0,
-      "stufe": "Kauf – hohe Qualität",
+      "stufe": "Überdehnt – auf Rücksetzer warten",
       "ampel": {
-        "kapitalfluss": "gruen",
+        "kapitalfluss": "gelb",
         "trendkontext": "gruen",
-        "optionsflow": "gruen"
+        "optionsflow": "gelb"
       },
       "levels": {
-        "einstieg_eur": 238.81,
+        "einstieg_eur": 401.9,
         "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 225.04,
+        "stop_eur": 350.51,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 5,
-        "kapitalbedarf_eur": 1194.0,
-        "risiko_eur": 69.0
+        "stueck": 1,
+        "kapitalbedarf_eur": 402.0,
+        "risiko_eur": 51.0
       },
       "news": {
         "positiv": 0,
         "negativ": 0,
-        "wichtigste": ""
+        "wichtigste": "Palo Alto Networks übernimmt Clutch Security, einen Spezialisten für die Absicherung nicht-menschlicher Identitäten wie KI-Agenten – Kaufpreis nicht genannt, laut früheren Medienberichten rund 500 Mio. US-Dollar"
       },
-      "bulltrap_flags": [],
-      "earnings": "2027-02-04",
-      "begruendung": "Zurück in der Kauf-Stufe (76,5) mit Kapitalfluss, Trendkontext und Optionsflow 100. Kurs 3,62 % über der SMA20, daher Limit an der SMA20 (238,81 €); relative Stärke (63) und Sektorstärke (61) nur mittel. Eigene Suche ohne ausschlussrelevante Meldung. Im RISK-OFF kein Kauf."
+      "bulltrap_flags": [
+        "Abstand SMA20 > 8 %",
+        "Abstand SMA50 > 15 %",
+        "RSI14 > 72"
+      ],
+      "earnings": "2027-02-16",
+      "begruendung": "Trendkontext und Sektorstärke 100, relative Stärke 95, Setup und CRV 0. Kurs 14,75 % über der SMA20 mit drei Bulltrap-Flags – überdehnt, Limit an der SMA20 (401,90 €). Übernahme von Clutch Security neutral gewertet."
     },
     {
       "ticker": "PLTR",
       "name": "Palantir Technologies",
       "sector": "Software/Cloud",
-      "score": 72.5,
-      "feed_score": 72.5,
-      "score_korrektur": 0,
+      "score": 70.0,
+      "feed_score": 68.0,
+      "score_korrektur": 2,
       "stufe": "Überdehnt – auf Rücksetzer warten",
       "ampel": {
         "kapitalfluss": "gruen",
@@ -213,136 +308,39 @@
         "optionsflow": "gelb"
       },
       "levels": {
-        "einstieg_eur": 165.64,
+        "einstieg_eur": 168.43,
         "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 149.66,
+        "stop_eur": 153.44,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 4,
-        "kapitalbedarf_eur": 663.0,
-        "risiko_eur": 64.0
+        "stueck": 5,
+        "kapitalbedarf_eur": 842.0,
+        "risiko_eur": 75.0
       },
       "news": {
-        "positiv": 0,
+        "positiv": 2,
         "negativ": 0,
-        "wichtigste": ""
+        "wichtigste": "US-Luftfahrtbehörde FAA will Palantir einen Auftrag ohne Ausschreibung erteilen – Konzernchef Karp plant Umsatzwachstum ohne nennenswerten Personalaufbau"
       },
       "bulltrap_flags": [
         "Abstand SMA20 > 8 %",
-        "RSI14 > 72"
+        "Anstieg > 15 % in 5 Tagen"
       ],
       "earnings": "2027-02-01",
-      "begruendung": "Kapitalfluss, relative Stärke und Trend 100, Optionsflow nur neutral (50). 15,43 % über der SMA20 und RSI über 72 – überdehnt, Wiedereinstieg an der SMA20 (165,64 €)."
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom",
-      "sector": "Semiconductors/AI",
-      "score": 71.2,
-      "feed_score": 71.2,
-      "score_korrektur": 0,
-      "stufe": "Überdehnt – auf Rücksetzer warten",
-      "ampel": {
-        "kapitalfluss": "gruen",
-        "trendkontext": "gelb",
-        "optionsflow": "gruen"
-      },
-      "levels": {
-        "einstieg_eur": 311.26,
-        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 276.92,
-        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 2,
-        "kapitalbedarf_eur": 623.0,
-        "risiko_eur": 69.0
-      },
-      "news": {
-        "positiv": 0,
-        "negativ": 0,
-        "wichtigste": "Wells Fargo zählt Broadcom zu seinen acht Top-Chipwerten für 2027 – Aktie rund 6 % fester"
-      },
-      "bulltrap_flags": [
-        "Abstand SMA20 > 8 %",
-        "Abstand SMA50 > 15 %",
-        "RSI14 > 72"
-      ],
-      "earnings": "2027-03-03",
-      "begruendung": "Halbleiter-Sektor Rang 2, Kapitalfluss und Optionsflow 100, relative Stärke 98; Trendkontext nur gelb. 17,59 % über der SMA20 mit drei Bulltrap-Flags – Limit an der SMA20 (311,26 €). Positive Analystenstimmen (Wells Fargo, Bank of America) älter als 3 Tage."
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CrowdStrike",
-      "sector": "Cybersecurity",
-      "score": 69.1,
-      "feed_score": 69.1,
-      "score_korrektur": 0,
-      "stufe": "Kauf – solide",
-      "ampel": {
-        "kapitalfluss": "gruen",
-        "trendkontext": "gelb",
-        "optionsflow": "gruen"
-      },
-      "levels": {
-        "einstieg_eur": 221.25,
-        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 190.48,
-        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 2,
-        "kapitalbedarf_eur": 443.0,
-        "risiko_eur": 62.0
-      },
-      "news": {
-        "positiv": 0,
-        "negativ": 0,
-        "wichtigste": "Michael Burry macht seine Leerverkaufsposition in CrowdStrike (und Palo Alto Networks) öffentlich – Aktie fällt rund 3 %, Zscaler bewegt sich wegen der laufenden Übernahme durch CrowdStrike mit"
-      },
-      "bulltrap_flags": [],
-      "earnings": "2027-03-02",
-      "begruendung": "Kauf – solide (69,1) im stärksten Sektor, Kapitalfluss und Optionsflow 100. Trendkontext nur gelb (50) und Setup schwach (30), Kurs 7,94 % über der SMA20 – Limit an der SMA20 (221,25 €). Burry-Leerverkauf vom 09.12. ohne Korrektur."
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla",
-      "sector": "Consumer Discretionary",
-      "score": 67.0,
-      "feed_score": 67.0,
-      "score_korrektur": 0,
-      "stufe": "Kauf – solide",
-      "ampel": {
-        "kapitalfluss": "gruen",
-        "trendkontext": "rot",
-        "optionsflow": "gruen"
-      },
-      "levels": {
-        "einstieg_eur": 357.31,
-        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 323.48,
-        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 2,
-        "kapitalbedarf_eur": 715.0,
-        "risiko_eur": 68.0
-      },
-      "news": {
-        "positiv": 0,
-        "negativ": 0,
-        "wichtigste": "Tesla und SpaceX beenden die Fusionsgespräche – Sonderausschüsse konnten sich laut Pflichtmitteilung nicht auf die Bedingungen, darunter die Bewertung, einigen; Tesla-Aktie bricht zum Handelsstart zweistellig ein"
-      },
-      "bulltrap_flags": [],
-      "earnings": "2027-01-27",
-      "begruendung": "Kauf – solide (67,0) mit Kapitalfluss und Optionsflow 100, relative Stärke 84. Trendkontext rot (0) nach dem Einbruch infolge der abgebrochenen SpaceX-Fusionsgespräche (07.12., außerhalb des 3-Tage-Fensters). Limit an der SMA20 (357,31 €)."
+      "begruendung": "Relative Stärke und Trendkontext 100, Kapitalfluss 90, Setup und CRV 0. Kurs 14,93 % über der SMA20 nach mehr als 15 % Anstieg in 5 Tagen – überdehnt, Limit an der SMA20 (168,43 €). News-Korrektur +2 (FAA-Auftrag, Top-Wert 2027 bei Dan Ives)."
     }
   ],
   "ausgeschlossen": [
     {
       "name": "United Rentals",
-      "grund": "Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien (Feed-Score 80,9)"
-    },
-    {
-      "name": "Visa",
-      "grund": "Optionsflow bärisch (Feed-Score 74,1)"
+      "grund": "Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien (Feed-Score 84,2)"
     },
     {
       "name": "Mastercard",
-      "grund": "Optionsflow bärisch (Feed-Score 71,9)"
+      "grund": "Optionsflow bärisch (Feed-Score 64,6)"
+    },
+    {
+      "name": "Northrop Grumman",
+      "grund": "Ø-Volumen unter 1 Mio. Aktien (Feed-Score 61,8)"
     }
   ]
 }
