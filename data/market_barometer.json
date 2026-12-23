@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-23T16:16:46Z",
+  "generated_at_utc": "2026-12-23T16:46:27Z",
   "status": "RISK-OFF",
-  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt (Nasdaq 2,61 % über SMA20, VIX 16,76, 98 % der Watchlist im 5-Tage-Plus), nicht erfüllt: S&P 500 1,36 % unter SMA50 und nur 40 % der Watchlist über SMA50; Override S&P 500 unter SMA200 → 0 neue Positionen. Seit Eröffnung S&P 500 +0,10 %. Zum Vortag (Stand 17:05 Uhr): S&P 500 +0,05 %, Nasdaq +0,35 %, Halbleiter (SOXX) −0,38 %, Russell 2000 −0,34 %. 32 Titel im Plus, 18 im Minus. Hold-Test: 0 von 10 Kandidaten bestanden, 5 teilweise, 5 nicht bestanden. US-10J-Rendite 5,02 % (nur Info).",
-  "kurzbegruendung": "RISK-OFF (3/5, S&P 500 unter SMA200): keine neuen Positionen. Hold-Test: 0 bestanden, 5 teilweise, 5 nicht bestanden.",
+  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt (Nasdaq 2,76 % über SMA20, VIX 16,53, 98 % der Watchlist im 5-Tage-Plus), nicht erfüllt: S&P 500 1,26 % unter SMA50 und nur 44 % der Watchlist über SMA50; Override S&P 500 0,93 % unter SMA200 → 0 neue Positionen. Zum Vortag: S&P 500 +0,15 %, Nasdaq +0,49 %, Halbleiter (SOXX) −0,19 %, Russell 2000 −0,12 %. 34 Titel im Plus, 16 im Minus. Hold-Test: 0 von 10 bestanden, 5 teilweise. US-10J-Rendite 5,03 % (nur Info).",
+  "kurzbegruendung": "RISK-OFF (3/5, S&P 500 unter SMA200): kein Trade heute. Vier Bestandspositionen: alle Halten.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "positiv",
-      "kommentar": "Rang 1 (+10,40 % in 5 Tagen). Heute stärkste Kandidatengruppe: Fortinet +1,19 %, Zscaler +1,11 %, CrowdStrike +1,07 %, Palo Alto Networks +0,92 %. Alle vier Hold-Test Teilweise (3/4), nur das Volumen fehlt. Nicht hinterherlaufen, Limit an SMA20.",
+      "kommentar": "Rang 1 (+11,08 % in 5 Tagen). Stärkster Sektor: Fortinet +1,82 %, Zscaler +1,78 %, CrowdStrike +1,64 %, Palo Alto Networks +1,54 %. Alle vier Hold-Test 3/4, Fortinet und Palo Alto Networks überdehnt. Nicht hinterherlaufen, Limit an SMA20.",
       "kandidaten": [
         {
           "name": "CrowdStrike",
@@ -30,7 +30,7 @@
     {
       "sektor": "Fintech/Brokerage",
       "trend": "positiv",
-      "kommentar": "Rang 2 (+14,24 % in 5 Tagen). Robinhood −0,13 % (Bulltrap-Flag: Anstieg > 15 % in 5 Tagen), Coinbase −0,06 %.",
+      "kommentar": "Rang 2 (+14,92 % in 5 Tagen). Robinhood +0,36 % (Bulltrap-Flag: Anstieg > 15 % in 5 Tagen), Coinbase +0,62 %.",
       "kandidaten": [
         {
           "name": "Robinhood",
@@ -45,7 +45,7 @@
     {
       "sektor": "Semiconductors/AI",
       "trend": "positiv",
-      "kommentar": "Rang 3 (+6,06 % in 5 Tagen). Uneinheitlich: Super Micro Computer +2,39 %, Broadcom +1,51 % (14,18 % über der SMA20, überdehnt), NVIDIA +0,78 %, Marvell −0,89 %, TSMC −0,84 %.",
+      "kommentar": "Rang 3 (+6,14 % in 5 Tagen). Uneinheitlich: Super Micro Computer +2,58 % und Broadcom +1,66 % überdehnt, NVIDIA +0,68 %, Marvell −0,79 %, TSMC −0,72 %.",
       "kandidaten": [
         {
           "name": "Broadcom",
@@ -72,7 +72,7 @@
     {
       "sektor": "Industrials/Infrastructure",
       "trend": "positiv",
-      "kommentar": "Rang 4 (+6,92 % in 5 Tagen). United Rentals +0,25 %, bleibt wegen bärischem Optionsflow und zu geringem Volumen ausgeschlossen.",
+      "kommentar": "Rang 4 (+7,37 % in 5 Tagen). United Rentals +0,67 %, wegen bärischem Optionsflow und zu geringem Volumen ausgeschlossen.",
       "kandidaten": [
         {
           "name": "United Rentals",
@@ -83,7 +83,7 @@
     {
       "sektor": "Defense",
       "trend": "positiv",
-      "kommentar": "Rang 5 (+6,53 % in 5 Tagen). Lockheed Martin +1,09 %, Hold-Test Teilweise (3/4), aber jetzt wegen bärischem Optionsflow ausgeschlossen. General Dynamics +0,19 %, Hold-Test nicht bestanden (0/4). Northrop Grumman wegen zu geringem Volumen ausgeschlossen.",
+      "kommentar": "Rang 5 (+6,69 % in 5 Tagen). General Dynamics +0,24 %, höchster Score (83,5), aber Hold-Test 0/4. Lockheed Martin +1,27 % wegen bärischem Optionsflow ausgeschlossen, Northrop Grumman zusätzlich wegen zu geringem Volumen.",
       "kandidaten": [
         {
           "name": "General Dynamics",
@@ -100,9 +100,20 @@
       ]
     },
     {
+      "sektor": "Industrials",
+      "trend": "positiv",
+      "kommentar": "Rang 7 (+5,28 % in 5 Tagen). Caterpillar +0,26 % (Score 52,7, Trend-Ampel rot), Deere +0,40 % ohne Setup.",
+      "kandidaten": [
+        {
+          "name": "Caterpillar",
+          "empfehlung": "Beobachten"
+        }
+      ]
+    },
+    {
       "sektor": "Payments",
       "trend": "positiv",
-      "kommentar": "Rang 8 (+4,93 % in 5 Tagen). Visa +0,47 % und Mastercard +0,39 %, beide Hold-Test nicht bestanden (0/4) und im P5.5-Feed wegen bärischem Optionsflow ausgeschlossen.",
+      "kommentar": "Rang 8 (+5,02 % in 5 Tagen). Visa +0,51 % und Mastercard +0,52 %: Hold-Test 0/4 und im Live-Feed wegen bärischem Optionsflow ausgeschlossen, Trend intakt.",
       "kandidaten": [
         {
           "name": "Visa",
@@ -117,7 +128,7 @@
     {
       "sektor": "Energy",
       "trend": "neutral",
-      "kommentar": "Rang 9 (+8,39 % in 5 Tagen). ExxonMobil +0,47 % (wegen bärischem Optionsflow ausgeschlossen), Chevron +0,22 %.",
+      "kommentar": "Rang 9 (+8,52 % in 5 Tagen). ExxonMobil +0,54 % (wegen bärischem Optionsflow ausgeschlossen), Chevron +0,40 %.",
       "kandidaten": [
         {
           "name": "Chevron",
@@ -130,24 +141,9 @@
       ]
     },
     {
-      "sektor": "MedTech",
-      "trend": "negativ",
-      "kommentar": "Rang 10 (+4,51 % in 5 Tagen). Trend auf negativ gedreht. Thermo Fisher Scientific −0,08 %, Hold-Test nicht bestanden (0/4), relatives Volumen nur 0,30×.",
-      "kandidaten": [
-        {
-          "name": "Thermo Fisher Scientific",
-          "empfehlung": "Beobachten"
-        },
-        {
-          "name": "Intuitive Surgical",
-          "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
       "sektor": "Consumer Discretionary",
       "trend": "neutral",
-      "kommentar": "Rang 12 (+5,38 % in 5 Tagen). Amazon −0,89 % (Ausschluss entfallen, Score 72,8) und Tesla −0,18 % (Score 65,5): Hinweise für den nächsten P4-Lauf, heute kein Kauf.",
+      "kommentar": "Rang 11 (+5,55 % in 5 Tagen). Amazon −0,69 % (Score 73,7) und Tesla +0,04 % (Score 66,4): Hinweise für den nächsten P4-Lauf, heute kein Kauf.",
       "kandidaten": [
         {
           "name": "Amazon",
@@ -160,9 +156,24 @@
       ]
     },
     {
+      "sektor": "MedTech",
+      "trend": "negativ",
+      "kommentar": "Rang 12 (+4,42 % in 5 Tagen). Thermo Fisher Scientific −0,20 % (Score 71,7), Hold-Test 0/4. Intuitive Surgical +0,19 % ohne Setup.",
+      "kandidaten": [
+        {
+          "name": "Thermo Fisher Scientific",
+          "empfehlung": "Beobachten"
+        },
+        {
+          "name": "Intuitive Surgical",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
       "sektor": "Transportation",
-      "trend": "neutral",
-      "kommentar": "Rang 14 (+4,78 % in 5 Tagen). UPS (United Parcel Service) +0,05 %, Hold-Test nicht bestanden (0/4).",
+      "trend": "negativ",
+      "kommentar": "Rang 13 (+4,82 % in 5 Tagen). UPS (United Parcel Service) +0,19 % (Score 70,3), Hold-Test 0/4. Union Pacific +1,03 % ohne Setup.",
       "kandidaten": [
         {
           "name": "UPS (United Parcel Service)",
@@ -173,7 +184,7 @@
     {
       "sektor": "Software/Cloud",
       "trend": "negativ",
-      "kommentar": "Rang 15 (+4,57 % in 5 Tagen). Überwiegend schwächer. Palantir Technologies +0,63 % (Ausschluss entfallen, Score 66,2, aber 12,07 % über der SMA20). Oracle (Bestand im Depot) −0,94 %.",
+      "kommentar": "Rang 15 (+4,82 % in 5 Tagen). Überwiegend schwächer. Palantir Technologies +1,14 %, jetzt überdehnt (12,61 % über der SMA20). Oracle (Bestand im Depot) −0,77 %.",
       "kandidaten": [
         {
           "name": "Palantir Technologies",
@@ -188,13 +199,13 @@
     {
       "sektor": "Utilities",
       "trend": "negativ",
-      "kommentar": "Rang 17 (+3,57 % in 5 Tagen). Duke Energy +0,59 %, NextEra Energy +0,45 %. Kein Setup.",
+      "kommentar": "Rang 17 (+3,46 % in 5 Tagen). Duke Energy +0,46 %, NextEra Energy +0,37 %. Kein Setup.",
       "kandidaten": []
     },
     {
       "sektor": "Insurance",
       "trend": "negativ",
-      "kommentar": "Rang 19 (+2,99 % in 5 Tagen). Schwächster Sektor im Ranking. Progressive +0,80 % und Travelers +0,09 %, beide wegen bärischem Optionsflow ausgeschlossen.",
+      "kommentar": "Rang 19 (+3,00 % in 5 Tagen). Schwächster Sektor im Ranking. Progressive +0,83 % und Travelers +0,06 %, beide wegen bärischem Optionsflow ausgeschlossen.",
       "kandidaten": [
         {
           "name": "Progressive",
