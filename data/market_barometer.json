@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-24T14:02:08Z",
+  "generated_at_utc": "2026-12-24T14:43:27Z",
   "status": "RISK-OFF",
-  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt (Nasdaq 3,45 % über SMA20, VIX 15,44, 98 % der Watchlist im 5-Tage-Plus), nicht erfüllt: S&P 500 0,64 % unter SMA50 und nur 44 % der Watchlist über SMA50; Override S&P 500 0,31 % unter SMA200 → 0 neue Positionen. Letzter Handelstag: S&P 500 +0,79 %, Nasdaq +1,21 %, Halbleiter (SOXX) +1,79 %, Russell 2000 +0,45 %. 44 Titel im Plus, 6 im Minus. US-10J-Rendite 5,03 % (nur Info). Rohstoffe: Ampel ROT (1/6), keine Rotation in Edelmetalle.",
-  "kurzbegruendung": "RISK-OFF (3/5): S&P 500 nur noch 0,31 % unter SMA200, aber weiter keine neuen Positionen. Breite Erholung in 5 Tagen.",
+  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt (Nasdaq 3,45 % über SMA20, VIX 15,42, 80 % der Watchlist im 5-Tage-Plus), nicht erfüllt: S&P 500 0,26 % unter SMA50 und nur 48 % der Watchlist über SMA50; Override S&P 500 0,06 % unter SMA200 → 0 neue Positionen. Eröffnung leicht fester: S&P 500 +0,29 %, Nasdaq +0,35 %, Russell 2000 +0,15 %, Halbleiter (SOXX) −0,73 %. 39 Titel im Plus, 11 im Minus. Kurse aus den ersten Handelsminuten, Volumen noch nicht belastbar. US-10J-Rendite 5,02 % (nur Info). Rohstoffe: Ampel ROT (0/6), keine Rotation in Edelmetalle.",
+  "kurzbegruendung": "RISK-OFF (3/5): Leicht festerer Start, S&P 500 nur noch 0,06 % unter SMA200. Weiter keine neuen Positionen.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "positiv",
-      "kommentar": "Rang 1 (+10,62 % in 5 Tagen). Stärkster Sektor, aber heiß gelaufen: Fortinet und Palo Alto Networks überdehnt, CrowdStrike und Zscaler nur mit Limit an der SMA20.",
+      "kommentar": "Rang 1 (+9,07 % in 5 Tagen). Stärkster Sektor eröffnet fester: Palo Alto Networks +1,42 %, Zscaler +1,16 %, CrowdStrike +1,12 %, Fortinet +1,09 %. Alle mehr als 3 % über der SMA20 – nicht hinterherlaufen, Limit an SMA20 behalten.",
       "kandidaten": [
         {
           "name": "Fortinet",
@@ -28,9 +28,20 @@
       ]
     },
     {
-      "sektor": "Semiconductors/AI",
+      "sektor": "Industrials/Infrastructure",
       "trend": "positiv",
-      "kommentar": "Rang 2 (+8,34 % in 5 Tagen). Von Rang 3 auf 2 verbessert, NVIDIA +4,36 %, Super Micro Computer +5,47 % zum Vortag. Broadcom und Super Micro Computer überdehnt.",
+      "kommentar": "Rang 2 (+5,87 % in 5 Tagen). United Rentals +0,31 %, weiter ausgeschlossen (Optionsflow bärisch, Volumen unter 1 Mio. Aktien).",
+      "kandidaten": [
+        {
+          "name": "United Rentals",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
+      "sektor": "Semiconductors/AI",
+      "trend": "neutral",
+      "kommentar": "Rang 3 (−0,80 % in 5 Tagen). Verhaltener Start: Broadcom −0,15 %, AMD (Advanced Micro Devices) −0,42 %, Marvell −1,30 %, NVIDIA +0,26 %. Broadcom überdehnt – Limit an SMA20 behalten.",
       "kandidaten": [
         {
           "name": "Broadcom",
@@ -45,26 +56,15 @@
           "empfehlung": "Beobachten"
         },
         {
+          "name": "Marvell",
+          "empfehlung": "Kein Einstieg"
+        },
+        {
           "name": "NVIDIA",
-          "empfehlung": "Beobachten"
+          "empfehlung": "Kein Einstieg"
         },
         {
           "name": "Qualcomm",
-          "empfehlung": "Beobachten"
-        },
-        {
-          "name": "Marvell",
-          "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
-      "sektor": "Industrials/Infrastructure",
-      "trend": "positiv",
-      "kommentar": "Rang 3 (+9,28 % in 5 Tagen). United Rentals +2,46 % zum Vortag, aber wegen bärischem Optionsflow und zu geringem Volumen ausgeschlossen.",
-      "kandidaten": [
-        {
-          "name": "United Rentals",
           "empfehlung": "Kein Einstieg"
         }
       ]
@@ -72,7 +72,7 @@
     {
       "sektor": "Fintech/Brokerage",
       "trend": "positiv",
-      "kommentar": "Rang 4 (+15,38 % in 5 Tagen). Stärkster 5-Tage-Anstieg. Robinhood mit Bulltrap-Flag (Anstieg > 15 % in 5 Tagen), Coinbase knapp unter der SMA20.",
+      "kommentar": "Rang 4 (+6,80 % in 5 Tagen). Coinbase +2,17 %, Robinhood +0,88 % zur Eröffnung.",
       "kandidaten": [
         {
           "name": "Robinhood",
@@ -80,14 +80,14 @@
         },
         {
           "name": "Coinbase",
-          "empfehlung": "Beobachten"
+          "empfehlung": "Kein Einstieg"
         }
       ]
     },
     {
       "sektor": "Defense/Industrials",
       "trend": "positiv",
-      "kommentar": "Rang 5 (+6,50 % in 5 Tagen). RTX +1,23 % zum Vortag, wegen bärischem Optionsflow ausgeschlossen.",
+      "kommentar": "Rang 5 (+6,45 % in 5 Tagen). RTX −0,05 %, weiter ausgeschlossen (Optionsflow bärisch).",
       "kandidaten": [
         {
           "name": "RTX",
@@ -96,24 +96,9 @@
       ]
     },
     {
-      "sektor": "Industrials",
-      "trend": "positiv",
-      "kommentar": "Rang 6 (+6,65 % in 5 Tagen). Caterpillar +2,10 % zum Vortag (Score 50,6), Deere ohne Setup.",
-      "kandidaten": [
-        {
-          "name": "Caterpillar",
-          "empfehlung": "Beobachten"
-        },
-        {
-          "name": "Deere",
-          "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
       "sektor": "Defense",
       "trend": "positiv",
-      "kommentar": "Rang 7 (+6,41 % in 5 Tagen). Von Rang 5 auf 7 gefallen. General Dynamics mit dem höchsten Score (80,8), Lockheed Martin wieder zulässig (73,5), Northrop Grumman wegen zu geringem Volumen ausgeschlossen.",
+      "kommentar": "Rang 6 (+5,76 % in 5 Tagen). Leicht schwächerer Start: General Dynamics −0,13 % (höchster Score, 81,8), Lockheed Martin −0,18 %. Northrop Grumman wegen zu geringem Volumen ausgeschlossen.",
       "kandidaten": [
         {
           "name": "General Dynamics",
@@ -131,8 +116,8 @@
     },
     {
       "sektor": "Payments",
-      "trend": "neutral",
-      "kommentar": "Rang 8 (+4,99 % in 5 Tagen). Mastercard wieder zulässig (Score 76,2), Visa wegen bärischem Optionsflow ausgeschlossen.",
+      "trend": "positiv",
+      "kommentar": "Rang 7 (+5,01 % in 5 Tagen). Mastercard +0,76 % (Score 78,2), Visa +0,87 %, aber wegen bärischem Optionsflow ausgeschlossen.",
       "kandidaten": [
         {
           "name": "Mastercard",
@@ -145,39 +130,39 @@
       ]
     },
     {
-      "sektor": "Materials",
-      "trend": "neutral",
-      "kommentar": "Rang 9 (+5,28 % in 5 Tagen). Freeport-McMoRan im Beobachtungsbereich (Score 53,9), Linde ohne Setup.",
+      "sektor": "MedTech",
+      "trend": "positiv",
+      "kommentar": "Rang 8 (+4,13 % in 5 Tagen). Intuitive Surgical +0,46 %, Thermo Fisher Scientific +0,40 %.",
       "kandidaten": [
         {
-          "name": "Freeport-McMoRan",
+          "name": "Thermo Fisher Scientific",
           "empfehlung": "Beobachten"
         },
         {
-          "name": "Linde",
-          "empfehlung": "Kein Einstieg"
+          "name": "Intuitive Surgical",
+          "empfehlung": "Beobachten"
         }
       ]
     },
     {
-      "sektor": "Energy",
-      "trend": "neutral",
-      "kommentar": "Rang 10 (+8,25 % in 5 Tagen). Kräftige Erholung in 5 Tagen. Chevron (53,4) und ExxonMobil (52,0) im Beobachtungsbereich.",
+      "sektor": "Industrials",
+      "trend": "positiv",
+      "kommentar": "Rang 9 (+3,58 % in 5 Tagen). Caterpillar +0,23 %, Deere −0,02 %, beide ohne Setup.",
       "kandidaten": [
         {
-          "name": "Chevron",
-          "empfehlung": "Beobachten"
+          "name": "Caterpillar",
+          "empfehlung": "Kein Einstieg"
         },
         {
-          "name": "ExxonMobil",
-          "empfehlung": "Beobachten"
+          "name": "Deere",
+          "empfehlung": "Kein Einstieg"
         }
       ]
     },
     {
       "sektor": "Consumer Discretionary",
       "trend": "neutral",
-      "kommentar": "Rang 11 (+6,14 % in 5 Tagen). Amazon (72,3) mit Limit an der SMA20, Tesla (68,1) am aktuellen Kurs, aber Trend-Ampel rot. Home Depot ohne Setup.",
+      "kommentar": "Rang 10 (+3,83 % in 5 Tagen). Amazon +0,38 %, 5,61 % über der SMA20 – Limit an SMA20 behalten. Tesla +0,18 % am geplanten Einstieg, Trend-Ampel rot.",
       "kandidaten": [
         {
           "name": "Amazon",
@@ -194,24 +179,24 @@
       ]
     },
     {
-      "sektor": "MedTech",
-      "trend": "negativ",
-      "kommentar": "Rang 12 (+5,06 % in 5 Tagen). Thermo Fisher Scientific nach Korrektur bei 63,8 und damit nur noch Beobachten, Intuitive Surgical ohne Setup.",
+      "sektor": "Energy",
+      "trend": "neutral",
+      "kommentar": "Rang 11 (+6,40 % in 5 Tagen). Chevron +0,43 %, ExxonMobil +0,34 %, beide im Beobachtungsbereich.",
       "kandidaten": [
         {
-          "name": "Thermo Fisher Scientific",
+          "name": "Chevron",
           "empfehlung": "Beobachten"
         },
         {
-          "name": "Intuitive Surgical",
-          "empfehlung": "Kein Einstieg"
+          "name": "ExxonMobil",
+          "empfehlung": "Beobachten"
         }
       ]
     },
     {
       "sektor": "Transportation",
-      "trend": "negativ",
-      "kommentar": "Rang 13 (+5,30 % in 5 Tagen). UPS (United Parcel Service) mit solidem Score (70,1) trotz schwachem Sektor, Union Pacific im Beobachtungsbereich.",
+      "trend": "neutral",
+      "kommentar": "Rang 12 (+4,57 % in 5 Tagen). UPS (United Parcel Service) +0,77 % (Score 73,8), Union Pacific +0,28 %.",
       "kandidaten": [
         {
           "name": "UPS (United Parcel Service)",
@@ -224,23 +209,16 @@
       ]
     },
     {
-      "sektor": "Healthcare",
+      "sektor": "Materials",
       "trend": "negativ",
-      "kommentar": "Rang 14 (+2,19 % in 5 Tagen). UnitedHealth ohne Setup.",
+      "kommentar": "Rang 13 (+2,30 % in 5 Tagen). Freeport-McMoRan −0,16 %, Linde +0,15 %, beide ohne Setup.",
       "kandidaten": [
         {
-          "name": "UnitedHealth",
+          "name": "Freeport-McMoRan",
           "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
-      "sektor": "Financials",
-      "trend": "negativ",
-      "kommentar": "Rang 15 (+4,20 % in 5 Tagen). Goldman Sachs und JPMorgan Chase ohne Setup, Morgan Stanley wegen bärischem Optionsflow ausgeschlossen.",
-      "kandidaten": [
+        },
         {
-          "name": "Morgan Stanley",
+          "name": "Linde",
           "empfehlung": "Kein Einstieg"
         }
       ]
@@ -248,14 +226,14 @@
     {
       "sektor": "Software/Cloud",
       "trend": "negativ",
-      "kommentar": "Rang 16 (+4,93 % in 5 Tagen). Gespalten: Palantir Technologies überdehnt, Salesforce und ServiceNow deutlich unter der SMA20. Oracle (Bestand im Depot) mit negativen News (Korrektur −3), Kurs 9,85 % über der SMA20.",
+      "kommentar": "Rang 14 (+2,33 % in 5 Tagen). Oracle (Bestand im Depot) +1,21 %, 10,39 % über der SMA20 und überdehnt. Snowflake +0,84 %, Palantir Technologies +0,45 % (überdehnt).",
       "kandidaten": [
         {
-          "name": "Palantir Technologies",
+          "name": "Snowflake",
           "empfehlung": "Beobachten"
         },
         {
-          "name": "Snowflake",
+          "name": "Palantir Technologies",
           "empfehlung": "Beobachten"
         },
         {
@@ -265,15 +243,31 @@
       ]
     },
     {
-      "sektor": "Utilities",
+      "sektor": "Financials",
       "trend": "negativ",
-      "kommentar": "Rang 17 (+3,63 % in 5 Tagen). NextEra Energy und Duke Energy ohne Setup.",
-      "kandidaten": []
+      "kommentar": "Rang 15 (+1,15 % in 5 Tagen). Morgan Stanley wegen bärischem Optionsflow ausgeschlossen, Goldman Sachs und JPMorgan Chase ohne Setup.",
+      "kandidaten": [
+        {
+          "name": "Morgan Stanley",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
+      "sektor": "Healthcare",
+      "trend": "negativ",
+      "kommentar": "Rang 16 (−0,33 % in 5 Tagen). UnitedHealth +0,49 %, ohne Setup.",
+      "kandidaten": [
+        {
+          "name": "UnitedHealth",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
     },
     {
       "sektor": "Technology",
-      "trend": "negativ",
-      "kommentar": "Rang 18 (+4,86 % in 5 Tagen). Apple ohne Setup.",
+      "trend": "neutral",
+      "kommentar": "Rang 17 (+4,28 % in 5 Tagen). Apple +0,11 %, jetzt wegen bärischem Optionsflow ausgeschlossen.",
       "kandidaten": [
         {
           "name": "Apple",
@@ -282,9 +276,15 @@
       ]
     },
     {
+      "sektor": "Utilities",
+      "trend": "neutral",
+      "kommentar": "Rang 18 (+2,48 % in 5 Tagen). NextEra Energy und Duke Energy ohne Setup.",
+      "kandidaten": []
+    },
+    {
       "sektor": "Insurance",
       "trend": "negativ",
-      "kommentar": "Rang 19 (+2,47 % in 5 Tagen). Schwächster Sektor. Progressive wegen bärischem Optionsflow ausgeschlossen, Travelers ohne Setup.",
+      "kommentar": "Rang 19 (+1,36 % in 5 Tagen). Schwächster Sektor. Progressive wegen bärischem Optionsflow ausgeschlossen, Travelers ohne Setup.",
       "kandidaten": [
         {
           "name": "Progressive",
