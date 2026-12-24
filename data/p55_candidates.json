@@ -1,56 +1,56 @@
 {
-  "generated_at_utc": "2026-12-23T16:16:46Z",
-  "run_date": "2026-12-23",
+  "generated_at_utc": "2026-12-24T16:15:46Z",
+  "run_date": "2026-12-24",
   "ergebnis": "Trade möglich",
-  "kurzbegruendung": "Formal Trade möglich (nur Limit-Orders), praktisch aber kein Einstieg: Regime RISK-OFF (3/5, Override S&P 500 unter SMA200) erlaubt 0 neue Positionen. S&P 500 seit Eröffnung +0,10 %. Kein Kandidat besteht den Hold-Test vollständig, bei allen zehn liegt das Volumen unter dem Schnitt (0,30× bis 0,75×). Teilweise (je 3/4): CrowdStrike, Zscaler, Lockheed Martin, Fortinet und Palo Alto Networks; Nicht bestanden (je 0/4): General Dynamics, Visa, Mastercard, Thermo Fisher Scientific und UPS (United Parcel Service). Limit-Order: CrowdStrike (226,22 €) und Zscaler (251,83 €); Lockheed Martin (580,41 €) nur formal, da im P5.5-Feed wegen bärischem Optionsflow ausgeschlossen – ebenso Visa und Mastercard. Second-Chance-Hinweis für den nächsten P4-Lauf: Amazon (72,8, Kauf – solide), Palantir Technologies (66,2, Kauf – solide, aber 12,07 % über der SMA20) und Tesla (65,5, Kauf – solide); Broadcom (66,8) ist überdehnt.",
+  "kurzbegruendung": "Trade möglich, nur per Limit-Order: UPS (United Parcel Service, 107,92 €) und CrowdStrike (229,15 €, SMA20). Regime seit P4 von RISK-OFF auf RISK-ON gedreht (5/5), aber knapp: S&P 500 nur 0,15 % über SMA50 und 0,36 % über SMA200, genau 50 % der Watchlist über SMA50. S&P 500 seit Eröffnung +0,47 %. Kein Kandidat besteht den Hold-Test vollständig; bei neun von zehn liegt das Volumen unter dem Schnitt (0,43× bis 0,65×), Ausnahme Tesla (1,44×). Teilweise: Mastercard, UPS, Fortinet, Palo Alto Networks (je 3/4), CrowdStrike (2/4). Nicht bestanden: General Dynamics (0/4), Lockheed Martin, Amazon, Tesla, Broadcom (je 1/4). Mastercard ist nur formal „limit“, da im P5.5-Feed wegen bärischem Optionsflow ausgeschlossen – ebenso Lockheed Martin. Second-Chance-Hinweis für den nächsten P4-Lauf: Visa (74,9, Kauf – solide, Optionsflow jetzt bullisch) und Zscaler (65,8, Kauf – solide); Palantir Technologies (65,5) ist überdehnt. Verkürzter US-Handel an Heiligabend (Schluss 19:00 MEZ).",
   "kandidaten": [
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Payments",
+      "status": "Teilweise",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 680.99,
+      "relatives_volumen": 0.51,
+      "einstieg_heute": "limit",
+      "begruendung": "Teilweise (3/4): +0,85 % seit Eröffnung, VWAP 637,41 €, 0,38 Prozentpunkte stärker als der S&P 500, Volumen 0,51×; nicht erfüllt: Volumen über Schnitt. P4-Stufe „Kauf – hohe Qualität“ → Limit-Order an 637,92 € (aktueller Kurs laut Feed; Stop 616,82 €, 3 Stück). ACHTUNG: im P5.5-Feed jetzt ausgeschlossen (Optionsflow bärisch) – „limit“ folgt nur formal aus Hold-Test und P4-Stufe; solange der Ausschluss gilt, kein Kauf."
+    },
+    {
+      "ticker": "UPS",
+      "name": "UPS (United Parcel Service)",
+      "sector": "Transportation",
+      "status": "Teilweise",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 115.09,
+      "relatives_volumen": 0.65,
+      "einstieg_heute": "limit",
+      "begruendung": "Teilweise (3/4): +0,84 % seit Eröffnung, VWAP 107,72 €, 0,37 Prozentpunkte stärker als der S&P 500, Volumen 0,65×; nicht erfüllt: Volumen über Schnitt. P4-Stufe „Kauf – solide“ → Limit-Order an 107,92 € (aktueller Kurs laut Feed; Stop 103,15 €, 15 Stück)."
+    },
     {
       "ticker": "CRWD",
       "name": "CrowdStrike",
       "sector": "Cybersecurity",
       "status": "Teilweise",
       "checks": {
-        "ueber_vwap": true,
+        "ueber_vwap": false,
         "ueber_eroeffnung": true,
         "staerker_als_sp500": true,
         "volumen_ueber_schnitt": false
       },
-      "vwap": 255.23,
-      "relatives_volumen": 0.41,
+      "vwap": 260.62,
+      "relatives_volumen": 0.44,
       "einstieg_heute": "limit",
-      "begruendung": "Teilweise (3/4): +1,28 % seit Eröffnung, VWAP 238,38 €, 1,18 Prozentpunkte stärker als der S&P 500, Volumen 0,41×; nicht erfüllt: Volumen über Schnitt. P4-Stufe „Kauf – solide“ → Limit-Order an 226,22 € (SMA20; Stop 200,82 €, 2 Stück). Wegen RISK-OFF in P1 keine neue Position."
-    },
-    {
-      "ticker": "ZS",
-      "name": "Zscaler",
-      "sector": "Cybersecurity",
-      "status": "Teilweise",
-      "checks": {
-        "ueber_vwap": true,
-        "ueber_eroeffnung": true,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 284.98,
-      "relatives_volumen": 0.45,
-      "einstieg_heute": "limit",
-      "begruendung": "Teilweise (3/4): +1,34 % seit Eröffnung, VWAP 266,17 €, 1,24 Prozentpunkte stärker als der S&P 500, Volumen 0,45×; nicht erfüllt: Volumen über Schnitt. P4-Stufe „Kauf – solide“ → Limit-Order an 251,83 € (SMA20; Stop 224,15 €, 2 Stück). Wegen RISK-OFF in P1 keine neue Position. Kurs hängt wegen der Übernahme durch CrowdStrike an deren Aktie."
-    },
-    {
-      "ticker": "LMT",
-      "name": "Lockheed Martin",
-      "sector": "Defense",
-      "status": "Teilweise",
-      "checks": {
-        "ueber_vwap": true,
-        "ueber_eroeffnung": true,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 621.01,
-      "relatives_volumen": 0.53,
-      "einstieg_heute": "limit",
-      "begruendung": "Teilweise (3/4): +0,59 % seit Eröffnung, VWAP 580,02 €, 0,49 Prozentpunkte stärker als der S&P 500, Volumen 0,53×; nicht erfüllt: Volumen über Schnitt. P4-Stufe „Kauf – solide“ → Limit-Order an 580,41 € (aktueller Kurs laut Feed; Stop 556,34 €, 3 Stück). Wegen RISK-OFF in P1 keine neue Position. ACHTUNG: im P5.5-Feed jetzt ausgeschlossen (Optionsflow bärisch) – „limit“ folgt nur formal aus Hold-Test und P4-Stufe; solange der Ausschluss gilt, kein Kauf."
+      "begruendung": "Teilweise (2/4): +0,49 % seit Eröffnung, VWAP 243,94 €, 0,02 Prozentpunkte stärker als der S&P 500, Volumen 0,44×; nicht erfüllt: über VWAP, Volumen über Schnitt. P4-Stufe „Kauf – solide“ → Limit-Order an 229,15 € (SMA20; Stop 204,51 €, 3 Stück). Kurs 6,47 % über der SMA20 – nicht hinterherlaufen."
     },
     {
       "ticker": "FTNT",
@@ -63,10 +63,10 @@
         "staerker_als_sp500": true,
         "volumen_ueber_schnitt": false
       },
-      "vwap": 198.73,
-      "relatives_volumen": 0.52,
+      "vwap": 202.84,
+      "relatives_volumen": 0.51,
       "einstieg_heute": "nein",
-      "begruendung": "Teilweise (3/4): +1,32 % seit Eröffnung, VWAP 185,61 €, 1,22 Prozentpunkte stärker als der S&P 500, Volumen 0,52×; nicht erfüllt: Volumen über Schnitt. P4-Stufe Überdehnt (Kurs jetzt 17,02 % über der SMA20) – kein Einstieg; Limit an der SMA20 (158,90 €)."
+      "begruendung": "Teilweise (3/4): +1,28 % seit Eröffnung, VWAP 189,86 €, 0,81 Prozentpunkte stärker als der S&P 500, Volumen 0,51×; nicht erfüllt: Volumen über Schnitt. P4-Stufe Überdehnt (Kurs jetzt 17,29 % über der SMA20) – kein Einstieg; Limit an der SMA20 (162,47 €)."
     },
     {
       "ticker": "PANW",
@@ -79,10 +79,10 @@
         "staerker_als_sp500": true,
         "volumen_ueber_schnitt": false
       },
-      "vwap": 495.86,
-      "relatives_volumen": 0.48,
+      "vwap": 502.95,
+      "relatives_volumen": 0.53,
       "einstieg_heute": "nein",
-      "begruendung": "Teilweise (3/4): +0,82 % seit Eröffnung, VWAP 463,13 €, 0,72 Prozentpunkte stärker als der S&P 500, Volumen 0,48×; nicht erfüllt: Volumen über Schnitt. P4-Stufe Überdehnt (Kurs jetzt 12,02 % über der SMA20) – kein Einstieg; Limit an der SMA20 (414,73 €)."
+      "begruendung": "Teilweise (3/4): +1,03 % seit Eröffnung, VWAP 470,76 €, 0,56 Prozentpunkte stärker als der S&P 500, Volumen 0,53×; nicht erfüllt: Volumen über Schnitt. P4-Stufe Überdehnt (Kurs jetzt 11,40 % über der SMA20) – kein Einstieg; Limit an der SMA20 (422,44 €)."
     },
     {
       "ticker": "GD",
@@ -95,74 +95,74 @@
         "staerker_als_sp500": false,
         "volumen_ueber_schnitt": false
       },
-      "vwap": 379.35,
-      "relatives_volumen": 0.69,
+      "vwap": 379.62,
+      "relatives_volumen": 0.62,
       "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (0/4): −0,26 % seit Eröffnung, VWAP 354,31 €, 0,36 Prozentpunkte schwächer als der S&P 500, Volumen 0,69×; nicht erfüllt: über VWAP, über Eröffnung, stärker als S&P 500, Volumen über Schnitt. P4-Stufe „Kauf – hohe Qualität“, aber Hold-Test nicht bestanden – heute kein Einstieg, bleibt auf der Liste (Einstieg laut Feed 354,00 €). Weiterhin höchster Score im P5.5-Feed (83,6), Optionsflow nur noch neutral."
+      "begruendung": "Nicht bestanden (0/4): −0,09 % seit Eröffnung, VWAP 355,32 €, 0,56 Prozentpunkte schwächer als der S&P 500, Volumen 0,62×; nicht erfüllt: über VWAP, über Eröffnung, stärker als S&P 500, Volumen über Schnitt. P4-Stufe „Kauf – hohe Qualität“, aber Hold-Test nicht bestanden – heute kein Einstieg, bleibt auf der Liste (Einstieg laut Feed 355,16 €)."
     },
     {
-      "ticker": "V",
-      "name": "Visa",
-      "sector": "Payments",
+      "ticker": "LMT",
+      "name": "Lockheed Martin",
+      "sector": "Defense",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 621.57,
+      "relatives_volumen": 0.43,
+      "einstieg_heute": "nein",
+      "begruendung": "Nicht bestanden (1/4): −0,17 % seit Eröffnung, VWAP 581,79 €, 0,64 Prozentpunkte schwächer als der S&P 500, Volumen 0,43×; nicht erfüllt: über Eröffnung, stärker als S&P 500, Volumen über Schnitt. P4-Stufe „Kauf – solide“, aber Hold-Test nicht bestanden – heute kein Einstieg, bleibt auf der Liste (Einstieg laut Feed 581,14 €). ACHTUNG: im P5.5-Feed jetzt ausgeschlossen (Optionsflow bärisch)."
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "sector": "Consumer Discretionary",
+      "status": "Nicht bestanden",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 274.36,
+      "relatives_volumen": 0.64,
+      "einstieg_heute": "nein",
+      "begruendung": "Nicht bestanden (1/4): −0,16 % seit Eröffnung, VWAP 256,80 €, 0,63 Prozentpunkte schwächer als der S&P 500, Volumen 0,64×; nicht erfüllt: über Eröffnung, stärker als S&P 500, Volumen über Schnitt. P4-Stufe „Kauf – solide“, aber Hold-Test nicht bestanden – heute kein Einstieg, bleibt auf der Liste (Einstieg laut Feed 243,08 €, Limit an SMA20)."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "sector": "Consumer Discretionary",
       "status": "Nicht bestanden",
       "checks": {
         "ueber_vwap": false,
         "ueber_eroeffnung": false,
         "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": false
+        "volumen_ueber_schnitt": true
       },
-      "vwap": 441.05,
-      "relatives_volumen": 0.75,
+      "vwap": 395.13,
+      "relatives_volumen": 1.44,
       "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (0/4): −0,03 % seit Eröffnung, VWAP 411,94 €, 0,13 Prozentpunkte schwächer als der S&P 500, Volumen 0,75×; nicht erfüllt: über VWAP, über Eröffnung, stärker als S&P 500, Volumen über Schnitt. P4-Stufe „Kauf – hohe Qualität“, aber Hold-Test nicht bestanden – heute kein Einstieg, bleibt auf der Liste (Einstieg laut Feed 411,71 €). Im P5.5-Feed zusätzlich ausgeschlossen (Optionsflow bärisch)."
+      "begruendung": "Nicht bestanden (1/4): −1,08 % seit Eröffnung, VWAP 369,84 €, 1,55 Prozentpunkte schwächer als der S&P 500, Volumen 1,44×; nicht erfüllt: über VWAP, über Eröffnung, stärker als S&P 500. P4-Stufe „Kauf – solide“, aber Hold-Test nicht bestanden – heute kein Einstieg, bleibt auf der Liste (Einstieg laut Feed 369,53 €)."
     },
     {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Payments",
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "sector": "Semiconductors/AI",
       "status": "Nicht bestanden",
       "checks": {
-        "ueber_vwap": false,
+        "ueber_vwap": true,
         "ueber_eroeffnung": false,
         "staerker_als_sp500": false,
         "volumen_ueber_schnitt": false
       },
-      "vwap": 672.7,
-      "relatives_volumen": 0.48,
+      "vwap": 399.1,
+      "relatives_volumen": 0.5,
       "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (0/4): −0,06 % seit Eröffnung, VWAP 628,30 €, 0,16 Prozentpunkte schwächer als der S&P 500, Volumen 0,48×; nicht erfüllt: über VWAP, über Eröffnung, stärker als S&P 500, Volumen über Schnitt. P4-Stufe „Kauf – hohe Qualität“, aber Hold-Test nicht bestanden – heute kein Einstieg, bleibt auf der Liste (Einstieg laut Feed 628,12 €). Im P5.5-Feed zusätzlich ausgeschlossen (Optionsflow bärisch)."
-    },
-    {
-      "ticker": "TMO",
-      "name": "Thermo Fisher Scientific",
-      "sector": "MedTech",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 719.1,
-      "relatives_volumen": 0.3,
-      "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (0/4): −0,42 % seit Eröffnung, VWAP 671,64 €, 0,52 Prozentpunkte schwächer als der S&P 500, Volumen 0,30×; nicht erfüllt: über VWAP, über Eröffnung, stärker als S&P 500, Volumen über Schnitt. P4-Stufe „Kauf – solide“, aber Hold-Test nicht bestanden – heute kein Einstieg, bleibt auf der Liste (Einstieg laut Feed 649,90 €). Im P5.5-Feed nur noch „Beobachten“ (Score 63,5)."
-    },
-    {
-      "ticker": "UPS",
-      "name": "UPS (United Parcel Service)",
-      "sector": "Transportation",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 113.49,
-      "relatives_volumen": 0.49,
-      "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (0/4): −0,44 % seit Eröffnung, VWAP 106,00 €, 0,54 Prozentpunkte schwächer als der S&P 500, Volumen 0,49×; nicht erfüllt: über VWAP, über Eröffnung, stärker als S&P 500, Volumen über Schnitt. P4-Stufe „Kauf – solide“, aber Hold-Test nicht bestanden – heute kein Einstieg, bleibt auf der Liste (Einstieg laut Feed 105,78 €)."
+      "begruendung": "Nicht bestanden (1/4): −0,04 % seit Eröffnung, VWAP 373,56 €, 0,51 Prozentpunkte schwächer als der S&P 500, Volumen 0,50×; nicht erfüllt: über Eröffnung, stärker als S&P 500, Volumen über Schnitt. P4-Stufe Überdehnt (Kurs jetzt 13,74 % über der SMA20) – kein Einstieg; Limit an der SMA20 (328,47 €)."
     }
   ]
 }
