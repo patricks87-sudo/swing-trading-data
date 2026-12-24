@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T16:44:27.908251+00:00",
+  "generated_at_utc": "2026-12-24T16:44:18.165025+00:00",
   "waehrung": "EUR",
   "hinweis": "Hypothetisch, ohne Steuern. Depot-Simulation mit 8.000 € Start, 75 € Risiko je Trade, Schutz-Stop 2× ATR, Verkauf nach 10 Handelstagen, max. 5 Positionen / 375 € Gesamtrisiko / 2 je Sektor, 1 € Gebühr je Order. Echte Trades stehen im Trade-Journal.",
   "start": "2026-08-12",
@@ -96,7 +96,9 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-21",
-    "2026-12-23"
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
   ],
   "reihen": [
     {
@@ -195,7 +197,9 @@
         112.04,
         112.49,
         113.03,
-        113.46
+        113.24,
+        113.4,
+        113.68
       ]
     },
     {
@@ -294,7 +298,9 @@
         114.4,
         116.51,
         117.82,
-        119.23
+        118.15,
+        118.69,
+        119.49
       ]
     },
     {
@@ -393,7 +399,9 @@
         99.86,
         100.87,
         101.54,
-        100.76
+        99.98,
+        101.22,
+        101.87
       ]
     },
     {
@@ -492,39 +500,41 @@
         100.04,
         100.62,
         101.89,
-        101.95
+        101.43,
+        102.22,
+        102.94
       ]
     }
   ],
   "zusammenfassung": {
     "neu": {
       "label": "Depot-Simulation (deine Regeln)",
-      "gesamt_pct": 13.46
+      "gesamt_pct": 13.68
     },
     "alle": {
       "label": "Alle Kandidaten, 10 Tage gehalten",
-      "gesamt_pct": 19.23
+      "gesamt_pct": 19.49
     },
     "qqq": {
       "label": "Nasdaq-100 (QQQ)",
-      "gesamt_pct": 0.76
+      "gesamt_pct": 1.87
     },
     "urth": {
       "label": "MSCI World (URTH)",
-      "gesamt_pct": 1.95
+      "gesamt_pct": 2.94
     }
   },
   "statistik": {
     "neu": {
       "startkapital_eur": 8000.0,
-      "endwert_eur": 9076.8,
-      "trades_abgeschlossen": 38,
-      "trades_offen": 2,
-      "trefferquote_pct": 63.0,
-      "schnitt_trade_eur": 24.59,
+      "endwert_eur": 9094.4,
+      "trades_abgeschlossen": 39,
+      "trades_offen": 1,
+      "trefferquote_pct": 64.0,
+      "schnitt_trade_eur": 26.02,
       "bester_trade_eur": 197.65,
       "schlechtester_trade_eur": -105.6,
-      "gebuehren_eur": 78.0,
+      "gebuehren_eur": 79.0,
       "max_gleichzeitig": 5,
       "nicht_gekauft": {
         "plaetze": 21,
@@ -537,9 +547,9 @@
     },
     "alle": {
       "trades": 132,
-      "abgeschlossen": 130,
+      "abgeschlossen": 131,
       "trefferquote_pct": 66.0,
-      "schnitt_trade_pct": 1.9
+      "schnitt_trade_pct": 1.88
     }
   },
   "trades_neu": [
@@ -554,6 +564,18 @@
       "ausstieg_eur": 137.88,
       "ergebnis_eur": -75.83,
       "rendite_pct": -3.96
+    },
+    {
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "start": "2026-12-10",
+      "ende": "2026-12-23",
+      "stueck": 2,
+      "ausstieg": "10 Tage",
+      "einstieg_eur": 631.39,
+      "ausstieg_eur": 672.5,
+      "ergebnis_eur": 80.22,
+      "rendite_pct": 6.51
     },
     {
       "ticker": "AAPL",
@@ -1002,24 +1024,14 @@
   ],
   "offen_neu": [
     {
-      "ticker": "TMO",
-      "name": "Thermo Fisher Scientific",
-      "start": "2026-12-10",
-      "stueck": 2,
-      "einstieg_eur": 631.39,
-      "kurs_eur": 671.75,
-      "tage": 9,
-      "ergebnis_eur": 79.71
-    },
-    {
       "ticker": "MA",
       "name": "Mastercard",
       "start": "2026-12-15",
       "stueck": 3,
       "einstieg_eur": 609.69,
-      "kurs_eur": 630.85,
-      "tage": 6,
-      "ergebnis_eur": 62.48
+      "kurs_eur": 636.5,
+      "tage": 8,
+      "ergebnis_eur": 79.45
     }
   ]
 }
