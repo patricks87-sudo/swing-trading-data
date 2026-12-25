@@ -1,29 +1,29 @@
 {
-  "generated_at_utc": "2026-12-24T14:02:08Z",
-  "run_date": "2026-12-24",
-  "regime": "RISK-OFF",
+  "generated_at_utc": "2026-12-25T14:00:38Z",
+  "run_date": "2026-12-25",
+  "regime": "RISK-ON",
   "candidates": [
     {
       "ticker": "GD",
       "name": "General Dynamics",
       "sector": "Defense",
-      "score": 80.8,
-      "feed_score": 80.8,
+      "score": 87.0,
+      "feed_score": 87.0,
       "score_korrektur": 0,
       "stufe": "Kauf – hohe Qualität",
       "ampel": {
         "kapitalfluss": "gelb",
         "trendkontext": "gruen",
-        "optionsflow": "gelb"
+        "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 354.9,
+        "einstieg_eur": 356.15,
         "einstieg_typ": "am aktuellen Kurs",
-        "stop_eur": 342.14,
+        "stop_eur": 344.09,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 5,
-        "kapitalbedarf_eur": 1775.0,
-        "risiko_eur": 64.0
+        "stueck": 6,
+        "kapitalbedarf_eur": 2137.0,
+        "risiko_eur": 72.0
       },
       "news": {
         "positiv": 0,
@@ -32,38 +32,7 @@
       },
       "bulltrap_flags": [],
       "earnings": "2027-01-27",
-      "begruendung": "Höchster Score (80,8): Trendkontext, Setup und CRV je 100. Am schwächsten sind der jetzt nur noch neutrale Optionsflow (50) und die Sektorstärke (67, Defense Rang 7). Kurs 2,33 % über der SMA20, Einstieg am aktuellen Kurs; die Doppelabstufung durch Morgan Stanley vom 16.12. liegt außerhalb des 3-Tage-Fensters (keine Korrektur). Im RISK-OFF kein Kauf."
-    },
-    {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Payments",
-      "score": 76.2,
-      "feed_score": 75.2,
-      "score_korrektur": 1,
-      "stufe": "Kauf – hohe Qualität",
-      "ampel": {
-        "kapitalfluss": "gelb",
-        "trendkontext": "gruen",
-        "optionsflow": "gelb"
-      },
-      "levels": {
-        "einstieg_eur": 630.27,
-        "einstieg_typ": "am aktuellen Kurs",
-        "stop_eur": 608.93,
-        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 3,
-        "kapitalbedarf_eur": 1891.0,
-        "risiko_eur": 64.0
-      },
-      "news": {
-        "positiv": 1,
-        "negativ": 0,
-        "wichtigste": "Mastercard SpendingPulse: US-Weihnachtsumsätze +5,7 % und damit über der eigenen Prognose von 5,5 %"
-      },
-      "bulltrap_flags": [],
-      "earnings": "2027-01-28",
-      "begruendung": "Trendkontext, Setup und CRV je 100; am schwächsten sind relative Stärke und Optionsflow (je 50). Kurs 1,61 % über der SMA20, Einstieg am aktuellen Kurs. News-Korrektur +1 (US-Weihnachtsumsätze laut SpendingPulse +5,7 %). Im RISK-OFF kein Kauf."
+      "begruendung": "Höchster Score: Trendkontext, Setup, Optionsflow und CRV je 100; am schwächsten Sektorstärke (72) und relative Stärke (76). Kurs 2,62 % über der SMA20, Einstieg am aktuellen Kurs. Die Doppelabstufung durch Morgan Stanley (16.12.) liegt außerhalb des 3-Tage-Fensters, keine Korrektur."
     },
     {
       "ticker": "FTNT",
@@ -79,13 +48,13 @@
         "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 159.26,
+        "einstieg_eur": 162.06,
         "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 139.68,
+        "stop_eur": 143.8,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 3,
-        "kapitalbedarf_eur": 478.0,
-        "risiko_eur": 59.0
+        "stueck": 4,
+        "kapitalbedarf_eur": 648.0,
+        "risiko_eur": 73.0
       },
       "news": {
         "positiv": 0,
@@ -97,14 +66,45 @@
         "Abstand SMA50 > 15 %"
       ],
       "earnings": "2027-02-04",
-      "begruendung": "Relative Stärke, Trendkontext, Sektorstärke und Optionsflow je 100, aber Setup und CRV 0. Kurs 17,20 % über der SMA20 mit zwei Bulltrap-Flags – überdehnt, Wiedereinstieg erst an der SMA20 (159,26 €). Keine News-Korrektur. Im RISK-OFF kein Kauf."
+      "begruendung": "Relative Stärke, Trendkontext, Sektorstärke und Optionsflow je 100, aber Setup und CRV 0. Kurs 16,50 % über der SMA20 mit zwei Bulltrap-Flags – überdehnt, Wiedereinstieg erst an der SMA20 (162,06 €). Keine News-Korrektur."
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Payments",
+      "score": 74.8,
+      "feed_score": 73.8,
+      "score_korrektur": 1,
+      "stufe": "Kauf – solide",
+      "ampel": {
+        "kapitalfluss": "gelb",
+        "trendkontext": "gruen",
+        "optionsflow": "gruen"
+      },
+      "levels": {
+        "einstieg_eur": 620.18,
+        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
+        "stop_eur": 598.87,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 3,
+        "kapitalbedarf_eur": 1861.0,
+        "risiko_eur": 64.0
+      },
+      "news": {
+        "positiv": 1,
+        "negativ": 0,
+        "wichtigste": "Mastercard SpendingPulse: US-Weihnachtsumsätze +5,7 % und damit über der eigenen Prognose von 5,5 %"
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-01-28",
+      "begruendung": "Trendkontext und Optionsflow (jetzt bullisch) je 100, Kapitalfluss 80; am schwächsten CRV (0) sowie relative Stärke und Setup (je 65). Kurs 3,24 % über der SMA20, daher Limit an der SMA20 (620,18 €). News-Korrektur +1 (US-Weihnachtsumsätze laut SpendingPulse +5,7 %)."
     },
     {
       "ticker": "LMT",
       "name": "Lockheed Martin",
       "sector": "Defense",
-      "score": 73.5,
-      "feed_score": 72.5,
+      "score": 73.6,
+      "feed_score": 72.6,
       "score_korrektur": 1,
       "stufe": "Kauf – solide",
       "ampel": {
@@ -113,13 +113,13 @@
         "optionsflow": "gelb"
       },
       "levels": {
-        "einstieg_eur": 580.84,
+        "einstieg_eur": 583.55,
         "einstieg_typ": "am aktuellen Kurs",
-        "stop_eur": 556.66,
+        "stop_eur": 559.96,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 3,
-        "kapitalbedarf_eur": 1743.0,
-        "risiko_eur": 73.0
+        "kapitalbedarf_eur": 1751.0,
+        "risiko_eur": 71.0
       },
       "news": {
         "positiv": 2,
@@ -128,45 +128,14 @@
       },
       "bulltrap_flags": [],
       "earnings": "2027-01-26",
-      "begruendung": "Setup und CRV je 100, Kapitalfluss 80; am schwächsten sind Trendkontext und Optionsflow (je 50). Kurs 2,03 % über der SMA20, Einstieg am aktuellen Kurs. News-Korrektur +1: zwei neue Aufträge (F-35 und Aegis) gegen den von Belgien verschobenen F-35-Kauf. Im RISK-OFF kein Kauf."
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "sector": "Consumer Discretionary",
-      "score": 72.3,
-      "feed_score": 72.3,
-      "score_korrektur": 0,
-      "stufe": "Kauf – solide",
-      "ampel": {
-        "kapitalfluss": "gelb",
-        "trendkontext": "gruen",
-        "optionsflow": "gelb"
-      },
-      "levels": {
-        "einstieg_eur": 241.68,
-        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 229.58,
-        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 6,
-        "kapitalbedarf_eur": 1450.0,
-        "risiko_eur": 73.0
-      },
-      "news": {
-        "positiv": 0,
-        "negativ": 0,
-        "wichtigste": "Bloomberg: Amazon will in zwölf kleine modulare Kernreaktoren (bis zu 960 MW) am Vistra-Kraftwerk Beaver Valley investieren und erwägt einen 20-jährigen Stromabnahmevertrag"
-      },
-      "bulltrap_flags": [],
-      "earnings": "2027-02-04",
-      "begruendung": "Neu unter den Kandidaten: relative Stärke und Trendkontext je 100, Kapitalfluss 80. Am schwächsten sind CRV (0) und Sektorstärke (44, Consumer Discretionary Rang 11). Kurs 5,82 % über der SMA20, daher Limit an der SMA20 (241,68 €). Im RISK-OFF kein Kauf."
+      "begruendung": "Setup und CRV je 100, Kapitalfluss 80; am schwächsten Trendkontext und Optionsflow (je 50). Kurs 2,51 % über der SMA20, Einstieg am aktuellen Kurs. News-Korrektur +1: Aufträge für F-35 und Aegis gegen den von Belgien verschobenen F-35-Kauf."
     },
     {
       "ticker": "UPS",
       "name": "UPS (United Parcel Service)",
       "sector": "Transportation",
-      "score": 70.1,
-      "feed_score": 70.1,
+      "score": 73.4,
+      "feed_score": 73.4,
       "score_korrektur": 0,
       "stufe": "Kauf – solide",
       "ampel": {
@@ -175,13 +144,13 @@
         "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 106.69,
+        "einstieg_eur": 107.53,
         "einstieg_typ": "am aktuellen Kurs",
-        "stop_eur": 101.8,
+        "stop_eur": 102.76,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 15,
-        "kapitalbedarf_eur": 1600.0,
-        "risiko_eur": 73.0
+        "kapitalbedarf_eur": 1613.0,
+        "risiko_eur": 72.0
       },
       "news": {
         "positiv": 0,
@@ -190,14 +159,76 @@
       },
       "bulltrap_flags": [],
       "earnings": "2027-01-26",
-      "begruendung": "Setup, Optionsflow und CRV je 100; am schwächsten sind Sektorstärke (33, Transportation Rang 13) und Trendkontext (50). Kurs 1,12 % über der SMA20, Einstieg am aktuellen Kurs. Keine News-Signale im Feed; eigene Suche: JPMorgan-Abstufung vom 10.12., in den Suchtreffern kein Ausschlussgrund, keine Korrektur. Im RISK-OFF kein Kauf."
+      "begruendung": "Setup, Optionsflow und CRV je 100; am schwächsten Sektorstärke (39, Transportation Rang 12) und Trendkontext (50). Kurs 1,98 % über der SMA20, Einstieg am aktuellen Kurs. Keine News-Signale im Feed; eigene Suche ohne Ausschlussgrund (Bestellung von 20 Boeing 777 am 17.12., Abstufung durch JPMorgan am 10.12.), keine Korrektur."
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "sector": "Consumer Discretionary",
+      "score": 73.0,
+      "feed_score": 73.0,
+      "score_korrektur": 0,
+      "stufe": "Kauf – solide",
+      "ampel": {
+        "kapitalfluss": "gelb",
+        "trendkontext": "gruen",
+        "optionsflow": "gelb"
+      },
+      "levels": {
+        "einstieg_eur": 242.55,
+        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
+        "stop_eur": 231.1,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 6,
+        "kapitalbedarf_eur": 1455.0,
+        "risiko_eur": 69.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": "Bloomberg: Amazon will in zwölf kleine modulare Kernreaktoren (bis zu 960 MW) am Vistra-Kraftwerk Beaver Valley investieren und erwägt einen 20-jährigen Stromabnahmevertrag"
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-02-04",
+      "begruendung": "Trendkontext 100, relative Stärke 99, Kapitalfluss 80; am schwächsten CRV (0) sowie Sektorstärke und Optionsflow (je 50). Kurs 5,59 % über der SMA20, daher Limit an der SMA20 (242,55 €). Keine News-Korrektur."
+    },
+    {
+      "ticker": "V",
+      "name": "Visa",
+      "sector": "Payments",
+      "score": 72.3,
+      "feed_score": 70.3,
+      "score_korrektur": 2,
+      "stufe": "Kauf – solide",
+      "ampel": {
+        "kapitalfluss": "gelb",
+        "trendkontext": "gruen",
+        "optionsflow": "gelb"
+      },
+      "levels": {
+        "einstieg_eur": 402.76,
+        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
+        "stop_eur": 389.03,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 5,
+        "kapitalbedarf_eur": 2014.0,
+        "risiko_eur": 69.0
+      },
+      "news": {
+        "positiv": 2,
+        "negativ": 0,
+        "wichtigste": "Visa verlängert die Partnerschaft mit dem Händler PriceSmart und bleibt exklusives Zahlungsnetz für dessen Kartenprogramm in neun Ländern"
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-01-26",
+      "begruendung": "Wieder wählbar: Optionsflow neutral statt bärisch. Trendkontext 100, Kapitalfluss 80, relative Stärke 72; am schwächsten CRV (0) und Optionsflow (50). Kurs 3,75 % über der SMA20, daher Limit an der SMA20 (402,76 €). News-Korrektur +2 (Partnerschaft mit PriceSmart verlängert, US-Weihnachtsausgaben +5 %)."
     },
     {
       "ticker": "PANW",
       "name": "Palo Alto Networks",
       "sector": "Cybersecurity",
-      "score": 70.0,
-      "feed_score": 71.0,
+      "score": 69.8,
+      "feed_score": 70.8,
       "score_korrektur": -1,
       "stufe": "Überdehnt – auf Rücksetzer warten",
       "ampel": {
@@ -206,13 +237,13 @@
         "optionsflow": "gelb"
       },
       "levels": {
-        "einstieg_eur": 415.58,
+        "einstieg_eur": 421.45,
         "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 373.03,
+        "stop_eur": 380.14,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 1,
-        "kapitalbedarf_eur": 416.0,
-        "risiko_eur": 43.0
+        "kapitalbedarf_eur": 421.0,
+        "risiko_eur": 41.0
       },
       "news": {
         "positiv": 0,
@@ -224,117 +255,83 @@
         "Abstand SMA50 > 15 %"
       ],
       "earnings": "2027-02-16",
-      "begruendung": "Relative Stärke, Trendkontext und Sektorstärke je 100, aber Setup und CRV 0. Kurs 11,85 % über der SMA20 mit zwei Bulltrap-Flags – überdehnt, Limit an der SMA20 (415,58 €). News-Korrektur −1 (Michael Burry wettet auf fallende Kurse). Im RISK-OFF kein Kauf."
+      "begruendung": "Trendkontext und Sektorstärke je 100, relative Stärke 99, aber Setup und CRV 0. Kurs 11,02 % über der SMA20 mit zwei Bulltrap-Flags – überdehnt, Limit an der SMA20 (421,45 €). News-Korrektur −1 (Michael Burry wettet auf fallende Kurse)."
     },
     {
-      "ticker": "TSLA",
-      "name": "Tesla",
-      "sector": "Consumer Discretionary",
-      "score": 68.1,
-      "feed_score": 66.1,
-      "score_korrektur": 2,
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "sector": "MedTech",
+      "score": 67.1,
+      "feed_score": 67.1,
+      "score_korrektur": 0,
       "stufe": "Kauf – solide",
       "ampel": {
         "kapitalfluss": "gelb",
-        "trendkontext": "rot",
-        "optionsflow": "gruen"
+        "trendkontext": "gruen",
+        "optionsflow": "gelb"
       },
       "levels": {
-        "einstieg_eur": 368.8,
-        "einstieg_typ": "am aktuellen Kurs",
-        "stop_eur": 335.27,
-        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 2,
-        "kapitalbedarf_eur": 738.0,
-        "risiko_eur": 67.0
-      },
-      "news": {
-        "positiv": 2,
-        "negativ": 0,
-        "wichtigste": "Piper Sandler hebt das Kursziel für Tesla von 475 auf 490 US-Dollar an und bestätigt „Overweight“ – steigende Marktanteile in den USA und Europa gleichen die Schwäche in China aus"
-      },
-      "bulltrap_flags": [],
-      "earnings": "2027-01-27",
-      "begruendung": "Setup, Optionsflow und CRV je 100; am schwächsten sind Trendkontext (0, Ampel rot) und Sektorstärke (44). Kurs 2,39 % über der SMA20, Einstieg am aktuellen Kurs. News-Korrektur +2 (Piper Sandler hebt das Kursziel an, Deutsche Bank bekräftigt „Buy“). Im RISK-OFF kein Kauf."
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom",
-      "sector": "Semiconductors/AI",
-      "score": 67.6,
-      "feed_score": 67.6,
-      "score_korrektur": 0,
-      "stufe": "Überdehnt – auf Rücksetzer warten",
-      "ampel": {
-        "kapitalfluss": "gelb",
-        "trendkontext": "gelb",
-        "optionsflow": "gruen"
-      },
-      "levels": {
-        "einstieg_eur": 323.87,
+        "einstieg_eur": 652.0,
         "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 287.87,
+        "stop_eur": 617.31,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 2,
-        "kapitalbedarf_eur": 648.0,
-        "risiko_eur": 72.0
+        "kapitalbedarf_eur": 1304.0,
+        "risiko_eur": 69.0
       },
       "news": {
         "positiv": 0,
         "negativ": 0,
-        "wichtigste": "Bericht: Broadcom sichert einen Großteil der Finanzierung für den Einsatz von OpenAIs eigenen KI-Chips ab"
+        "wichtigste": "Truist nimmt Thermo Fisher Scientific mit „Buy“ und Kursziel 825 US-Dollar in die Bewertung auf (rund 16 % Aufwärtspotenzial)"
       },
-      "bulltrap_flags": [
-        "Abstand SMA20 > 8 %",
-        "Abstand SMA50 > 15 %"
-      ],
-      "earnings": "2027-03-03",
-      "begruendung": "Relative Stärke und Optionsflow je 100, Sektorstärke 94, aber Setup und CRV 0. Kurs 15,50 % über der SMA20 mit zwei Bulltrap-Flags – überdehnt, Limit an der SMA20 (323,87 €). Bericht zur Finanzierung der OpenAI-Chips neutral gewertet, keine Korrektur. Im RISK-OFF kein Kauf."
+      "bulltrap_flags": [],
+      "earnings": "2027-01-28",
+      "begruendung": "Trendkontext 100, Kapitalfluss 80, Setup 65; am schwächsten CRV (0) und Optionsflow (50, zuletzt noch bärisch). Kurs 4,33 % über der SMA20, daher Limit an der SMA20 (652,00 €). Kaufempfehlung von Truist (21.12.) liegt außerhalb des 3-Tage-Fensters, keine Korrektur."
     },
     {
-      "ticker": "CRWD",
-      "name": "CrowdStrike",
-      "sector": "Cybersecurity",
-      "score": 67.0,
-      "feed_score": 67.0,
+      "ticker": "PGR",
+      "name": "Progressive",
+      "sector": "Insurance",
+      "score": 66.6,
+      "feed_score": 66.6,
       "score_korrektur": 0,
       "stufe": "Kauf – solide",
       "ampel": {
         "kapitalfluss": "gelb",
-        "trendkontext": "gelb",
+        "trendkontext": "gruen",
         "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 226.75,
-        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 201.21,
+        "einstieg_eur": 215.25,
+        "einstieg_typ": "am aktuellen Kurs",
+        "stop_eur": 207.15,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 2,
-        "kapitalbedarf_eur": 453.0,
-        "risiko_eur": 51.0
+        "stueck": 9,
+        "kapitalbedarf_eur": 1937.0,
+        "risiko_eur": 73.0
       },
       "news": {
-        "positiv": 1,
-        "negativ": 1,
-        "wichtigste": "Investor Michael Burry wettet auf fallende Kurse bei CrowdStrike"
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": ""
       },
       "bulltrap_flags": [],
-      "earnings": "2027-03-02",
-      "begruendung": "Sektorstärke und Optionsflow je 100, Kapitalfluss 80; am schwächsten sind CRV (0) und Setup (30). Kurs 6,12 % über der SMA20, daher Limit an der SMA20 (226,75 €). News-Signale heben sich auf (Dan Ives positiv, Michael Burry negativ), Korrektur 0. Im RISK-OFF kein Kauf."
+      "earnings": "2027-01-27",
+      "begruendung": "Trendkontext, Setup, Optionsflow und CRV je 100, aber Sektorstärke 0 (Insurance letzter Rang) und relative Stärke 28. Kurs 1,26 % über der SMA20, Einstieg am aktuellen Kurs. Keine News-Signale im Feed; eigene Suche: Novembergewinn −38 % zum Vorjahr (Meldung vom 16.12., u. a. Wertpapierverluste), aber keine Gewinnwarnung gefunden – kein Ausschluss, keine Korrektur."
     }
   ],
   "ausgeschlossen": [
     {
       "name": "United Rentals",
-      "grund": "Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien (Feed-Score 74,3)"
+      "grund": "Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien (Feed-Score 74,8)"
     },
     {
-      "name": "Visa",
-      "grund": "Optionsflow bärisch (Feed-Score 72,7)"
+      "name": "RTX",
+      "grund": "Optionsflow bärisch (Feed-Score 65,1)"
     },
     {
       "name": "Northrop Grumman",
-      "grund": "Ø-Volumen unter 1 Mio. Aktien (Feed-Score 63,2)"
+      "grund": "Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien (Feed-Score 60,7)"
     }
   ]
 }
