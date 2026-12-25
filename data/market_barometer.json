@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-24T16:47:09Z",
+  "generated_at_utc": "2026-12-25T14:00:38Z",
   "status": "RISK-ON",
-  "begruendung": "RISK-ON: 5/5 Kriterien erfüllt (S&P 500 0,22 % über SMA50, Nasdaq 3,93 % über SMA20, VIX 14,97, 50 % der Watchlist über SMA50, 86 % im 5-Tage-Plus). Der Wechsel von RISK-OFF (P4) hat sich im P1-Lauf bestätigt, bleibt aber knapp: S&P 500 0,43 % über SMA200, Watchlist-Breite genau an der Schwelle. Zum Vortag S&P 500 +0,79 %, Nasdaq +0,84 %, Russell 2000 +0,72 %, Halbleiter (SOXX) +0,08 %. 45 Titel im Plus, 5 im Minus. Verkürzter US-Handel an Heiligabend (Schluss 19:00 MEZ), dünnes Volumen. Maximal 2 neue Positionen, nur per Limit-Order. US-10J-Rendite 5,03 % (nur Info). Rohstoffe: Ampel ROT (0/6), keine Rotation in Edelmetalle.",
-  "kurzbegruendung": "RISK-ON (5/5), aber knapp: S&P 500 0,43 % über SMA200, Volumen dünn. Nur Limit-Orders (UPS, CrowdStrike).",
+  "begruendung": "RISK-ON: 4/5 Kriterien erfüllt (S&P 500 0,22 % über SMA50, Nasdaq 3,62 % über SMA20, VIX 14,82, 88 % der Watchlist im 5-Tage-Plus). Nicht erfüllt: nur 48 % der Watchlist über SMA50 (Schwelle 50 %). US-Börsen heute wegen Weihnachten geschlossen – alle Daten vom verkürzten Handel am 24.12. (S&P 500 +0,79 %, Nasdaq +0,53 %, Russell 2000 +0,49 %) bei dünnem Volumen. Nächster US-Handelstag: Montag, 28.12. Maximal 2 neue Positionen pro Tag. US-10J-Rendite 5,03 % (nur Info). Rohstoffe: Ampel ROT (0/6), keine Rotation in Edelmetalle.",
+  "kurzbegruendung": "RISK-ON (4/5), Marktbreite mit 48 % knapp zu schwach. US-Börsen heute geschlossen, nächster Handelstag Mo., 28.12.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "positiv",
-      "kommentar": "Rang 1 (+9,16 % in 5 Tagen). Heute: Fortinet +1,61 %, CrowdStrike +1,23 %, Zscaler +1,22 %, Palo Alto Networks +1,06 %. CrowdStrike: nur Limit an der SMA20 (229,13 €). Fortinet und Palo Alto Networks überdehnt.",
+      "kommentar": "Rang 1 (+8,86 % in 5 Tagen). Am 24.12.: Fortinet +1,37 %, CrowdStrike +1,00 %, Palo Alto Networks +0,88 %, Zscaler +0,76 %. Überdehnt: Fortinet, Palo Alto Networks.",
       "kandidaten": [
         {
           "name": "Fortinet",
@@ -23,14 +23,14 @@
         },
         {
           "name": "Zscaler",
-          "empfehlung": "Beobachten"
+          "empfehlung": "Kauf"
         }
       ]
     },
     {
       "sektor": "Industrials/Infrastructure",
       "trend": "positiv",
-      "kommentar": "Rang 2 (+6,37 % in 5 Tagen). Heute: United Rentals +0,78 %. Ausgeschlossen: United Rentals (Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien).",
+      "kommentar": "Rang 2 (+6,28 % in 5 Tagen). Am 24.12.: United Rentals +0,70 %. Ausgeschlossen: United Rentals (Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien).",
       "kandidaten": [
         {
           "name": "United Rentals",
@@ -39,9 +39,20 @@
       ]
     },
     {
+      "sektor": "Defense/Industrials",
+      "trend": "positiv",
+      "kommentar": "Rang 3 (+7,52 % in 5 Tagen). Am 24.12.: RTX +0,95 %. Ausgeschlossen: RTX (Optionsflow bärisch).",
+      "kandidaten": [
+        {
+          "name": "RTX",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
       "sektor": "Fintech/Brokerage",
       "trend": "positiv",
-      "kommentar": "Rang 3 (+7,98 % in 5 Tagen). Heute: Coinbase +4,34 %, Robinhood +0,95 %.",
+      "kommentar": "Rang 4 (+7,67 % in 5 Tagen). Am 24.12.: Coinbase +3,55 %, Robinhood +1,16 %.",
       "kandidaten": [
         {
           "name": "Robinhood",
@@ -54,35 +65,20 @@
       ]
     },
     {
-      "sektor": "Defense/Industrials",
-      "trend": "positiv",
-      "kommentar": "Rang 4 (+7,29 % in 5 Tagen). Heute: RTX +0,74 %. Ausgeschlossen: RTX (Optionsflow bärisch).",
-      "kandidaten": [
-        {
-          "name": "RTX",
-          "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
       "sektor": "Semiconductors/AI",
       "trend": "neutral",
-      "kommentar": "Rang 5 (−0,18 % in 5 Tagen). Heute: NVIDIA +1,78 %, Super Micro Computer +1,61 %, Qualcomm +1,04 %, TSMC +0,29 %, AMD (Advanced Micro Devices) −0,01 %, Broadcom −0,12 %, ASML −0,23 %, Marvell −1,39 %. Broadcom überdehnt.",
+      "kommentar": "Rang 5 (−1,02 % in 5 Tagen). Am 24.12.: Super Micro Computer +1,02 %, NVIDIA +0,72 %, Qualcomm +0,41 %, Broadcom −0,32 %, TSMC −0,50 %, AMD (Advanced Micro Devices) −1,34 %, ASML −1,50 %, Marvell −2,41 %. Ausgeschlossen: Super Micro Computer (Optionsflow bärisch), Marvell (Optionsflow bärisch). Überdehnt: Broadcom.",
       "kandidaten": [
-        {
-          "name": "Super Micro Computer",
-          "empfehlung": "Beobachten"
-        },
         {
           "name": "Broadcom",
           "empfehlung": "Beobachten"
         },
         {
-          "name": "AMD (Advanced Micro Devices)",
-          "empfehlung": "Beobachten"
+          "name": "Super Micro Computer",
+          "empfehlung": "Kein Einstieg"
         },
         {
-          "name": "Marvell",
+          "name": "ASML",
           "empfehlung": "Kein Einstieg"
         },
         {
@@ -90,7 +86,11 @@
           "empfehlung": "Kein Einstieg"
         },
         {
-          "name": "ASML",
+          "name": "AMD (Advanced Micro Devices)",
+          "empfehlung": "Kein Einstieg"
+        },
+        {
+          "name": "Marvell",
           "empfehlung": "Kein Einstieg"
         },
         {
@@ -106,15 +106,15 @@
     {
       "sektor": "Defense",
       "trend": "positiv",
-      "kommentar": "Rang 6 (+6,31 % in 5 Tagen). Heute: Lockheed Martin +0,52 %, Northrop Grumman +0,32 %, General Dynamics +0,16 %. Ausgeschlossen: Lockheed Martin (Optionsflow bärisch), Northrop Grumman (Ø-Volumen unter 1 Mio. Aktien). General Dynamics besteht den Hold-Test nicht (0/4).",
+      "kommentar": "Rang 6 (+6,62 % in 5 Tagen). Am 24.12.: Lockheed Martin +0,68 %, Northrop Grumman +0,63 %, General Dynamics +0,57 %. Ausgeschlossen: Northrop Grumman (Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien).",
       "kandidaten": [
         {
           "name": "General Dynamics",
-          "empfehlung": "Beobachten"
+          "empfehlung": "Kauf"
         },
         {
           "name": "Lockheed Martin",
-          "empfehlung": "Kein Einstieg"
+          "empfehlung": "Kauf"
         },
         {
           "name": "Northrop Grumman",
@@ -125,26 +125,26 @@
     {
       "sektor": "Payments",
       "trend": "positiv",
-      "kommentar": "Rang 7 (+5,46 % in 5 Tagen). Heute: Mastercard +1,29 %, Visa +1,21 %. Ausgeschlossen: Mastercard (Optionsflow bärisch). Visa (74,8, Kauf – solide) war nicht in der P4-Auswahl – Hinweis für den nächsten P4-Lauf.",
+      "kommentar": "Rang 7 (+5,88 % in 5 Tagen). Am 24.12.: Mastercard +1,80 %, Visa +1,51 %.",
       "kandidaten": [
         {
-          "name": "Visa",
-          "empfehlung": "Beobachten"
+          "name": "Mastercard",
+          "empfehlung": "Kauf"
         },
         {
-          "name": "Mastercard",
-          "empfehlung": "Kein Einstieg"
+          "name": "Visa",
+          "empfehlung": "Kauf"
         }
       ]
     },
     {
       "sektor": "MedTech",
       "trend": "positiv",
-      "kommentar": "Rang 8 (+4,31 % in 5 Tagen). Heute: Thermo Fisher Scientific +0,83 %, Intuitive Surgical +0,39 %. Ausgeschlossen: Thermo Fisher Scientific (Optionsflow bärisch).",
+      "kommentar": "Rang 8 (+4,56 % in 5 Tagen). Am 24.12.: Thermo Fisher Scientific +1,18 %, Intuitive Surgical +0,52 %.",
       "kandidaten": [
         {
           "name": "Thermo Fisher Scientific",
-          "empfehlung": "Kein Einstieg"
+          "empfehlung": "Kauf"
         },
         {
           "name": "Intuitive Surgical",
@@ -155,14 +155,14 @@
     {
       "sektor": "Industrials",
       "trend": "positiv",
-      "kommentar": "Rang 9 (+3,99 % in 5 Tagen). Heute: Caterpillar +0,56 %, Deere +0,44 %.",
+      "kommentar": "Rang 9 (+3,94 % in 5 Tagen). Am 24.12.: Deere +0,50 %, Caterpillar +0,41 %.",
       "kandidaten": [
         {
-          "name": "Deere",
+          "name": "Caterpillar",
           "empfehlung": "Kein Einstieg"
         },
         {
-          "name": "Caterpillar",
+          "name": "Deere",
           "empfehlung": "Kein Einstieg"
         }
       ]
@@ -170,15 +170,15 @@
     {
       "sektor": "Consumer Discretionary",
       "trend": "neutral",
-      "kommentar": "Rang 10 (+3,74 % in 5 Tagen). Heute: Home Depot +0,37 %, Amazon +0,20 %, Tesla +0,11 %. Amazon und Tesla bestehen den Hold-Test nicht (je 1/4).",
+      "kommentar": "Rang 10 (+3,68 % in 5 Tagen). Am 24.12.: Amazon +0,35 %, Home Depot +0,30 %, Tesla −0,13 %. Ausgeschlossen: Tesla (Optionsflow bärisch), Home Depot (Optionsflow bärisch).",
       "kandidaten": [
         {
           "name": "Amazon",
-          "empfehlung": "Beobachten"
+          "empfehlung": "Kauf"
         },
         {
           "name": "Tesla",
-          "empfehlung": "Beobachten"
+          "empfehlung": "Kein Einstieg"
         },
         {
           "name": "Home Depot",
@@ -189,7 +189,7 @@
     {
       "sektor": "Energy",
       "trend": "neutral",
-      "kommentar": "Rang 11 (+6,39 % in 5 Tagen). Heute: Chevron +0,46 %, ExxonMobil +0,27 %.",
+      "kommentar": "Rang 11 (+6,64 % in 5 Tagen). Am 24.12.: ExxonMobil +0,62 %, Chevron +0,59 %.",
       "kandidaten": [
         {
           "name": "Chevron",
@@ -204,7 +204,7 @@
     {
       "sektor": "Transportation",
       "trend": "neutral",
-      "kommentar": "Rang 12 (+4,68 % in 5 Tagen). Heute: UPS (United Parcel Service) +1,04 %, Union Pacific +0,21 %. UPS (United Parcel Service): Limit-Order an 107,79 €, Hold-Test 3/4 bei dünnem Volumen.",
+      "kommentar": "Rang 12 (+4,76 % in 5 Tagen). Am 24.12.: UPS (United Parcel Service) +1,01 %, Union Pacific +0,42 %.",
       "kandidaten": [
         {
           "name": "UPS (United Parcel Service)",
@@ -212,40 +212,14 @@
         },
         {
           "name": "Union Pacific",
-          "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
-      "sektor": "Materials",
-      "trend": "negativ",
-      "kommentar": "Rang 13 (+2,34 % in 5 Tagen). Heute: Linde +0,50 %, Freeport-McMoRan −0,41 %.",
-      "kandidaten": [
-        {
-          "name": "Freeport-McMoRan",
           "empfehlung": "Beobachten"
-        },
-        {
-          "name": "Linde",
-          "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
-      "sektor": "Healthcare",
-      "trend": "negativ",
-      "kommentar": "Rang 14 (+1,00 % in 5 Tagen). Heute: UnitedHealth +1,83 %.",
-      "kandidaten": [
-        {
-          "name": "UnitedHealth",
-          "empfehlung": "Kein Einstieg"
         }
       ]
     },
     {
       "sektor": "Software/Cloud",
-      "trend": "negativ",
-      "kommentar": "Rang 15 (+2,73 % in 5 Tagen). Heute: ServiceNow +2,43 %, Adobe +2,18 %, Oracle +1,71 %, Snowflake +1,50 %, Salesforce +1,49 %, Microsoft +0,71 %, Palantir Technologies +0,11 %. Oracle (Bestand im Depot) und Palantir Technologies überdehnt.",
+      "trend": "neutral",
+      "kommentar": "Rang 13 (+3,00 % in 5 Tagen). Am 24.12.: ServiceNow +2,79 %, Adobe +2,07 %, Snowflake +1,88 %, Oracle +1,88 %, Salesforce +1,87 %, Microsoft +1,40 %, Palantir Technologies +0,16 %. Überdehnt: Palantir Technologies, Oracle.",
       "kandidaten": [
         {
           "name": "Palantir Technologies",
@@ -278,9 +252,24 @@
       ]
     },
     {
+      "sektor": "Materials",
+      "trend": "negativ",
+      "kommentar": "Rang 14 (+2,31 % in 5 Tagen). Am 24.12.: Linde +0,70 %, Freeport-McMoRan −0,68 %.",
+      "kandidaten": [
+        {
+          "name": "Freeport-McMoRan",
+          "empfehlung": "Kein Einstieg"
+        },
+        {
+          "name": "Linde",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
       "sektor": "Financials",
       "trend": "negativ",
-      "kommentar": "Rang 16 (+1,63 % in 5 Tagen). Heute: JPMorgan Chase +0,85 %, Morgan Stanley +0,67 %, Goldman Sachs +0,58 %.",
+      "kommentar": "Rang 15 (+1,53 % in 5 Tagen). Am 24.12.: JPMorgan Chase +0,81 %, Morgan Stanley +0,56 %, Goldman Sachs +0,44 %. Ausgeschlossen: JPMorgan Chase (Optionsflow bärisch), Morgan Stanley (Optionsflow bärisch).",
       "kandidaten": [
         {
           "name": "Goldman Sachs",
@@ -297,9 +286,20 @@
       ]
     },
     {
+      "sektor": "Healthcare",
+      "trend": "negativ",
+      "kommentar": "Rang 16 (+0,34 % in 5 Tagen). Am 24.12.: UnitedHealth +1,17 %.",
+      "kandidaten": [
+        {
+          "name": "UnitedHealth",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
       "sektor": "Technology",
       "trend": "neutral",
-      "kommentar": "Rang 17 (+4,86 % in 5 Tagen). Heute: Apple +0,67 %. Ausgeschlossen: Apple (Optionsflow bärisch).",
+      "kommentar": "Rang 17 (+5,15 % in 5 Tagen). Am 24.12.: Apple +0,95 %. Ausgeschlossen: Apple (Optionsflow bärisch).",
       "kandidaten": [
         {
           "name": "Apple",
@@ -309,8 +309,8 @@
     },
     {
       "sektor": "Utilities",
-      "trend": "negativ",
-      "kommentar": "Rang 18 (+2,80 % in 5 Tagen). Heute: Duke Energy +0,67 %, NextEra Energy +0,35 %.",
+      "trend": "neutral",
+      "kommentar": "Rang 18 (+3,15 % in 5 Tagen). Am 24.12.: Duke Energy +1,21 %, NextEra Energy +0,50 %.",
       "kandidaten": [
         {
           "name": "NextEra Energy",
@@ -325,11 +325,11 @@
     {
       "sektor": "Insurance",
       "trend": "negativ",
-      "kommentar": "Rang 19 (+1,63 % in 5 Tagen). Heute: Progressive +0,64 %, Travelers +0,38 %.",
+      "kommentar": "Rang 19 (+2,15 % in 5 Tagen). Am 24.12.: Progressive +1,31 %, Travelers +0,74 %.",
       "kandidaten": [
         {
           "name": "Progressive",
-          "empfehlung": "Beobachten"
+          "empfehlung": "Kauf"
         },
         {
           "name": "Travelers",
