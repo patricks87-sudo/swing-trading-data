@@ -1,7 +1,7 @@
 {
   "run": "p4",
-  "generated_at_utc": "2026-12-25T13:50:52.282304+00:00",
-  "eurusd": 0.934,
+  "generated_at_utc": "2026-12-28T13:51:25.919476+00:00",
+  "eurusd": 0.935,
   "indices": {
     "NASDAQ_COMPOSITE": {
       "close": 680.84,
@@ -114,12 +114,12 @@
     "VIX": {
       "available": true,
       "symbol": "^VIX",
-      "datum": "2026-12-24",
-      "close": 14.82,
-      "sma20": 20.76,
-      "sma50": 21.36,
-      "pct_from_sma20": -28.62,
-      "chg_20d_abs": -11.98,
+      "datum": "2026-12-28",
+      "close": 17.0,
+      "sma20": 20.42,
+      "sma50": 21.3,
+      "pct_from_sma20": -16.75,
+      "chg_20d_abs": -6.81,
       "quelle": "CBOE ^VIX via yfinance"
     }
   },
@@ -153,38 +153,40 @@
       "sector": "Semiconductors/AI",
       "options_flow": {
         "available": true,
-        "expiration": "2027-01-08",
-        "call_volume": 25286,
-        "call_open_interest": 130223,
-        "put_volume": 16850,
-        "call_put_volume_ratio": 1.5,
-        "call_volume_oi_ratio": 0.19,
-        "einschaetzung": "bullisch"
+        "expiration": "2027-01-04",
+        "call_volume": 2106,
+        "call_open_interest": 24757,
+        "put_volume": 3418,
+        "call_put_volume_ratio": 0.62,
+        "call_volume_oi_ratio": 0.09,
+        "einschaetzung": "bearisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-24",
-        "handelstage_bis": 43
+        "handelstage_bis": 42
       },
       "ampel": {
         "kapitalfluss": "gelb",
         "trendkontext": "rot",
-        "optionsflow": "gruen"
+        "optionsflow": "rot"
       },
       "setup": {
-        "score": 43.8,
+        "score": 33.8,
         "teilscores": {
           "kapitalfluss": 80.0,
           "relative_staerke": 15.0,
           "trendkontext": 0.0,
           "sektorstaerke": 78.0,
           "setup": 10.0,
-          "optionsflow": 100.0,
+          "optionsflow": 0.0,
           "crv": 31.0
         },
-        "stufe": "Kein Setup",
+        "stufe": "Ausgeschlossen",
         "bulltrap_flags": [],
-        "ausschluesse": [],
+        "ausschluesse": [
+          "Optionsflow b\u00e4risch"
+        ],
         "hinweise": [
           "Halbleiter-Sektor schw\u00e4cher als S&P 500 (nur f\u00fcr Halbleiter relevant)"
         ],
@@ -193,14 +195,14 @@
           "einstieg_usd": 137.58,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 123.47,
-          "einstieg_eur": 128.5,
-          "stop_eur": 115.32,
+          "einstieg_eur": 128.64,
+          "stop_eur": 115.44,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 10.26,
           "crv_am_aktuellen_kurs": 1.31,
           "stueck": 5,
-          "kapitalbedarf_eur": 642.0,
+          "kapitalbedarf_eur": 643.0,
           "risiko_eur": 66.0
         },
         "wiedereinstieg_usd": 137.58
@@ -243,33 +245,33 @@
       "sector": "Semiconductors/AI",
       "options_flow": {
         "available": true,
-        "expiration": "2027-01-08",
-        "call_volume": 3796,
-        "call_open_interest": 19038,
-        "put_volume": 4569,
-        "call_put_volume_ratio": 0.83,
-        "call_volume_oi_ratio": 0.2,
-        "einschaetzung": "neutral"
+        "expiration": "2027-01-04",
+        "call_volume": 806,
+        "call_open_interest": 1457,
+        "put_volume": 397,
+        "call_put_volume_ratio": 2.03,
+        "call_volume_oi_ratio": 0.55,
+        "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-02",
-        "handelstage_bis": 27
+        "handelstage_bis": 26
       },
       "ampel": {
         "kapitalfluss": "rot",
         "trendkontext": "rot",
-        "optionsflow": "gelb"
+        "optionsflow": "gruen"
       },
       "setup": {
-        "score": 40.5,
+        "score": 45.5,
         "teilscores": {
           "kapitalfluss": 40.0,
           "relative_staerke": 70.0,
           "trendkontext": 0.0,
           "sektorstaerke": 78.0,
           "setup": 10.0,
-          "optionsflow": 50.0,
+          "optionsflow": 100.0,
           "crv": 6.0
         },
         "stufe": "Kein Setup",
@@ -283,8 +285,8 @@
           "einstieg_usd": 453.83,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 394.29,
-          "einstieg_eur": 423.88,
-          "stop_eur": 368.26,
+          "einstieg_eur": 424.33,
+          "stop_eur": 368.66,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 13.12,
@@ -333,33 +335,33 @@
       "sector": "Semiconductors/AI",
       "options_flow": {
         "available": true,
-        "expiration": "2027-01-08",
-        "call_volume": 2794,
-        "call_open_interest": 14841,
-        "put_volume": 3505,
-        "call_put_volume_ratio": 0.8,
-        "call_volume_oi_ratio": 0.19,
-        "einschaetzung": "neutral"
+        "expiration": "2027-01-04",
+        "call_volume": 782,
+        "call_open_interest": 1271,
+        "put_volume": 510,
+        "call_put_volume_ratio": 1.53,
+        "call_volume_oi_ratio": 0.62,
+        "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-03-03",
-        "handelstage_bis": 48
+        "handelstage_bis": 47
       },
       "ampel": {
         "kapitalfluss": "gelb",
         "trendkontext": "gelb",
-        "optionsflow": "gelb"
+        "optionsflow": "gruen"
       },
       "setup": {
-        "score": 56.7,
+        "score": 61.7,
         "teilscores": {
           "kapitalfluss": 80.0,
           "relative_staerke": 82.0,
           "trendkontext": 50.0,
           "sektorstaerke": 78.0,
           "setup": 0.0,
-          "optionsflow": 50.0,
+          "optionsflow": 100.0,
           "crv": 0.0
         },
         "stufe": "\u00dcberdehnt \u2013 auf R\u00fccksetzer warten",
@@ -377,21 +379,21 @@
           "einstieg_usd": 350.89,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 316.2,
-          "einstieg_eur": 327.73,
-          "stop_eur": 295.33,
+          "einstieg_eur": 328.08,
+          "stop_eur": 295.65,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 9.89,
           "crv_am_aktuellen_kurs": 0.27,
           "stueck": 2,
-          "kapitalbedarf_eur": 655.0,
+          "kapitalbedarf_eur": 656.0,
           "risiko_eur": 65.0
         },
         "wiedereinstieg_usd": 350.89
       },
       "news": {
-        "positiv": 2,
-        "negativ": 1,
+        "positiv": 0,
+        "negativ": 0,
         "neutral": 0,
         "ausschluss": null,
         "signale": [
@@ -446,7 +448,7 @@
             "kategorie": "Analyst"
           }
         ],
-        "korrektur_vorschlag": 3
+        "korrektur_vorschlag": 0
       }
     },
     "TSM": {
@@ -479,17 +481,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 1077,
-        "call_open_interest": 6538,
-        "put_volume": 1379,
-        "call_put_volume_ratio": 0.78,
-        "call_volume_oi_ratio": 0.16,
+        "call_volume": 1046,
+        "call_open_interest": 9241,
+        "put_volume": 1125,
+        "call_put_volume_ratio": 0.93,
+        "call_volume_oi_ratio": 0.11,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-14",
-        "handelstage_bis": 14
+        "handelstage_bis": 13
       },
       "ampel": {
         "kapitalfluss": "rot",
@@ -518,14 +520,14 @@
           "einstieg_usd": 348.11,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 321.58,
-          "einstieg_eur": 325.13,
-          "stop_eur": 300.35,
+          "einstieg_eur": 325.48,
+          "stop_eur": 300.68,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 7.62,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 3,
-          "kapitalbedarf_eur": 975.0,
+          "kapitalbedarf_eur": 976.0,
           "risiko_eur": 74.0
         },
         "wiedereinstieg_usd": 348.32
@@ -569,17 +571,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 730,
-        "call_open_interest": 1210,
-        "put_volume": 424,
-        "call_put_volume_ratio": 1.72,
-        "call_volume_oi_ratio": 0.6,
+        "call_volume": 739,
+        "call_open_interest": 1700,
+        "put_volume": 438,
+        "call_put_volume_ratio": 1.69,
+        "call_volume_oi_ratio": 0.43,
         "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-27",
-        "handelstage_bis": 23
+        "handelstage_bis": 22
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -608,8 +610,8 @@
           "einstieg_usd": 1344.54,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 1240.88,
-          "einstieg_eur": 1255.8,
-          "stop_eur": 1158.98,
+          "einstieg_eur": 1257.14,
+          "stop_eur": 1160.22,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 7.71,
@@ -659,17 +661,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 1142,
-        "call_open_interest": 10977,
-        "put_volume": 1839,
-        "call_put_volume_ratio": 0.62,
-        "call_volume_oi_ratio": 0.1,
+        "call_volume": 956,
+        "call_open_interest": 14305,
+        "put_volume": 1728,
+        "call_put_volume_ratio": 0.55,
+        "call_volume_oi_ratio": 0.07,
         "einschaetzung": "bearisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-03-04",
-        "handelstage_bis": 49
+        "handelstage_bis": 48
       },
       "ampel": {
         "kapitalfluss": "rot",
@@ -700,14 +702,14 @@
           "einstieg_usd": 155.86,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 135.91,
-          "einstieg_eur": 145.57,
-          "stop_eur": 126.94,
+          "einstieg_eur": 145.73,
+          "stop_eur": 127.08,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 12.8,
           "crv_am_aktuellen_kurs": 1.42,
           "stueck": 4,
-          "kapitalbedarf_eur": 582.0,
+          "kapitalbedarf_eur": 583.0,
           "risiko_eur": 75.0
         },
         "wiedereinstieg_usd": 155.86
@@ -762,41 +764,39 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 3005,
-        "call_open_interest": 5766,
-        "put_volume": 5001,
-        "call_put_volume_ratio": 0.6,
-        "call_volume_oi_ratio": 0.52,
-        "einschaetzung": "bearisch"
+        "call_volume": 4094,
+        "call_open_interest": 10475,
+        "put_volume": 5567,
+        "call_put_volume_ratio": 0.74,
+        "call_volume_oi_ratio": 0.39,
+        "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-02",
-        "handelstage_bis": 27
+        "handelstage_bis": 26
       },
       "ampel": {
         "kapitalfluss": "gelb",
         "trendkontext": "rot",
-        "optionsflow": "rot"
+        "optionsflow": "gelb"
       },
       "setup": {
-        "score": 48.5,
+        "score": 53.5,
         "teilscores": {
           "kapitalfluss": 80.0,
           "relative_staerke": 100.0,
           "trendkontext": 0.0,
           "sektorstaerke": 78.0,
           "setup": 5.0,
-          "optionsflow": 0.0,
+          "optionsflow": 50.0,
           "crv": 0.0
         },
-        "stufe": "Ausgeschlossen",
+        "stufe": "Beobachten",
         "bulltrap_flags": [
           "Abstand SMA20 > 8 %"
         ],
-        "ausschluesse": [
-          "Optionsflow b\u00e4risch"
-        ],
+        "ausschluesse": [],
         "hinweise": [
           "Halbleiter-Sektor schw\u00e4cher als S&P 500 (nur f\u00fcr Halbleiter relevant)"
         ],
@@ -805,14 +805,14 @@
           "einstieg_usd": 24.34,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 21.2,
-          "einstieg_eur": 22.73,
-          "stop_eur": 19.8,
+          "einstieg_eur": 22.76,
+          "stop_eur": 19.82,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 12.89,
           "crv_am_aktuellen_kurs": 0.45,
           "stueck": 25,
-          "kapitalbedarf_eur": 568.0,
+          "kapitalbedarf_eur": 569.0,
           "risiko_eur": 73.0
         },
         "wiedereinstieg_usd": 24.34
@@ -856,17 +856,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 3954,
-        "call_open_interest": 3197,
-        "put_volume": 176,
-        "call_put_volume_ratio": 22.47,
-        "call_volume_oi_ratio": 1.24,
+        "call_volume": 4028,
+        "call_open_interest": 6227,
+        "put_volume": 302,
+        "call_put_volume_ratio": 13.34,
+        "call_volume_oi_ratio": 0.65,
         "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-03",
-        "handelstage_bis": 28
+        "handelstage_bis": 27
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -895,14 +895,14 @@
           "einstieg_usd": 164.86,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 150.71,
-          "einstieg_eur": 153.98,
-          "stop_eur": 140.76,
+          "einstieg_eur": 154.14,
+          "stop_eur": 140.92,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 8.58,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 5,
-          "kapitalbedarf_eur": 770.0,
+          "kapitalbedarf_eur": 771.0,
           "risiko_eur": 66.0
         },
         "wiedereinstieg_usd": 162.19
@@ -945,33 +945,33 @@
       "sector": "Software/Cloud",
       "options_flow": {
         "available": true,
-        "expiration": "2027-01-08",
-        "call_volume": 3560,
-        "call_open_interest": 44585,
-        "put_volume": 2390,
-        "call_put_volume_ratio": 1.49,
-        "call_volume_oi_ratio": 0.08,
-        "einschaetzung": "neutral"
+        "expiration": "2027-01-04",
+        "call_volume": 776,
+        "call_open_interest": 1267,
+        "put_volume": 235,
+        "call_put_volume_ratio": 3.3,
+        "call_volume_oi_ratio": 0.61,
+        "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-27",
-        "handelstage_bis": 23
+        "handelstage_bis": 22
       },
       "ampel": {
         "kapitalfluss": "gelb",
         "trendkontext": "rot",
-        "optionsflow": "gelb"
+        "optionsflow": "gruen"
       },
       "setup": {
-        "score": 38.6,
+        "score": 43.6,
         "teilscores": {
           "kapitalfluss": 80.0,
           "relative_staerke": 31.0,
           "trendkontext": 0.0,
           "sektorstaerke": 33.0,
           "setup": 10.0,
-          "optionsflow": 50.0,
+          "optionsflow": 100.0,
           "crv": 100.0
         },
         "stufe": "Kein Setup",
@@ -983,14 +983,14 @@
           "einstieg_usd": 466.63,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 439.75,
-          "einstieg_eur": 435.83,
-          "stop_eur": 410.73,
+          "einstieg_eur": 436.3,
+          "stop_eur": 411.17,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 5.76,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 2,
-          "kapitalbedarf_eur": 872.0,
+          "kapitalbedarf_eur": 873.0,
           "risiko_eur": 50.0
         },
         "wiedereinstieg_usd": 456.63
@@ -1034,17 +1034,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 483,
-        "call_open_interest": 3821,
-        "put_volume": 626,
-        "call_put_volume_ratio": 0.77,
+        "call_volume": 658,
+        "call_open_interest": 5246,
+        "put_volume": 833,
+        "call_put_volume_ratio": 0.79,
         "call_volume_oi_ratio": 0.13,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-24",
-        "handelstage_bis": 43
+        "handelstage_bis": 42
       },
       "ampel": {
         "kapitalfluss": "rot",
@@ -1071,14 +1071,14 @@
           "einstieg_usd": 156.67,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 145.53,
-          "einstieg_eur": 146.33,
-          "stop_eur": 135.92,
+          "einstieg_eur": 146.49,
+          "stop_eur": 136.07,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 7.11,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 7,
-          "kapitalbedarf_eur": 1024.0,
+          "kapitalbedarf_eur": 1025.0,
           "risiko_eur": 73.0
         },
         "wiedereinstieg_usd": 171.69
@@ -1122,17 +1122,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 1827,
-        "call_open_interest": 10695,
+        "call_volume": 1828,
+        "call_open_interest": 14054,
         "put_volume": 1709,
         "call_put_volume_ratio": 1.07,
-        "call_volume_oi_ratio": 0.17,
+        "call_volume_oi_ratio": 0.13,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-27",
-        "handelstage_bis": 23
+        "handelstage_bis": 22
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -1159,14 +1159,14 @@
           "einstieg_usd": 80.26,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 74.19,
-          "einstieg_eur": 74.96,
-          "stop_eur": 69.3,
+          "einstieg_eur": 75.04,
+          "stop_eur": 69.37,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 7.56,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 13,
-          "kapitalbedarf_eur": 975.0,
+          "kapitalbedarf_eur": 976.0,
           "risiko_eur": 74.0
         },
         "wiedereinstieg_usd": 82.55
@@ -1210,17 +1210,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 2498,
-        "call_open_interest": 22843,
-        "put_volume": 1690,
-        "call_put_volume_ratio": 1.48,
-        "call_volume_oi_ratio": 0.11,
+        "call_volume": 2195,
+        "call_open_interest": 31309,
+        "put_volume": 1497,
+        "call_put_volume_ratio": 1.47,
+        "call_volume_oi_ratio": 0.07,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-03-11",
-        "handelstage_bis": 54
+        "handelstage_bis": 53
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -1250,24 +1250,34 @@
           "einstieg_usd": 108.06,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 96.77,
-          "einstieg_eur": 100.93,
-          "stop_eur": 90.38,
+          "einstieg_eur": 101.04,
+          "stop_eur": 90.48,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 10.45,
           "crv_am_aktuellen_kurs": 0.46,
           "stueck": 7,
-          "kapitalbedarf_eur": 706.0,
+          "kapitalbedarf_eur": 707.0,
           "risiko_eur": 74.0
         },
         "wiedereinstieg_usd": 108.06
       },
       "news": {
         "positiv": 0,
-        "negativ": 2,
+        "negativ": 1,
         "neutral": 0,
         "ausschluss": null,
         "signale": [
+          {
+            "datum": "2026-12-28",
+            "published_at": "2026-12-28T01:04:00-08:00",
+            "titel": "Gro\u00dfkunde OpenAI verfehlt laut Financial Times die internen Ziele f\u00fcr das vierte Quartal \u2013 Oracle vorb\u00f6rslich 3,6 % im Minus",
+            "quelle": "StockTwits (via Yahoo Finance), nach Bericht der Financial Times",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/crwv-nbis-orcl-openai-suppliers-090457679.html",
+            "einschaetzung": "negativ",
+            "gewicht": "mittel",
+            "kategorie": "Auftrag/Produkt"
+          },
           {
             "datum": "2026-12-22",
             "published_at": "2026-12-22T01:42:00Z",
@@ -1307,19 +1317,9 @@
             "einschaetzung": "neutral",
             "gewicht": "niedrig",
             "kategorie": "Management"
-          },
-          {
-            "datum": "2026-12-17",
-            "published_at": "2026-12-17T09:34:00-08:00",
-            "titel": "US-Regulierer genehmigen Erdgaspipeline f\u00fcr Oracles KI-Rechenzentrum \u201eProject Jupiter\u201c (OpenAI-Stargate) in New Mexico \u2013 Aktie steigt am Donnerstag um mehr als 6 %",
-            "quelle": "Yahoo Finance",
-            "url": "https://finance.yahoo.com/technology/article/oracle-stock-rises-on-openai-data-center-gas-pipeline-approval-173437038.html",
-            "einschaetzung": "positiv",
-            "gewicht": "niedrig",
-            "kategorie": "Auftrag/Produkt"
           }
         ],
-        "korrektur_vorschlag": -2
+        "korrektur_vorschlag": -3
       }
     },
     "ADBE": {
@@ -1352,17 +1352,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 2200,
-        "call_open_interest": 2275,
-        "put_volume": 185,
-        "call_put_volume_ratio": 11.89,
-        "call_volume_oi_ratio": 0.97,
+        "call_volume": 2291,
+        "call_open_interest": 3912,
+        "put_volume": 294,
+        "call_put_volume_ratio": 7.79,
+        "call_volume_oi_ratio": 0.59,
         "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-03-11",
-        "handelstage_bis": 54
+        "handelstage_bis": 53
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -1389,14 +1389,14 @@
           "einstieg_usd": 209.3,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 193.87,
-          "einstieg_eur": 195.49,
-          "stop_eur": 181.07,
+          "einstieg_eur": 195.7,
+          "stop_eur": 181.27,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 7.37,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 5,
-          "kapitalbedarf_eur": 977.0,
+          "kapitalbedarf_eur": 978.0,
           "risiko_eur": 72.0
         },
         "wiedereinstieg_usd": 211.69
@@ -1440,17 +1440,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 289,
-        "call_open_interest": 2350,
-        "put_volume": 213,
-        "call_put_volume_ratio": 1.36,
-        "call_volume_oi_ratio": 0.12,
+        "call_volume": 322,
+        "call_open_interest": 3359,
+        "put_volume": 244,
+        "call_put_volume_ratio": 1.32,
+        "call_volume_oi_ratio": 0.1,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-24",
-        "handelstage_bis": 43
+        "handelstage_bis": 42
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -1477,14 +1477,14 @@
           "einstieg_usd": 288.2,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 259.12,
-          "einstieg_eur": 269.18,
-          "stop_eur": 242.01,
+          "einstieg_eur": 269.46,
+          "stop_eur": 242.27,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 10.09,
           "crv_am_aktuellen_kurs": 1.22,
           "stueck": 2,
-          "kapitalbedarf_eur": 538.0,
+          "kapitalbedarf_eur": 539.0,
           "risiko_eur": 54.0
         },
         "wiedereinstieg_usd": 288.2
@@ -1528,17 +1528,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 5142,
-        "call_open_interest": 14132,
-        "put_volume": 3042,
-        "call_put_volume_ratio": 1.69,
-        "call_volume_oi_ratio": 0.36,
+        "call_volume": 5051,
+        "call_open_interest": 20187,
+        "put_volume": 2794,
+        "call_put_volume_ratio": 1.81,
+        "call_volume_oi_ratio": 0.25,
         "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-01",
-        "handelstage_bis": 26
+        "handelstage_bis": 25
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -1569,21 +1569,21 @@
           "einstieg_usd": 187.02,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 171.44,
-          "einstieg_eur": 174.68,
-          "stop_eur": 160.12,
+          "einstieg_eur": 174.86,
+          "stop_eur": 160.29,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 8.33,
           "crv_am_aktuellen_kurs": 0.27,
           "stueck": 5,
-          "kapitalbedarf_eur": 873.0,
+          "kapitalbedarf_eur": 874.0,
           "risiko_eur": 73.0
         },
         "wiedereinstieg_usd": 187.02
       },
       "news": {
         "positiv": 0,
-        "negativ": 1,
+        "negativ": 0,
         "neutral": 0,
         "ausschluss": null,
         "signale": [
@@ -1618,7 +1618,7 @@
             "kategorie": "Analyst"
           }
         ],
-        "korrektur_vorschlag": -1
+        "korrektur_vorschlag": 0
       }
     },
     "PANW": {
@@ -1651,17 +1651,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 904,
-        "call_open_interest": 5975,
-        "put_volume": 898,
-        "call_put_volume_ratio": 1.01,
-        "call_volume_oi_ratio": 0.15,
+        "call_volume": 1163,
+        "call_open_interest": 8178,
+        "put_volume": 1264,
+        "call_put_volume_ratio": 0.92,
+        "call_volume_oi_ratio": 0.14,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-16",
-        "handelstage_bis": 37
+        "handelstage_bis": 36
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -1691,22 +1691,22 @@
           "einstieg_usd": 451.23,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 407.0,
-          "einstieg_eur": 421.45,
-          "stop_eur": 380.14,
+          "einstieg_eur": 421.9,
+          "stop_eur": 380.54,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 9.8,
           "crv_am_aktuellen_kurs": 0.41,
           "stueck": 1,
-          "kapitalbedarf_eur": 421.0,
+          "kapitalbedarf_eur": 422.0,
           "risiko_eur": 41.0
         },
         "wiedereinstieg_usd": 451.23
       },
       "news": {
         "positiv": 0,
-        "negativ": 1,
-        "neutral": 1,
+        "negativ": 0,
+        "neutral": 0,
         "ausschluss": null,
         "signale": [
           {
@@ -1760,7 +1760,7 @@
             "kategorie": "Analyst"
           }
         ],
-        "korrektur_vorschlag": -1
+        "korrektur_vorschlag": 0
       }
     },
     "CRWD": {
@@ -1793,17 +1793,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 1181,
-        "call_open_interest": 5029,
-        "put_volume": 693,
-        "call_put_volume_ratio": 1.7,
-        "call_volume_oi_ratio": 0.23,
+        "call_volume": 1475,
+        "call_open_interest": 7553,
+        "put_volume": 763,
+        "call_put_volume_ratio": 1.93,
+        "call_volume_oi_ratio": 0.2,
         "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-03-02",
-        "handelstage_bis": 47
+        "handelstage_bis": 46
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -1830,21 +1830,21 @@
           "einstieg_usd": 244.77,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 218.43,
-          "einstieg_eur": 228.61,
-          "stop_eur": 204.01,
+          "einstieg_eur": 228.86,
+          "stop_eur": 204.23,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 10.76,
           "crv_am_aktuellen_kurs": 0.92,
           "stueck": 3,
-          "kapitalbedarf_eur": 686.0,
+          "kapitalbedarf_eur": 687.0,
           "risiko_eur": 74.0
         },
         "wiedereinstieg_usd": 244.77
       },
       "news": {
         "positiv": 0,
-        "negativ": 1,
+        "negativ": 0,
         "neutral": 0,
         "ausschluss": null,
         "signale": [
@@ -1869,7 +1869,7 @@
             "kategorie": "Analyst"
           }
         ],
-        "korrektur_vorschlag": -1
+        "korrektur_vorschlag": 0
       }
     },
     "ZS": {
@@ -1902,17 +1902,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 159,
-        "call_open_interest": 764,
-        "put_volume": 108,
-        "call_put_volume_ratio": 1.47,
-        "call_volume_oi_ratio": 0.21,
+        "call_volume": 163,
+        "call_open_interest": 1029,
+        "put_volume": 115,
+        "call_put_volume_ratio": 1.42,
+        "call_volume_oi_ratio": 0.16,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-25",
-        "handelstage_bis": 44
+        "handelstage_bis": 43
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -1941,14 +1941,14 @@
           "einstieg_usd": 272.62,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 243.96,
-          "einstieg_eur": 254.62,
-          "stop_eur": 227.86,
+          "einstieg_eur": 254.9,
+          "stop_eur": 228.11,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 10.51,
           "crv_am_aktuellen_kurs": 0.89,
           "stueck": 2,
-          "kapitalbedarf_eur": 509.0,
+          "kapitalbedarf_eur": 510.0,
           "risiko_eur": 54.0
         },
         "wiedereinstieg_usd": 272.62
@@ -1992,17 +1992,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 337,
-        "call_open_interest": 1076,
-        "put_volume": 184,
-        "call_put_volume_ratio": 1.83,
-        "call_volume_oi_ratio": 0.31,
+        "call_volume": 563,
+        "call_open_interest": 1881,
+        "put_volume": 214,
+        "call_put_volume_ratio": 2.63,
+        "call_volume_oi_ratio": 0.3,
         "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-04",
-        "handelstage_bis": 29
+        "handelstage_bis": 28
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -2032,14 +2032,14 @@
           "einstieg_usd": 173.51,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 153.96,
-          "einstieg_eur": 162.06,
-          "stop_eur": 143.8,
+          "einstieg_eur": 162.23,
+          "stop_eur": 143.95,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 11.27,
           "crv_am_aktuellen_kurs": 0.22,
           "stueck": 4,
-          "kapitalbedarf_eur": 648.0,
+          "kapitalbedarf_eur": 649.0,
           "risiko_eur": 73.0
         },
         "wiedereinstieg_usd": 173.51
@@ -2094,17 +2094,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 144,
-        "call_open_interest": 374,
-        "put_volume": 111,
+        "call_volume": 153,
+        "call_open_interest": 530,
+        "put_volume": 118,
         "call_put_volume_ratio": 1.3,
-        "call_volume_oi_ratio": 0.39,
+        "call_volume_oi_ratio": 0.29,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-26",
-        "handelstage_bis": 22
+        "handelstage_bis": 21
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -2131,21 +2131,21 @@
           "einstieg_usd": 624.79,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 599.53,
-          "einstieg_eur": 583.55,
-          "stop_eur": 559.96,
+          "einstieg_eur": 584.18,
+          "stop_eur": 560.56,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 4.04,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 3,
-          "kapitalbedarf_eur": 1751.0,
+          "kapitalbedarf_eur": 1753.0,
           "risiko_eur": 71.0
         },
         "wiedereinstieg_usd": 609.51
       },
       "news": {
-        "positiv": 2,
-        "negativ": 1,
+        "positiv": 0,
+        "negativ": 0,
         "neutral": 0,
         "ausschluss": null,
         "signale": [
@@ -2200,7 +2200,7 @@
             "kategorie": "Auftrag/Produkt"
           }
         ],
-        "korrektur_vorschlag": 1
+        "korrektur_vorschlag": 0
       }
     },
     "NOC": {
@@ -2234,16 +2234,16 @@
         "available": true,
         "expiration": "2027-01-08",
         "call_volume": 5,
-        "call_open_interest": 9,
+        "call_open_interest": 148,
         "put_volume": 12,
         "call_put_volume_ratio": 0.42,
-        "call_volume_oi_ratio": 0.56,
+        "call_volume_oi_ratio": 0.03,
         "einschaetzung": "bearisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-26",
-        "handelstage_bis": 22
+        "handelstage_bis": 21
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -2273,14 +2273,14 @@
           "einstieg_usd": 582.24,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 555.16,
-          "einstieg_eur": 543.81,
-          "stop_eur": 518.52,
+          "einstieg_eur": 544.39,
+          "stop_eur": 519.08,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 4.65,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 2,
-          "kapitalbedarf_eur": 1088.0,
+          "kapitalbedarf_eur": 1089.0,
           "risiko_eur": 51.0
         },
         "wiedereinstieg_usd": 568.32
@@ -2324,17 +2324,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 63,
-        "call_open_interest": 658,
-        "put_volume": 249,
-        "call_put_volume_ratio": 0.25,
-        "call_volume_oi_ratio": 0.1,
+        "call_volume": 111,
+        "call_open_interest": 866,
+        "put_volume": 284,
+        "call_put_volume_ratio": 0.39,
+        "call_volume_oi_ratio": 0.13,
         "einschaetzung": "bearisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-26",
-        "handelstage_bis": 22
+        "handelstage_bis": 21
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -2363,14 +2363,14 @@
           "einstieg_usd": 203.45,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 195.52,
-          "einstieg_eur": 190.02,
-          "stop_eur": 182.62,
+          "einstieg_eur": 190.23,
+          "stop_eur": 182.81,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 3.9,
           "crv_am_aktuellen_kurs": 0.5,
           "stueck": 10,
-          "kapitalbedarf_eur": 1900.0,
+          "kapitalbedarf_eur": 1902.0,
           "risiko_eur": 74.0
         },
         "wiedereinstieg_usd": 203.45
@@ -2446,16 +2446,16 @@
         "available": true,
         "expiration": "2027-01-08",
         "call_volume": 29,
-        "call_open_interest": 87,
-        "put_volume": 9,
-        "call_put_volume_ratio": 3.22,
-        "call_volume_oi_ratio": 0.33,
+        "call_open_interest": 125,
+        "put_volume": 11,
+        "call_put_volume_ratio": 2.64,
+        "call_volume_oi_ratio": 0.23,
         "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-27",
-        "handelstage_bis": 23
+        "handelstage_bis": 22
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -2482,24 +2482,34 @@
           "einstieg_usd": 381.32,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 368.4,
-          "einstieg_eur": 356.15,
-          "stop_eur": 344.09,
+          "einstieg_eur": 356.53,
+          "stop_eur": 344.46,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 3.39,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 6,
-          "kapitalbedarf_eur": 2137.0,
+          "kapitalbedarf_eur": 2139.0,
           "risiko_eur": 72.0
         },
         "wiedereinstieg_usd": 371.58
       },
       "news": {
-        "positiv": 0,
+        "positiv": 1,
         "negativ": 0,
         "neutral": 0,
         "ausschluss": null,
         "signale": [
+          {
+            "datum": "2026-12-27",
+            "published_at": "2026-12-27T04:20:00Z",
+            "titel": "Kanada vergibt 18 Munitionsauftr\u00e4ge \u00fcber zusammen 141,1 Mio. US-Dollar ohne Ausschreibung an die kanadische Tochter von General Dynamics",
+            "quelle": "The Defense Post",
+            "url": "https://thedefensepost.com/2026/12/26/canada-awards-141m-in-ammunition-contracts-to-general-dynamics",
+            "einschaetzung": "positiv",
+            "gewicht": "niedrig",
+            "kategorie": "Auftrag/Produkt"
+          },
           {
             "datum": "2026-12-16",
             "published_at": "2026-12-16",
@@ -2511,7 +2521,7 @@
             "kategorie": "Analyst"
           }
         ],
-        "korrektur_vorschlag": 0
+        "korrektur_vorschlag": 1
       }
     },
     "JPM": {
@@ -2544,17 +2554,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 429,
-        "call_open_interest": 4620,
-        "put_volume": 907,
-        "call_put_volume_ratio": 0.47,
-        "call_volume_oi_ratio": 0.09,
+        "call_volume": 530,
+        "call_open_interest": 7345,
+        "put_volume": 1234,
+        "call_put_volume_ratio": 0.43,
+        "call_volume_oi_ratio": 0.07,
         "einschaetzung": "bearisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-14",
-        "handelstage_bis": 14
+        "handelstage_bis": 13
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -2583,14 +2593,14 @@
           "einstieg_usd": 311.5,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 298.84,
-          "einstieg_eur": 290.94,
-          "stop_eur": 279.12,
+          "einstieg_eur": 291.25,
+          "stop_eur": 279.42,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 4.06,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 6,
-          "kapitalbedarf_eur": 1746.0,
+          "kapitalbedarf_eur": 1748.0,
           "risiko_eur": 71.0
         },
         "wiedereinstieg_usd": 309.69
@@ -2634,17 +2644,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 1057,
-        "call_open_interest": 9062,
-        "put_volume": 938,
-        "call_put_volume_ratio": 1.13,
+        "call_volume": 1074,
+        "call_open_interest": 9094,
+        "put_volume": 940,
+        "call_put_volume_ratio": 1.14,
         "call_volume_oi_ratio": 0.12,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-19",
-        "handelstage_bis": 17
+        "handelstage_bis": 16
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -2671,14 +2681,14 @@
           "einstieg_usd": 819.19,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 781.22,
-          "einstieg_eur": 765.12,
-          "stop_eur": 729.66,
+          "einstieg_eur": 765.94,
+          "stop_eur": 730.44,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 4.63,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 2,
-          "kapitalbedarf_eur": 1530.0,
+          "kapitalbedarf_eur": 1532.0,
           "risiko_eur": 71.0
         },
         "wiedereinstieg_usd": 812.9
@@ -2722,17 +2732,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 101,
-        "call_open_interest": 3615,
-        "put_volume": 223,
-        "call_put_volume_ratio": 0.45,
+        "call_volume": 141,
+        "call_open_interest": 4232,
+        "put_volume": 264,
+        "call_put_volume_ratio": 0.53,
         "call_volume_oi_ratio": 0.03,
         "einschaetzung": "bearisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-14",
-        "handelstage_bis": 14
+        "handelstage_bis": 13
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -2761,14 +2771,14 @@
           "einstieg_usd": 168.66,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 161.13,
-          "einstieg_eur": 157.53,
-          "stop_eur": 150.5,
+          "einstieg_eur": 157.7,
+          "stop_eur": 150.66,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 4.46,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 10,
-          "kapitalbedarf_eur": 1575.0,
+          "kapitalbedarf_eur": 1577.0,
           "risiko_eur": 70.0
         },
         "wiedereinstieg_usd": 167.66
@@ -2812,17 +2822,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 1082,
-        "call_open_interest": 2203,
-        "put_volume": 73,
-        "call_put_volume_ratio": 14.82,
-        "call_volume_oi_ratio": 0.49,
+        "call_volume": 1387,
+        "call_open_interest": 2604,
+        "put_volume": 100,
+        "call_put_volume_ratio": 13.87,
+        "call_volume_oi_ratio": 0.53,
         "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-27",
-        "handelstage_bis": 23
+        "handelstage_bis": 22
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -2849,14 +2859,14 @@
           "einstieg_usd": 230.46,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 221.79,
-          "einstieg_eur": 215.25,
-          "stop_eur": 207.15,
+          "einstieg_eur": 215.48,
+          "stop_eur": 207.38,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 3.76,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 9,
-          "kapitalbedarf_eur": 1937.0,
+          "kapitalbedarf_eur": 1939.0,
           "risiko_eur": 73.0
         },
         "wiedereinstieg_usd": 227.6
@@ -2900,17 +2910,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-15",
-        "call_volume": 194,
-        "call_open_interest": 5296,
+        "call_volume": 196,
+        "call_open_interest": 5362,
         "put_volume": 204,
-        "call_put_volume_ratio": 0.95,
+        "call_put_volume_ratio": 0.96,
         "call_volume_oi_ratio": 0.04,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-21",
-        "handelstage_bis": 19
+        "handelstage_bis": 18
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -2937,14 +2947,14 @@
           "einstieg_usd": 385.98,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 372.17,
-          "einstieg_eur": 360.51,
-          "stop_eur": 347.6,
+          "einstieg_eur": 360.89,
+          "stop_eur": 347.98,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 3.58,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 5,
-          "kapitalbedarf_eur": 1803.0,
+          "kapitalbedarf_eur": 1804.0,
           "risiko_eur": 65.0
         },
         "wiedereinstieg_usd": 391.61
@@ -2988,17 +2998,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 466,
-        "call_open_interest": 1301,
-        "put_volume": 476,
-        "call_put_volume_ratio": 0.98,
-        "call_volume_oi_ratio": 0.36,
+        "call_volume": 620,
+        "call_open_interest": 1589,
+        "put_volume": 689,
+        "call_put_volume_ratio": 0.9,
+        "call_volume_oi_ratio": 0.39,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-26",
-        "handelstage_bis": 22
+        "handelstage_bis": 21
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -3025,20 +3035,20 @@
           "einstieg_usd": 431.22,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 416.52,
-          "einstieg_eur": 402.76,
-          "stop_eur": 389.03,
+          "einstieg_eur": 403.2,
+          "stop_eur": 389.45,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 3.41,
           "crv_am_aktuellen_kurs": 0.43,
           "stueck": 5,
-          "kapitalbedarf_eur": 2014.0,
+          "kapitalbedarf_eur": 2016.0,
           "risiko_eur": 69.0
         },
         "wiedereinstieg_usd": 431.22
       },
       "news": {
-        "positiv": 2,
+        "positiv": 0,
         "negativ": 0,
         "neutral": 0,
         "ausschluss": null,
@@ -3084,7 +3094,7 @@
             "kategorie": "Auftrag/Produkt"
           }
         ],
-        "korrektur_vorschlag": 2
+        "korrektur_vorschlag": 0
       }
     },
     "MA": {
@@ -3117,17 +3127,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 577,
-        "call_open_interest": 514,
-        "put_volume": 293,
-        "call_put_volume_ratio": 1.97,
-        "call_volume_oi_ratio": 1.12,
+        "call_volume": 832,
+        "call_open_interest": 1061,
+        "put_volume": 296,
+        "call_put_volume_ratio": 2.81,
+        "call_volume_oi_ratio": 0.78,
         "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-28",
-        "handelstage_bis": 24
+        "handelstage_bis": 23
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -3154,20 +3164,20 @@
           "einstieg_usd": 664.0,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 641.18,
-          "einstieg_eur": 620.18,
-          "stop_eur": 598.87,
+          "einstieg_eur": 620.84,
+          "stop_eur": 599.51,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 3.44,
           "crv_am_aktuellen_kurs": 0.55,
           "stueck": 3,
-          "kapitalbedarf_eur": 1861.0,
+          "kapitalbedarf_eur": 1863.0,
           "risiko_eur": 64.0
         },
         "wiedereinstieg_usd": 664.0
       },
       "news": {
-        "positiv": 1,
+        "positiv": 0,
         "negativ": 0,
         "neutral": 0,
         "ausschluss": null,
@@ -3183,7 +3193,7 @@
             "kategorie": "Auftrag/Produkt"
           }
         ],
-        "korrektur_vorschlag": 1
+        "korrektur_vorschlag": 0
       }
     },
     "HOOD": {
@@ -3216,32 +3226,32 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 6108,
-        "call_open_interest": 11230,
+        "call_volume": 2200,
+        "call_open_interest": 14277,
         "put_volume": 2120,
-        "call_put_volume_ratio": 2.88,
-        "call_volume_oi_ratio": 0.54,
-        "einschaetzung": "bullisch"
+        "call_put_volume_ratio": 1.04,
+        "call_volume_oi_ratio": 0.15,
+        "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-10",
-        "handelstage_bis": 33
+        "handelstage_bis": 32
       },
       "ampel": {
         "kapitalfluss": "gelb",
         "trendkontext": "rot",
-        "optionsflow": "gruen"
+        "optionsflow": "gelb"
       },
       "setup": {
-        "score": 60.7,
+        "score": 55.7,
         "teilscores": {
           "kapitalfluss": 84.0,
           "relative_staerke": 99.0,
           "trendkontext": 0.0,
           "sektorstaerke": 83.0,
           "setup": 10.0,
-          "optionsflow": 100.0,
+          "optionsflow": 50.0,
           "crv": 0.0
         },
         "stufe": "Beobachten",
@@ -3253,14 +3263,14 @@
           "einstieg_usd": 71.08,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 63.9,
-          "einstieg_eur": 66.39,
-          "stop_eur": 59.69,
+          "einstieg_eur": 66.46,
+          "stop_eur": 59.75,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 10.1,
           "crv_am_aktuellen_kurs": 0.69,
           "stueck": 11,
-          "kapitalbedarf_eur": 730.0,
+          "kapitalbedarf_eur": 731.0,
           "risiko_eur": 74.0
         },
         "wiedereinstieg_usd": 71.08
@@ -3304,17 +3314,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 2667,
-        "call_open_interest": 5413,
-        "put_volume": 1566,
-        "call_put_volume_ratio": 1.7,
-        "call_volume_oi_ratio": 0.49,
+        "call_volume": 3593,
+        "call_open_interest": 7539,
+        "put_volume": 1872,
+        "call_put_volume_ratio": 1.92,
+        "call_volume_oi_ratio": 0.48,
         "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-11",
-        "handelstage_bis": 34
+        "handelstage_bis": 33
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -3341,8 +3351,8 @@
           "einstieg_usd": 98.6,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 86.42,
-          "einstieg_eur": 92.09,
-          "stop_eur": 80.71,
+          "einstieg_eur": 92.19,
+          "stop_eur": 80.8,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 12.36,
@@ -3392,17 +3402,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 940,
-        "call_open_interest": 2172,
-        "put_volume": 290,
-        "call_put_volume_ratio": 3.24,
-        "call_volume_oi_ratio": 0.43,
+        "call_volume": 1016,
+        "call_open_interest": 3856,
+        "put_volume": 410,
+        "call_put_volume_ratio": 2.48,
+        "call_volume_oi_ratio": 0.26,
         "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-15",
-        "handelstage_bis": 15
+        "handelstage_bis": 14
       },
       "ampel": {
         "kapitalfluss": "rot",
@@ -3429,14 +3439,14 @@
           "einstieg_usd": 350.35,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 331.95,
-          "einstieg_eur": 327.23,
-          "stop_eur": 310.04,
+          "einstieg_eur": 327.58,
+          "stop_eur": 310.37,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 5.25,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 4,
-          "kapitalbedarf_eur": 1309.0,
+          "kapitalbedarf_eur": 1310.0,
           "risiko_eur": 69.0
         },
         "wiedereinstieg_usd": 350.57
@@ -3480,17 +3490,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 398,
-        "call_open_interest": 637,
-        "put_volume": 334,
-        "call_put_volume_ratio": 1.19,
-        "call_volume_oi_ratio": 0.62,
+        "call_volume": 405,
+        "call_open_interest": 946,
+        "put_volume": 374,
+        "call_put_volume_ratio": 1.08,
+        "call_volume_oi_ratio": 0.43,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-21",
-        "handelstage_bis": 19
+        "handelstage_bis": 18
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -3517,14 +3527,14 @@
           "einstieg_usd": 418.65,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 394.85,
-          "einstieg_eur": 391.02,
-          "stop_eur": 368.79,
+          "einstieg_eur": 391.44,
+          "stop_eur": 369.19,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 5.68,
           "crv_am_aktuellen_kurs": 0.64,
           "stueck": 3,
-          "kapitalbedarf_eur": 1173.0,
+          "kapitalbedarf_eur": 1174.0,
           "risiko_eur": 67.0
         },
         "wiedereinstieg_usd": 418.65
@@ -3568,51 +3578,53 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 130,
-        "call_open_interest": 516,
-        "put_volume": 174,
-        "call_put_volume_ratio": 0.75,
-        "call_volume_oi_ratio": 0.25,
-        "einschaetzung": "neutral"
+        "call_volume": 135,
+        "call_open_interest": 576,
+        "put_volume": 224,
+        "call_put_volume_ratio": 0.6,
+        "call_volume_oi_ratio": 0.23,
+        "einschaetzung": "bearisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-28",
-        "handelstage_bis": 24
+        "handelstage_bis": 23
       },
       "ampel": {
         "kapitalfluss": "gelb",
         "trendkontext": "gruen",
-        "optionsflow": "gelb"
+        "optionsflow": "rot"
       },
       "setup": {
-        "score": 67.1,
+        "score": 62.1,
         "teilscores": {
           "kapitalfluss": 80.0,
           "relative_staerke": 61.0,
           "trendkontext": 100.0,
           "sektorstaerke": 61.0,
           "setup": 65.0,
-          "optionsflow": 50.0,
+          "optionsflow": 0.0,
           "crv": 0.0
         },
-        "stufe": "Kauf \u2013 solide",
+        "stufe": "Ausgeschlossen",
         "bulltrap_flags": [],
-        "ausschluesse": [],
+        "ausschluesse": [
+          "Optionsflow b\u00e4risch"
+        ],
         "hinweise": [],
         "levels": {
           "available": true,
           "einstieg_usd": 698.08,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 660.93,
-          "einstieg_eur": 652.0,
-          "stop_eur": 617.31,
+          "einstieg_eur": 652.7,
+          "stop_eur": 617.97,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 5.32,
           "crv_am_aktuellen_kurs": 0.65,
           "stueck": 2,
-          "kapitalbedarf_eur": 1304.0,
+          "kapitalbedarf_eur": 1305.0,
           "risiko_eur": 69.0
         },
         "wiedereinstieg_usd": 698.08
@@ -3667,35 +3679,35 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 756,
-        "call_open_interest": 3704,
-        "put_volume": 150,
-        "call_put_volume_ratio": 5.04,
-        "call_volume_oi_ratio": 0.2,
-        "einschaetzung": "bullisch"
+        "call_volume": 810,
+        "call_open_interest": 25200,
+        "put_volume": 220,
+        "call_put_volume_ratio": 3.68,
+        "call_volume_oi_ratio": 0.03,
+        "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-29",
-        "handelstage_bis": 25
+        "handelstage_bis": 24
       },
       "ampel": {
         "kapitalfluss": "gelb",
         "trendkontext": "rot",
-        "optionsflow": "gruen"
+        "optionsflow": "gelb"
       },
       "setup": {
-        "score": 51.3,
+        "score": 46.3,
         "teilscores": {
           "kapitalfluss": 80.0,
           "relative_staerke": 61.0,
           "trendkontext": 0.0,
           "sektorstaerke": 44.0,
           "setup": 10.0,
-          "optionsflow": 100.0,
+          "optionsflow": 50.0,
           "crv": 100.0
         },
-        "stufe": "Beobachten",
+        "stufe": "Kein Setup",
         "bulltrap_flags": [],
         "ausschluesse": [],
         "hinweise": [],
@@ -3704,14 +3716,14 @@
           "einstieg_usd": 160.16,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 153.54,
-          "einstieg_eur": 149.59,
-          "stop_eur": 143.41,
+          "einstieg_eur": 149.75,
+          "stop_eur": 143.56,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 4.13,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 12,
-          "kapitalbedarf_eur": 1795.0,
+          "kapitalbedarf_eur": 1797.0,
           "risiko_eur": 74.0
         },
         "wiedereinstieg_usd": 157.77
@@ -3755,32 +3767,32 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 1195,
-        "call_open_interest": 3662,
-        "put_volume": 257,
-        "call_put_volume_ratio": 4.65,
-        "call_volume_oi_ratio": 0.33,
-        "einschaetzung": "bullisch"
+        "call_volume": 1230,
+        "call_open_interest": 25046,
+        "put_volume": 306,
+        "call_put_volume_ratio": 4.02,
+        "call_volume_oi_ratio": 0.05,
+        "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-29",
-        "handelstage_bis": 25
+        "handelstage_bis": 24
       },
       "ampel": {
         "kapitalfluss": "gelb",
         "trendkontext": "gelb",
-        "optionsflow": "gruen"
+        "optionsflow": "gelb"
       },
       "setup": {
-        "score": 56.6,
+        "score": 51.6,
         "teilscores": {
           "kapitalfluss": 80.0,
           "relative_staerke": 50.0,
           "trendkontext": 50.0,
           "sektorstaerke": 44.0,
           "setup": 10.0,
-          "optionsflow": 100.0,
+          "optionsflow": 50.0,
           "crv": 100.0
         },
         "stufe": "Beobachten",
@@ -3792,14 +3804,14 @@
           "einstieg_usd": 209.73,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 201.42,
-          "einstieg_eur": 195.89,
-          "stop_eur": 188.13,
+          "einstieg_eur": 196.1,
+          "stop_eur": 188.33,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 3.96,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 9,
-          "kapitalbedarf_eur": 1763.0,
+          "kapitalbedarf_eur": 1765.0,
           "risiko_eur": 70.0
         },
         "wiedereinstieg_usd": 206.65
@@ -3844,16 +3856,16 @@
         "available": true,
         "expiration": "2027-01-08",
         "call_volume": 335,
-        "call_open_interest": 3326,
+        "call_open_interest": 3868,
         "put_volume": 267,
         "call_put_volume_ratio": 1.25,
-        "call_volume_oi_ratio": 0.1,
+        "call_volume_oi_ratio": 0.09,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-27",
-        "handelstage_bis": 23
+        "handelstage_bis": 22
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -3880,14 +3892,14 @@
           "einstieg_usd": 83.95,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 80.97,
-          "einstieg_eur": 78.41,
-          "stop_eur": 75.62,
+          "einstieg_eur": 78.49,
+          "stop_eur": 75.71,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 3.55,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 26,
-          "kapitalbedarf_eur": 2039.0,
+          "kapitalbedarf_eur": 2041.0,
           "risiko_eur": 72.0
         },
         "wiedereinstieg_usd": 83.69
@@ -3932,7 +3944,7 @@
         "available": true,
         "expiration": "2027-01-15",
         "call_volume": 825,
-        "call_open_interest": 21433,
+        "call_open_interest": 22936,
         "put_volume": 135,
         "call_put_volume_ratio": 6.11,
         "call_volume_oi_ratio": 0.04,
@@ -3941,7 +3953,7 @@
       "earnings": {
         "available": true,
         "datum": "2027-02-09",
-        "handelstage_bis": 32
+        "handelstage_bis": 31
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -3968,14 +3980,14 @@
           "einstieg_usd": 129.14,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 125.64,
-          "einstieg_eur": 120.62,
-          "stop_eur": 117.35,
+          "einstieg_eur": 120.75,
+          "stop_eur": 117.47,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 2.71,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 20,
-          "kapitalbedarf_eur": 2412.0,
+          "kapitalbedarf_eur": 2415.0,
           "risiko_eur": 65.0
         },
         "wiedereinstieg_usd": 128.63
@@ -4019,17 +4031,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 328,
-        "call_open_interest": 2141,
-        "put_volume": 297,
-        "call_put_volume_ratio": 1.1,
+        "call_volume": 377,
+        "call_open_interest": 2502,
+        "put_volume": 318,
+        "call_put_volume_ratio": 1.19,
         "call_volume_oi_ratio": 0.15,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-02",
-        "handelstage_bis": 27
+        "handelstage_bis": 26
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -4056,15 +4068,15 @@
           "einstieg_usd": 566.6,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 528.87,
-          "einstieg_eur": 529.2,
-          "stop_eur": 493.97,
+          "einstieg_eur": 529.77,
+          "stop_eur": 494.5,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 6.66,
           "crv_am_aktuellen_kurs": 0.89,
           "stueck": 2,
-          "kapitalbedarf_eur": 1058.0,
-          "risiko_eur": 70.0
+          "kapitalbedarf_eur": 1060.0,
+          "risiko_eur": 71.0
         },
         "wiedereinstieg_usd": 566.6
       },
@@ -4107,17 +4119,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 266,
-        "call_open_interest": 204,
-        "put_volume": 192,
-        "call_put_volume_ratio": 1.39,
-        "call_volume_oi_ratio": 1.3,
+        "call_volume": 280,
+        "call_open_interest": 261,
+        "put_volume": 193,
+        "call_put_volume_ratio": 1.45,
+        "call_volume_oi_ratio": 1.07,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-11",
-        "handelstage_bis": 34
+        "handelstage_bis": 33
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -4144,14 +4156,14 @@
           "einstieg_usd": 641.24,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 611.77,
-          "einstieg_eur": 598.92,
-          "stop_eur": 571.39,
+          "einstieg_eur": 599.56,
+          "stop_eur": 572.0,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 4.6,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 2,
-          "kapitalbedarf_eur": 1198.0,
+          "kapitalbedarf_eur": 1199.0,
           "risiko_eur": 55.0
         },
         "wiedereinstieg_usd": 640.25
@@ -4195,17 +4207,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 331,
-        "call_open_interest": 276,
-        "put_volume": 599,
-        "call_put_volume_ratio": 0.55,
-        "call_volume_oi_ratio": 1.2,
+        "call_volume": 338,
+        "call_open_interest": 391,
+        "put_volume": 926,
+        "call_put_volume_ratio": 0.37,
+        "call_volume_oi_ratio": 0.86,
         "einschaetzung": "bearisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-27",
-        "handelstage_bis": 23
+        "handelstage_bis": 22
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -4235,15 +4247,15 @@
           "einstieg_usd": 1097.93,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 1018.18,
-          "einstieg_eur": 1025.47,
-          "stop_eur": 950.98,
+          "einstieg_eur": 1026.56,
+          "stop_eur": 952.0,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 7.26,
           "crv_am_aktuellen_kurs": 0.98,
           "stueck": 1,
-          "kapitalbedarf_eur": 1025.0,
-          "risiko_eur": 74.0
+          "kapitalbedarf_eur": 1027.0,
+          "risiko_eur": 75.0
         },
         "wiedereinstieg_usd": 1097.93
       },
@@ -4287,16 +4299,16 @@
         "available": true,
         "expiration": "2027-01-15",
         "call_volume": 558,
-        "call_open_interest": 8118,
-        "put_volume": 474,
+        "call_open_interest": 9021,
+        "put_volume": 473,
         "call_put_volume_ratio": 1.18,
-        "call_volume_oi_ratio": 0.07,
+        "call_volume_oi_ratio": 0.06,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-04",
-        "handelstage_bis": 29
+        "handelstage_bis": 28
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -4323,14 +4335,14 @@
           "einstieg_usd": 508.25,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 491.88,
-          "einstieg_eur": 474.71,
-          "stop_eur": 459.42,
+          "einstieg_eur": 475.21,
+          "stop_eur": 459.91,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 3.22,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 4,
-          "kapitalbedarf_eur": 1899.0,
+          "kapitalbedarf_eur": 1901.0,
           "risiko_eur": 61.0
         },
         "wiedereinstieg_usd": 510.89
@@ -4375,50 +4387,52 @@
         "available": true,
         "expiration": "2027-01-08",
         "call_volume": 376,
-        "call_open_interest": 2355,
-        "put_volume": 355,
-        "call_put_volume_ratio": 1.06,
-        "call_volume_oi_ratio": 0.16,
-        "einschaetzung": "neutral"
+        "call_open_interest": 2733,
+        "put_volume": 551,
+        "call_put_volume_ratio": 0.68,
+        "call_volume_oi_ratio": 0.14,
+        "einschaetzung": "bearisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-21",
-        "handelstage_bis": 19
+        "handelstage_bis": 18
       },
       "ampel": {
         "kapitalfluss": "gelb",
         "trendkontext": "rot",
-        "optionsflow": "gelb"
+        "optionsflow": "rot"
       },
       "setup": {
-        "score": 43.7,
+        "score": 38.7,
         "teilscores": {
           "kapitalfluss": 80.0,
           "relative_staerke": 60.0,
           "trendkontext": 0.0,
           "sektorstaerke": 28.0,
           "setup": 10.0,
-          "optionsflow": 50.0,
+          "optionsflow": 0.0,
           "crv": 100.0
         },
-        "stufe": "Kein Setup",
+        "stufe": "Ausgeschlossen",
         "bulltrap_flags": [],
-        "ausschluesse": [],
+        "ausschluesse": [
+          "Optionsflow b\u00e4risch"
+        ],
         "hinweise": [],
         "levels": {
           "available": true,
           "einstieg_usd": 51.18,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 47.71,
-          "einstieg_eur": 47.8,
-          "stop_eur": 44.56,
+          "einstieg_eur": 47.85,
+          "stop_eur": 44.61,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 6.78,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 23,
-          "kapitalbedarf_eur": 1099.0,
+          "kapitalbedarf_eur": 1101.0,
           "risiko_eur": 75.0
         },
         "wiedereinstieg_usd": 51.38
@@ -4461,18 +4475,18 @@
       "sector": "Consumer Discretionary",
       "options_flow": {
         "available": true,
-        "expiration": "2027-01-08",
-        "call_volume": 3475,
-        "call_open_interest": 26065,
-        "put_volume": 3778,
-        "call_put_volume_ratio": 0.92,
+        "expiration": "2027-01-04",
+        "call_volume": 866,
+        "call_open_interest": 6896,
+        "put_volume": 521,
+        "call_put_volume_ratio": 1.66,
         "call_volume_oi_ratio": 0.13,
         "einschaetzung": "neutral"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-04",
-        "handelstage_bis": 29
+        "handelstage_bis": 28
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -4499,14 +4513,14 @@
           "einstieg_usd": 259.69,
           "einstieg_typ": "Limit an SMA20 (R\u00fccksetzer abwarten)",
           "stop_usd": 247.43,
-          "einstieg_eur": 242.55,
-          "stop_eur": 231.1,
+          "einstieg_eur": 242.81,
+          "stop_eur": 231.35,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 4.72,
           "crv_am_aktuellen_kurs": 0.37,
           "stueck": 6,
-          "kapitalbedarf_eur": 1455.0,
+          "kapitalbedarf_eur": 1457.0,
           "risiko_eur": 69.0
         },
         "wiedereinstieg_usd": 259.69
@@ -4561,17 +4575,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 209,
-        "call_open_interest": 1537,
-        "put_volume": 631,
-        "call_put_volume_ratio": 0.33,
+        "call_volume": 229,
+        "call_open_interest": 1632,
+        "put_volume": 657,
+        "call_put_volume_ratio": 0.35,
         "call_volume_oi_ratio": 0.14,
         "einschaetzung": "bearisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-02-23",
-        "handelstage_bis": 42
+        "handelstage_bis": 41
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -4600,14 +4614,14 @@
           "einstieg_usd": 332.4,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 320.26,
-          "einstieg_eur": 310.46,
-          "stop_eur": 299.12,
+          "einstieg_eur": 310.79,
+          "stop_eur": 299.44,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 3.65,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 6,
-          "kapitalbedarf_eur": 1863.0,
+          "kapitalbedarf_eur": 1865.0,
           "risiko_eur": 68.0
         },
         "wiedereinstieg_usd": 343.29
@@ -4650,60 +4664,58 @@
       "sector": "Consumer Discretionary",
       "options_flow": {
         "available": true,
-        "expiration": "2027-01-08",
-        "call_volume": 6932,
-        "call_open_interest": 37566,
-        "put_volume": 14828,
-        "call_put_volume_ratio": 0.47,
-        "call_volume_oi_ratio": 0.18,
-        "einschaetzung": "bearisch"
+        "expiration": "2027-01-04",
+        "call_volume": 3229,
+        "call_open_interest": 12334,
+        "put_volume": 1724,
+        "call_put_volume_ratio": 1.87,
+        "call_volume_oi_ratio": 0.26,
+        "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-27",
-        "handelstage_bis": 23
+        "handelstage_bis": 22
       },
       "ampel": {
         "kapitalfluss": "gelb",
         "trendkontext": "rot",
-        "optionsflow": "rot"
+        "optionsflow": "gruen"
       },
       "setup": {
-        "score": 55.9,
+        "score": 65.9,
         "teilscores": {
           "kapitalfluss": 80.0,
           "relative_staerke": 62.0,
           "trendkontext": 0.0,
           "sektorstaerke": 50.0,
           "setup": 100.0,
-          "optionsflow": 0.0,
+          "optionsflow": 100.0,
           "crv": 100.0
         },
-        "stufe": "Ausgeschlossen",
+        "stufe": "Kauf \u2013 solide",
         "bulltrap_flags": [],
-        "ausschluesse": [
-          "Optionsflow b\u00e4risch"
-        ],
+        "ausschluesse": [],
         "hinweise": [],
         "levels": {
           "available": true,
           "einstieg_usd": 393.52,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 359.11,
-          "einstieg_eur": 367.55,
-          "stop_eur": 335.41,
+          "einstieg_eur": 367.94,
+          "stop_eur": 335.77,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 8.74,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 2,
-          "kapitalbedarf_eur": 735.0,
+          "kapitalbedarf_eur": 736.0,
           "risiko_eur": 64.0
         },
         "wiedereinstieg_usd": 385.5
       },
       "news": {
-        "positiv": 2,
+        "positiv": 0,
         "negativ": 0,
         "neutral": 0,
         "ausschluss": null,
@@ -4739,7 +4751,7 @@
             "kategorie": "Analyst"
           }
         ],
-        "korrektur_vorschlag": 2
+        "korrektur_vorschlag": 0
       }
     },
     "UNP": {
@@ -4772,17 +4784,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 70,
-        "call_open_interest": 231,
-        "put_volume": 19,
-        "call_put_volume_ratio": 3.68,
-        "call_volume_oi_ratio": 0.3,
+        "call_volume": 71,
+        "call_open_interest": 271,
+        "put_volume": 25,
+        "call_put_volume_ratio": 2.84,
+        "call_volume_oi_ratio": 0.26,
         "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-26",
-        "handelstage_bis": 22
+        "handelstage_bis": 21
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -4809,14 +4821,14 @@
           "einstieg_usd": 290.1,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 279.19,
-          "einstieg_eur": 270.95,
-          "stop_eur": 260.77,
+          "einstieg_eur": 271.24,
+          "stop_eur": 261.05,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 3.76,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 7,
-          "kapitalbedarf_eur": 1897.0,
+          "kapitalbedarf_eur": 1899.0,
           "risiko_eur": 71.0
         },
         "wiedereinstieg_usd": 290.57
@@ -4871,17 +4883,17 @@
       "options_flow": {
         "available": true,
         "expiration": "2027-01-08",
-        "call_volume": 324,
-        "call_open_interest": 1432,
+        "call_volume": 392,
+        "call_open_interest": 1992,
         "put_volume": 168,
-        "call_put_volume_ratio": 1.93,
-        "call_volume_oi_ratio": 0.23,
+        "call_put_volume_ratio": 2.33,
+        "call_volume_oi_ratio": 0.2,
         "einschaetzung": "bullisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-26",
-        "handelstage_bis": 22
+        "handelstage_bis": 21
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -4908,14 +4920,14 @@
           "einstieg_usd": 115.13,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 110.03,
-          "einstieg_eur": 107.53,
-          "stop_eur": 102.76,
+          "einstieg_eur": 107.65,
+          "stop_eur": 102.87,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 4.43,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 15,
-          "kapitalbedarf_eur": 1613.0,
+          "kapitalbedarf_eur": 1615.0,
           "risiko_eur": 72.0
         },
         "wiedereinstieg_usd": 112.9
@@ -4958,18 +4970,18 @@
       "sector": "Technology",
       "options_flow": {
         "available": true,
-        "expiration": "2027-01-08",
-        "call_volume": 6149,
-        "call_open_interest": 33797,
-        "put_volume": 10486,
-        "call_put_volume_ratio": 0.59,
-        "call_volume_oi_ratio": 0.18,
+        "expiration": "2027-01-04",
+        "call_volume": 482,
+        "call_open_interest": 2421,
+        "put_volume": 1060,
+        "call_put_volume_ratio": 0.45,
+        "call_volume_oi_ratio": 0.2,
         "einschaetzung": "bearisch"
       },
       "earnings": {
         "available": true,
         "datum": "2027-01-28",
-        "handelstage_bis": 24
+        "handelstage_bis": 23
       },
       "ampel": {
         "kapitalfluss": "gelb",
@@ -4998,14 +5010,14 @@
           "einstieg_usd": 345.67,
           "einstieg_typ": "am aktuellen Kurs",
           "stop_usd": 332.79,
-          "einstieg_eur": 322.86,
-          "stop_eur": 310.83,
+          "einstieg_eur": 323.2,
+          "stop_eur": 311.16,
           "ausstieg": "sp\u00e4testens nach 10 Handelstagen zum Schlusskurs",
           "haltedauer_tage": 10,
           "risiko_pct": 3.73,
           "crv_am_aktuellen_kurs": 2.0,
           "stueck": 6,
-          "kapitalbedarf_eur": 1937.0,
+          "kapitalbedarf_eur": 1939.0,
           "risiko_eur": 72.0
         },
         "wiedereinstieg_usd": 343.42
@@ -5024,22 +5036,22 @@
     "vix": {
       "available": true,
       "symbol": "^VIX",
-      "datum": "2026-12-24",
-      "close": 14.82,
-      "sma20": 20.76,
-      "sma50": 21.36,
-      "pct_from_sma20": -28.62,
-      "chg_20d_abs": -11.98
+      "datum": "2026-12-28",
+      "close": 17.0,
+      "sma20": 20.42,
+      "sma50": 21.3,
+      "pct_from_sma20": -16.75,
+      "chg_20d_abs": -6.81
     },
     "us10y": {
       "available": true,
       "symbol": "^TNX",
-      "datum": "2026-12-24",
-      "close": 5.03,
-      "sma20": 4.97,
+      "datum": "2026-12-28",
+      "close": 5.02,
+      "sma20": 4.98,
       "sma50": 4.99,
-      "pct_from_sma20": 1.1,
-      "chg_20d_abs": 0.18
+      "pct_from_sma20": 0.82,
+      "chg_20d_abs": 0.08
     }
   },
   "breadth": {
@@ -5279,7 +5291,7 @@
       {
         "kriterium": "VIX unter 20",
         "erfuellt": true,
-        "wert": 14.82
+        "wert": 17.0
       },
       {
         "kriterium": "\u226550 % der Watchlist \u00fcber SMA50",
@@ -5296,7 +5308,7 @@
     "max_neue_positionen": 2,
     "max_offene_positionen": 5,
     "hinweise": [
-      "US-10J-Rendite 5,03 % (20 Tage: +0,18 Pkt.) \u2013 nur Info, kein Kriterium"
+      "US-10J-Rendite 5,02 % (20 Tage: +0,08 Pkt.) \u2013 nur Info, kein Kriterium"
     ],
     "kurztext": "RISK-ON: 4/5 Kriterien erf\u00fcllt"
   },
@@ -5356,12 +5368,6 @@
       "sector": "Payments"
     },
     {
-      "ticker": "TMO",
-      "score": 67.1,
-      "stufe": "Kauf \u2013 solide",
-      "sector": "MedTech"
-    },
-    {
       "ticker": "CRWD",
       "score": 67.0,
       "stufe": "Kauf \u2013 solide",
@@ -5380,6 +5386,12 @@
       "sector": "Software/Cloud"
     },
     {
+      "ticker": "TSLA",
+      "score": 65.9,
+      "stufe": "Kauf \u2013 solide",
+      "sector": "Consumer Discretionary"
+    },
+    {
       "ticker": "ZS",
       "score": 65.8,
       "stufe": "Kauf \u2013 solide",
@@ -5392,6 +5404,18 @@
       "sector": "Defense/Industrials"
     },
     {
+      "ticker": "TMO",
+      "score": 62.1,
+      "stufe": "Ausgeschlossen",
+      "sector": "MedTech"
+    },
+    {
+      "ticker": "AVGO",
+      "score": 61.7,
+      "stufe": "\u00dcberdehnt \u2013 auf R\u00fccksetzer warten",
+      "sector": "Semiconductors/AI"
+    },
+    {
       "ticker": "NOC",
       "score": 60.7,
       "stufe": "Ausgeschlossen",
@@ -5399,33 +5423,27 @@
     },
     {
       "ticker": "HOOD",
-      "score": 60.7,
+      "score": 55.7,
       "stufe": "Beobachten",
       "sector": "Fintech/Brokerage"
-    },
-    {
-      "ticker": "AVGO",
-      "score": 56.7,
-      "stufe": "\u00dcberdehnt \u2013 auf R\u00fccksetzer warten",
-      "sector": "Semiconductors/AI"
-    },
-    {
-      "ticker": "CVX",
-      "score": 56.6,
-      "stufe": "Beobachten",
-      "sector": "Energy"
-    },
-    {
-      "ticker": "TSLA",
-      "score": 55.9,
-      "stufe": "Ausgeschlossen",
-      "sector": "Consumer Discretionary"
     },
     {
       "ticker": "SNOW",
       "score": 55.1,
       "stufe": "Beobachten",
       "sector": "Software/Cloud"
+    },
+    {
+      "ticker": "SMCI",
+      "score": 53.5,
+      "stufe": "Beobachten",
+      "sector": "Semiconductors/AI"
+    },
+    {
+      "ticker": "CVX",
+      "score": 51.6,
+      "stufe": "Beobachten",
+      "sector": "Energy"
     },
     {
       "ticker": "ISRG",
@@ -5440,22 +5458,10 @@
       "sector": "Transportation"
     },
     {
-      "ticker": "XOM",
-      "score": 51.3,
-      "stufe": "Beobachten",
-      "sector": "Energy"
-    },
-    {
       "ticker": "NEE",
       "score": 49.0,
       "stufe": "Kein Setup",
       "sector": "Utilities"
-    },
-    {
-      "ticker": "SMCI",
-      "score": 48.5,
-      "stufe": "Ausgeschlossen",
-      "sector": "Semiconductors/AI"
     },
     {
       "ticker": "COIN",
@@ -5476,16 +5482,22 @@
       "sector": "Industrials"
     },
     {
-      "ticker": "NVDA",
-      "score": 43.8,
+      "ticker": "XOM",
+      "score": 46.3,
+      "stufe": "Kein Setup",
+      "sector": "Energy"
+    },
+    {
+      "ticker": "AMD",
+      "score": 45.5,
       "stufe": "Kein Setup",
       "sector": "Semiconductors/AI"
     },
     {
-      "ticker": "FCX",
-      "score": 43.7,
+      "ticker": "MSFT",
+      "score": 43.6,
       "stufe": "Kein Setup",
-      "sector": "Materials"
+      "sector": "Software/Cloud"
     },
     {
       "ticker": "LIN",
@@ -5498,12 +5510,6 @@
       "score": 43.3,
       "stufe": "Kein Setup",
       "sector": "Industrials"
-    },
-    {
-      "ticker": "AMD",
-      "score": 40.5,
-      "stufe": "Kein Setup",
-      "sector": "Semiconductors/AI"
     },
     {
       "ticker": "DUK",
@@ -5530,10 +5536,10 @@
       "sector": "Financials"
     },
     {
-      "ticker": "MSFT",
-      "score": 38.6,
-      "stufe": "Kein Setup",
-      "sector": "Software/Cloud"
+      "ticker": "FCX",
+      "score": 38.7,
+      "stufe": "Ausgeschlossen",
+      "sector": "Materials"
     },
     {
       "ticker": "AAPL",
@@ -5551,6 +5557,12 @@
       "ticker": "QCOM",
       "score": 36.5,
       "stufe": "Kein Setup",
+      "sector": "Semiconductors/AI"
+    },
+    {
+      "ticker": "NVDA",
+      "score": 33.8,
+      "stufe": "Ausgeschlossen",
       "sector": "Semiconductors/AI"
     },
     {
@@ -5604,23 +5616,23 @@
   ],
   "rohstoffe": {
     "available": true,
-    "generated_at_utc": "2026-12-25T13:59:11.865924+00:00",
+    "generated_at_utc": "2026-12-28T13:59:44.715232+00:00",
     "quelle": "yfinance (Terminkontrakte GC=F, SI=F, HG=F, CL=F; GDX; DX-Y.NYB; SPY)",
     "werte": {
       "GOLD": {
-        "close": 3646.7,
-        "datum": "2026-12-24",
-        "chg_5d_pct": -2.35,
-        "chg_20d_pct": 3.14,
-        "chg_60d_pct": -12.9,
-        "sma50": 3849.84,
-        "sma200": 4280.67,
+        "close": 3599.9,
+        "datum": "2026-12-28",
+        "chg_5d_pct": -2.12,
+        "chg_20d_pct": -1.09,
+        "chg_60d_pct": -14.34,
+        "sma50": 3838.43,
+        "sma200": 4273.04,
         "ueber_sma50": false,
         "ueber_sma200": false,
         "trend": "abw\u00e4rts",
-        "abstand_52w_hoch_pct": -31.43,
-        "tagesbewegung_pct": 1.18,
-        "rs_20d_vs_spy": -0.48,
+        "abstand_52w_hoch_pct": -32.31,
+        "tagesbewegung_pct": 1.09,
+        "rs_20d_vs_spy": -4.71,
         "korrelation_60d": 0.5,
         "antizyklik": {
           "wochen_aktien_schwach": 36,
@@ -5637,19 +5649,19 @@
         "signal": "Gegenwind"
       },
       "SILBER": {
-        "close": 42.42,
-        "datum": "2026-12-24",
-        "chg_5d_pct": -2.07,
-        "chg_20d_pct": 5.92,
-        "chg_60d_pct": -29.41,
-        "sma50": 47.66,
-        "sma200": 62.91,
+        "close": 41.85,
+        "datum": "2026-12-28",
+        "chg_5d_pct": -2.08,
+        "chg_20d_pct": -3.04,
+        "chg_60d_pct": -31.07,
+        "sma50": 47.36,
+        "sma200": 62.7,
         "ueber_sma50": false,
         "ueber_sma200": false,
         "trend": "abw\u00e4rts",
-        "abstand_52w_hoch_pct": -63.14,
-        "tagesbewegung_pct": 2.46,
-        "rs_20d_vs_spy": 2.3,
+        "abstand_52w_hoch_pct": -63.63,
+        "tagesbewegung_pct": 2.14,
+        "rs_20d_vs_spy": -6.66,
         "korrelation_60d": 0.57,
         "antizyklik": {
           "wochen_aktien_schwach": 36,
@@ -5667,18 +5679,18 @@
       },
       "KUPFER": {
         "close": 5.45,
-        "datum": "2026-12-24",
-        "chg_5d_pct": 0.8,
-        "chg_20d_pct": 2.3,
-        "chg_60d_pct": -16.83,
-        "sma50": 5.9,
+        "datum": "2026-12-28",
+        "chg_5d_pct": 1.28,
+        "chg_20d_pct": -1.18,
+        "chg_60d_pct": -15.89,
+        "sma50": 5.88,
         "sma200": 6.18,
         "ueber_sma50": false,
         "ueber_sma200": false,
         "trend": "abw\u00e4rts",
-        "abstand_52w_hoch_pct": -19.82,
-        "tagesbewegung_pct": 1.26,
-        "rs_20d_vs_spy": -1.32,
+        "abstand_52w_hoch_pct": -19.86,
+        "tagesbewegung_pct": 1.09,
+        "rs_20d_vs_spy": -4.8,
         "korrelation_60d": 0.6,
         "antizyklik": {
           "wochen_aktien_schwach": 36,
@@ -5695,19 +5707,19 @@
         "signal": "Gegenwind"
       },
       "OEL": {
-        "close": 80.93,
-        "datum": "2026-12-24",
-        "chg_5d_pct": -0.71,
-        "chg_20d_pct": -3.29,
-        "chg_60d_pct": -10.5,
-        "sma50": 88.33,
-        "sma200": 89.55,
+        "close": 81.22,
+        "datum": "2026-12-28",
+        "chg_5d_pct": -0.04,
+        "chg_20d_pct": -2.24,
+        "chg_60d_pct": -12.54,
+        "sma50": 88.0,
+        "sma200": 89.47,
         "ueber_sma50": false,
         "ueber_sma200": false,
         "trend": "abw\u00e4rts",
-        "abstand_52w_hoch_pct": -28.35,
-        "tagesbewegung_pct": 1.9,
-        "rs_20d_vs_spy": -6.91,
+        "abstand_52w_hoch_pct": -28.09,
+        "tagesbewegung_pct": 1.88,
+        "rs_20d_vs_spy": -5.86,
         "korrelation_60d": -0.22,
         "antizyklik": {
           "wochen_aktien_schwach": 36,
@@ -5753,19 +5765,19 @@
         "signal": "Gegenwind"
       },
       "DOLLAR": {
-        "close": 106.06,
-        "datum": "2026-12-24",
-        "chg_5d_pct": 0.01,
-        "chg_20d_pct": 2.31,
-        "chg_60d_pct": 4.54,
-        "sma50": 103.69,
-        "sma200": 100.85,
+        "close": 106.44,
+        "datum": "2026-12-28",
+        "chg_5d_pct": 0.14,
+        "chg_20d_pct": 2.33,
+        "chg_60d_pct": 4.25,
+        "sma50": 103.77,
+        "sma200": 100.88,
         "ueber_sma50": true,
         "ueber_sma200": true,
         "trend": "aufw\u00e4rts",
-        "abstand_52w_hoch_pct": -0.53,
-        "tagesbewegung_pct": 0.29,
-        "rs_20d_vs_spy": -1.31,
+        "abstand_52w_hoch_pct": -0.17,
+        "tagesbewegung_pct": 0.3,
+        "rs_20d_vs_spy": -1.29,
         "korrelation_60d": -0.02,
         "antizyklik": {
           "wochen_aktien_schwach": 36,
@@ -5849,8 +5861,8 @@
       "kurztext": "Rohstoff-Ampel ROT: 0/6 Kriterien"
     },
     "ampel_bilanz": {
-      "zeitraum_von": "2024-10-10",
-      "zeitraum_bis": "2026-12-24",
+      "zeitraum_von": "2024-10-14",
+      "zeitraum_bis": "2026-12-28",
       "forward_tage": 10,
       "je_status": {
         "GR\u00dcN": {
@@ -5867,27 +5879,27 @@
           }
         },
         "GELB": {
-          "tage": 104,
+          "tage": 102,
           "GOLD": {
-            "schnitt_pct": -0.18,
-            "im_plus_pct": 53.0,
+            "schnitt_pct": -0.25,
+            "im_plus_pct": 52.0,
             "schlimmster_pct": -14.62
           },
           "SILBER": {
-            "schnitt_pct": -0.01,
-            "im_plus_pct": 53.0,
+            "schnitt_pct": -0.16,
+            "im_plus_pct": 52.0,
             "schlimmster_pct": -20.08
           }
         },
         "ROT": {
-          "tage": 190,
+          "tage": 191,
           "GOLD": {
-            "schnitt_pct": -0.24,
-            "im_plus_pct": 46.0,
+            "schnitt_pct": -0.26,
+            "im_plus_pct": 45.0,
             "schlimmster_pct": -13.73
           },
           "SILBER": {
-            "schnitt_pct": -1.52,
+            "schnitt_pct": -1.53,
             "im_plus_pct": 43.0,
             "schlimmster_pct": -22.8
           }
@@ -5896,8 +5908,8 @@
       "hinweis": "Ohne Stop und ohne Rotations-Aufwertung; \u00fcberlappende 10-Tage-Fenster \u2013 die Tage sind nicht unabh\u00e4ngig."
     },
     "simulation": {
-      "zeitraum_von": "2024-10-10",
-      "zeitraum_bis": "2026-12-24",
+      "zeitraum_von": "2024-10-14",
+      "zeitraum_bis": "2026-12-28",
       "regel": "Einstieg zum Schlusskurs am Tag nach dem Kaufsignal (Ampel GR\u00dcN + Metall \u00fcber SMA50 + 20 Tage mindestens so stark wie S&P 500). Ausstieg, wenn der Schlusskurs den Stop (3 \u00d7 mittlere Tagesbewegung unter Einstieg) unterschreitet, oder am Tag nach einem Wechsel auf ROT. Ungehebelt, ohne Geb\u00fchren und Steuern.",
       "metalle": {
         "GOLD": {
@@ -5960,7 +5972,7 @@
           "schlechtester_pct": -3.99,
           "schnitt_tage": 54.7,
           "gesamt_pct": 48.06,
-          "kaufen_und_halten_pct": 38.17,
+          "kaufen_und_halten_pct": 35.05,
           "investiert_pct": 58.0
         },
         "SILBER": {
@@ -6031,7 +6043,7 @@
           "schlechtester_pct": -7.82,
           "schnitt_tage": 43.9,
           "gesamt_pct": 61.33,
-          "kaufen_und_halten_pct": 36.83,
+          "kaufen_und_halten_pct": 34.66,
           "investiert_pct": 55.0
         }
       }
@@ -6039,7 +6051,6 @@
     "gold_silber_ratio": 86.0,
     "chart": {
       "daten": [
-        "2026-06-29",
         "2026-06-30",
         "2026-07-01",
         "2026-07-02",
@@ -6164,7 +6175,8 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-28"
       ],
       "reihen": [
         {
@@ -6172,131 +6184,131 @@
           "label": "Gold",
           "werte": [
             100.0,
-            99.99,
-            101.08,
-            102.15,
-            103.18,
-            102.93,
-            101.08,
-            102.52,
-            101.85,
-            99.18,
-            100.76,
-            100.32,
-            98.84,
-            99.5,
-            99.43,
-            100.93,
-            102.8,
-            100.28,
-            100.79,
+            101.09,
+            102.16,
+            103.19,
+            102.94,
+            101.09,
+            102.53,
+            101.86,
+            99.19,
+            100.77,
+            100.33,
+            98.85,
+            99.51,
+            99.44,
             100.94,
+            102.81,
+            100.29,
+            100.8,
+            100.95,
             100.0,
-            99.94,
-            101.52,
-            101.69,
-            101.28,
-            102.82,
-            106.59,
-            106.45,
-            108.93,
-            109.43,
-            109.96,
-            110.61,
-            109.45,
-            109.86,
-            110.77,
-            109.45,
-            112.54,
-            113.18,
-            115.89,
-            116.31,
-            116.23,
-            115.21,
-            115.48,
-            112.16,
-            110.96,
-            108.85,
-            109.3,
-            112.4,
-            110.84,
-            109.91,
-            110.44,
-            109.12,
-            109.16,
-            107.75,
-            107.28,
-            108.63,
-            108.93,
-            109.56,
-            108.54,
-            108.36,
-            106.92,
-            106.42,
-            106.99,
-            103.21,
-            103.49,
-            103.66,
-            104.05,
-            103.06,
-            102.92,
+            99.95,
+            101.53,
+            101.7,
+            101.29,
+            102.83,
+            106.6,
+            106.47,
+            108.94,
+            109.44,
+            109.97,
+            110.62,
+            109.46,
+            109.87,
+            110.78,
+            109.46,
+            112.55,
+            113.2,
+            115.9,
+            116.33,
+            116.24,
+            115.22,
+            115.49,
+            112.17,
+            110.97,
+            108.86,
+            109.31,
+            112.42,
+            110.85,
+            109.92,
+            110.45,
+            109.13,
+            109.17,
+            107.76,
+            107.29,
+            108.64,
+            108.94,
+            109.57,
+            108.55,
+            108.37,
+            106.93,
+            106.43,
+            107.0,
+            103.22,
+            103.5,
             103.67,
-            102.52,
-            102.92,
-            104.39,
-            103.76,
-            103.43,
-            101.71,
-            103.25,
-            103.52,
-            103.0,
-            102.57,
-            102.75,
-            100.53,
-            99.23,
-            99.99,
-            100.88,
-            100.31,
-            99.81,
-            96.53,
-            98.28,
-            97.56,
-            100.84,
-            101.85,
+            104.06,
+            103.07,
+            102.93,
+            103.68,
+            102.53,
+            102.93,
+            104.4,
+            103.77,
+            103.44,
+            101.72,
+            103.26,
+            103.53,
+            103.01,
+            102.58,
+            102.76,
+            100.54,
+            99.24,
+            100.0,
             100.89,
-            101.87,
-            99.78,
-            99.05,
-            96.2,
-            96.22,
-            95.4,
-            95.67,
-            92.65,
-            91.25,
-            87.04,
+            100.32,
+            99.82,
+            96.54,
+            98.29,
+            97.57,
+            100.85,
+            101.86,
+            100.9,
+            101.88,
+            99.79,
+            99.06,
+            96.21,
+            96.23,
+            95.41,
+            95.68,
+            92.66,
+            91.26,
+            87.05,
             90.41,
-            88.19,
-            87.54,
-            90.11,
-            90.76,
-            89.82,
-            91.1,
-            93.36,
-            93.67,
-            93.71,
-            94.01,
-            94.13,
-            92.74,
-            92.69,
-            91.35,
-            92.55,
-            90.09,
+            88.2,
+            87.55,
+            90.12,
+            90.77,
+            89.83,
+            91.11,
+            93.37,
+            93.68,
+            93.72,
+            94.02,
+            94.14,
+            92.75,
+            92.7,
+            91.36,
+            92.56,
+            90.1,
             92.47,
-            91.06,
-            90.02,
-            89.31,
-            89.59,
-            90.29
+            91.07,
+            90.03,
+            89.32,
+            89.6,
+            90.3,
+            89.14
           ]
         },
         {
@@ -6304,131 +6316,131 @@
           "label": "Silber",
           "werte": [
             100.0,
-            102.24,
-            103.28,
-            104.24,
-            106.44,
-            104.74,
-            99.98,
-            103.79,
-            102.81,
-            99.07,
-            101.03,
-            98.17,
-            96.09,
+            101.02,
+            101.96,
+            104.11,
+            102.44,
+            97.79,
+            101.51,
+            100.56,
+            96.9,
+            98.81,
+            96.02,
+            93.98,
+            94.22,
+            95.5,
+            98.92,
+            100.91,
+            97.18,
+            98.62,
+            98.31,
             96.33,
-            97.64,
-            101.13,
-            103.17,
-            99.35,
-            100.83,
-            100.51,
-            98.49,
-            99.46,
-            101.1,
-            99.0,
-            99.13,
-            103.23,
-            106.75,
-            105.61,
-            108.86,
-            111.91,
-            111.33,
-            112.69,
-            111.51,
-            111.71,
-            113.66,
-            109.91,
-            112.99,
-            116.93,
-            119.41,
-            117.82,
-            117.98,
-            116.87,
-            119.35,
-            115.16,
-            113.83,
-            111.08,
-            111.26,
-            115.12,
-            113.53,
-            113.96,
+            97.29,
+            98.89,
+            96.83,
+            96.96,
+            100.97,
+            104.41,
+            103.3,
+            106.48,
+            109.46,
+            108.9,
+            110.22,
+            109.07,
+            109.27,
+            111.17,
+            107.51,
+            110.52,
+            114.37,
             116.79,
-            110.5,
-            110.97,
-            109.18,
-            108.7,
-            110.51,
-            112.54,
-            114.41,
-            113.15,
-            113.33,
+            115.24,
+            115.4,
+            114.31,
+            116.73,
+            112.64,
+            111.34,
+            108.64,
+            108.82,
+            112.6,
+            111.05,
+            111.47,
+            114.23,
+            108.08,
+            108.54,
+            106.79,
+            106.32,
+            108.09,
+            110.08,
+            111.9,
             110.67,
-            109.08,
-            110.43,
-            105.23,
-            104.29,
-            103.31,
-            104.38,
-            103.1,
-            104.63,
-            105.14,
-            102.96,
-            101.53,
-            104.29,
-            103.38,
-            101.69,
-            95.49,
-            97.7,
-            97.97,
-            97.94,
-            99.19,
-            98.71,
-            94.14,
-            92.33,
-            93.01,
-            93.33,
-            91.89,
-            89.71,
-            84.4,
-            87.19,
-            85.24,
-            89.59,
-            89.79,
-            89.05,
-            90.35,
-            87.84,
-            89.18,
-            85.9,
-            84.28,
-            80.42,
-            81.29,
-            77.35,
-            76.18,
-            70.54,
-            74.17,
-            70.06,
-            68.85,
-            74.2,
-            73.77,
-            73.57,
-            76.04,
-            78.94,
-            78.53,
-            76.72,
+            110.85,
+            108.25,
+            106.69,
+            108.02,
+            102.93,
+            102.0,
+            101.04,
+            102.1,
+            100.84,
+            102.34,
+            102.84,
+            100.71,
+            99.31,
+            102.01,
+            101.12,
+            99.47,
+            93.4,
+            95.56,
+            95.83,
+            95.79,
+            97.02,
+            96.54,
+            92.08,
+            90.31,
+            90.97,
+            91.28,
+            89.88,
+            87.75,
+            82.55,
+            85.28,
+            83.37,
+            87.63,
+            87.82,
+            87.1,
+            88.38,
+            85.92,
+            87.23,
+            84.02,
+            82.44,
+            78.66,
+            79.51,
+            75.66,
+            74.51,
+            68.99,
+            72.54,
+            68.53,
+            67.34,
+            72.58,
+            72.16,
+            71.96,
+            74.38,
             77.22,
-            78.16,
-            75.47,
-            74.42,
-            71.73,
-            73.81,
-            71.13,
-            74.47,
-            73.48,
-            72.07,
-            70.44,
-            71.27,
-            72.92
+            76.81,
+            75.04,
+            75.53,
+            76.44,
+            73.82,
+            72.79,
+            70.16,
+            72.19,
+            69.57,
+            72.84,
+            71.87,
+            70.49,
+            68.9,
+            69.71,
+            71.33,
+            70.37
           ]
         },
         {
@@ -6436,131 +6448,131 @@
           "label": "Goldminen (GDX)",
           "werte": [
             100.0,
-            99.7,
-            99.19,
-            103.63,
-            104.04,
+            99.5,
+            103.95,
+            104.36,
+            100.41,
+            97.46,
+            100.44,
             100.11,
-            97.16,
-            100.13,
-            99.8,
-            96.95,
-            98.94,
-            97.78,
-            94.34,
-            94.24,
-            93.47,
-            98.03,
-            101.32,
-            99.13,
-            99.41,
-            100.07,
-            98.06,
-            97.21,
-            101.45,
-            97.91,
-            100.49,
-            102.96,
-            110.57,
-            110.89,
-            118.78,
-            119.57,
-            119.08,
-            120.19,
-            116.64,
-            118.88,
-            121.42,
-            117.53,
-            128.61,
-            131.94,
-            135.87,
-            136.81,
-            139.43,
-            135.33,
-            137.01,
-            131.67,
-            130.17,
-            125.09,
+            97.24,
+            99.24,
+            98.08,
+            94.63,
+            94.53,
+            93.76,
+            98.33,
+            101.63,
+            99.43,
+            99.71,
+            100.37,
+            98.36,
+            97.51,
+            101.76,
+            98.21,
+            100.8,
+            103.27,
+            110.91,
+            111.23,
+            119.14,
+            119.93,
+            119.44,
+            120.56,
+            116.99,
+            119.24,
+            121.79,
+            117.89,
             129.0,
-            134.1,
-            131.16,
-            130.03,
-            131.43,
-            126.89,
-            128.3,
-            124.39,
-            124.38,
-            122.62,
-            126.74,
-            126.16,
-            124.78,
-            129.27,
-            123.63,
-            122.03,
-            122.71,
-            116.13,
-            117.69,
-            116.01,
+            132.34,
+            136.29,
+            137.23,
+            139.85,
+            135.75,
+            137.43,
+            132.07,
+            130.56,
+            125.47,
+            129.4,
+            134.51,
+            131.56,
+            130.43,
+            131.84,
+            127.28,
+            128.69,
+            124.77,
+            124.76,
+            123.0,
+            127.13,
+            126.55,
+            125.16,
+            129.66,
+            124.0,
+            122.4,
+            123.09,
+            116.49,
+            118.05,
+            116.37,
+            114.96,
+            116.34,
+            115.86,
+            116.93,
+            113.27,
+            114.94,
+            118.33,
+            117.34,
+            115.63,
+            110.54,
+            115.33,
+            116.25,
             114.61,
-            115.99,
-            115.51,
-            116.57,
-            112.92,
-            114.59,
-            117.97,
-            116.98,
-            115.27,
-            110.2,
-            114.98,
-            115.9,
-            114.26,
-            113.77,
-            114.59,
-            107.94,
-            105.97,
-            107.06,
-            109.92,
-            110.93,
-            107.47,
+            114.12,
+            114.94,
+            108.27,
+            106.3,
+            107.38,
+            110.26,
+            111.27,
+            107.79,
+            102.17,
+            104.9,
+            102.85,
+            112.11,
+            113.65,
+            116.1,
+            121.22,
+            114.63,
+            112.94,
+            108.47,
+            108.2,
+            104.64,
+            105.46,
+            99.17,
+            95.43,
+            90.66,
+            96.49,
+            94.59,
+            97.93,
+            104.94,
+            103.37,
+            103.57,
+            105.47,
+            107.45,
+            109.82,
+            108.95,
+            108.01,
+            111.69,
+            104.03,
+            104.52,
+            100.61,
+            101.35,
+            100.44,
+            102.4,
+            102.15,
+            102.43,
             101.86,
-            104.59,
-            102.54,
-            111.77,
-            113.31,
-            115.75,
-            120.85,
-            114.28,
-            112.59,
-            108.14,
-            107.88,
-            104.32,
-            105.14,
-            98.86,
-            95.14,
-            90.38,
-            96.19,
-            94.3,
-            97.63,
-            104.62,
-            103.05,
-            103.25,
-            105.15,
-            107.12,
-            109.49,
-            108.62,
-            107.68,
-            111.35,
-            103.71,
-            104.2,
-            100.3,
-            101.04,
-            100.13,
-            102.09,
-            101.84,
-            102.11,
-            101.55,
-            103.06,
-            103.78
+            103.38,
+            104.1,
+            104.1
           ]
         },
         {
@@ -6568,131 +6580,131 @@
           "label": "S&P 500",
           "werte": [
             100.0,
-            100.78,
-            100.64,
-            100.51,
-            101.39,
-            100.91,
-            100.59,
-            101.45,
-            101.88,
+            99.86,
+            99.73,
+            100.6,
+            100.13,
+            99.82,
+            100.66,
             101.1,
-            101.46,
-            101.86,
-            101.31,
-            100.31,
-            100.15,
-            100.98,
-            100.87,
-            99.62,
-            99.72,
-            99.74,
-            99.98,
-            98.44,
+            100.32,
+            100.68,
+            101.08,
+            100.53,
+            99.53,
+            99.37,
+            100.2,
             100.09,
-            100.81,
-            102.25,
-            104.09,
-            103.89,
-            103.72,
-            104.35,
-            104.32,
-            103.99,
-            104.25,
-            104.98,
-            104.77,
-            104.27,
-            103.57,
-            103.79,
-            102.91,
-            103.34,
-            103.03,
-            103.36,
-            103.38,
-            104.06,
-            103.83,
-            103.52,
-            102.8,
-            103.26,
-            104.34,
-            103.94,
-            103.37,
-            102.89,
-            102.27,
-            103.14,
-            102.68,
-            102.21,
-            101.76,
-            102.91,
-            103.05,
-            104.65,
-            104.63,
-            103.88,
-            103.79,
-            104.35,
-            103.58,
-            103.39,
-            103.17,
-            103.36,
-            104.12,
-            104.83,
-            105.4,
-            105.15,
-            104.7,
-            105.33,
-            105.27,
-            105.26,
-            104.12,
-            104.41,
-            103.26,
-            103.7,
-            104.04,
-            104.59,
-            103.35,
-            102.81,
-            103.55,
-            104.13,
-            104.48,
-            104.09,
-            102.24,
-            101.75,
-            102.05,
-            103.74,
-            99.17,
-            99.48,
-            101.83,
+            98.85,
+            98.95,
+            98.97,
+            99.21,
+            97.68,
+            99.32,
+            100.03,
             101.46,
-            102.79,
-            102.43,
-            102.06,
-            100.11,
-            99.09,
-            98.79,
-            96.85,
-            93.32,
-            97.72,
-            97.24,
+            103.29,
+            103.08,
+            102.92,
+            103.55,
+            103.52,
+            103.19,
+            103.44,
+            104.17,
+            103.96,
+            103.47,
+            102.77,
+            102.98,
+            102.12,
+            102.54,
+            102.24,
+            102.56,
+            102.59,
+            103.26,
+            103.02,
+            102.72,
+            102.01,
+            102.46,
+            103.54,
+            103.14,
+            102.57,
+            102.09,
+            101.48,
+            102.35,
+            101.89,
+            101.42,
+            100.97,
+            102.12,
+            102.25,
+            103.84,
+            103.82,
+            103.07,
+            102.99,
+            103.55,
+            102.78,
+            102.59,
+            102.38,
+            102.56,
+            103.32,
+            104.02,
+            104.59,
+            104.34,
+            103.89,
+            104.52,
+            104.45,
+            104.44,
+            103.31,
+            103.61,
+            102.46,
+            102.89,
+            103.24,
+            103.78,
+            102.56,
+            102.02,
+            102.75,
+            103.32,
+            103.68,
+            103.28,
+            101.45,
+            100.96,
+            101.27,
+            102.94,
+            98.4,
+            98.71,
+            101.04,
+            100.67,
+            102.0,
+            101.64,
+            101.27,
+            99.33,
+            98.32,
+            98.02,
+            96.1,
+            92.6,
             96.96,
-            98.53,
-            99.16,
-            99.98,
-            99.96,
-            100.0,
-            98.5,
-            97.56,
-            98.0,
-            98.05,
-            95.18,
-            95.42,
-            94.35,
-            93.16,
-            94.18,
+            96.49,
+            96.21,
+            97.77,
+            98.39,
+            99.21,
+            99.19,
+            99.23,
+            97.74,
+            96.81,
+            97.24,
             97.29,
-            98.73,
-            99.28,
+            94.44,
+            94.68,
+            93.62,
+            92.44,
+            93.45,
+            96.54,
+            97.97,
+            98.52,
+            98.14,
             98.91,
-            99.68,
-            100.47
+            99.69,
+            99.69
           ]
         }
       ]
