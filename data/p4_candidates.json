@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-25T14:00:38Z",
-  "run_date": "2026-12-25",
+  "generated_at_utc": "2026-12-28T14:01:54Z",
+  "run_date": "2026-12-28",
   "regime": "RISK-ON",
   "candidates": [
     {
       "ticker": "GD",
       "name": "General Dynamics",
       "sector": "Defense",
-      "score": 87.0,
+      "score": 88.0,
       "feed_score": 87.0,
-      "score_korrektur": 0,
+      "score_korrektur": 1,
       "stufe": "Kauf – hohe Qualität",
       "ampel": {
         "kapitalfluss": "gelb",
@@ -17,22 +17,22 @@
         "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 356.15,
+        "einstieg_eur": 356.53,
         "einstieg_typ": "am aktuellen Kurs",
-        "stop_eur": 344.09,
+        "stop_eur": 344.46,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 6,
-        "kapitalbedarf_eur": 2137.0,
+        "kapitalbedarf_eur": 2139.0,
         "risiko_eur": 72.0
       },
       "news": {
-        "positiv": 0,
+        "positiv": 1,
         "negativ": 0,
-        "wichtigste": "Morgan Stanley stuft General Dynamics doppelt von „Overweight“ auf „Underweight“ ab und senkt das Kursziel von 480 auf 400 US-Dollar – geringeres Wachstum als bei anderen Rüstungskonzernen, wenig Raketen-Geschäft"
+        "wichtigste": "Kanada vergibt 18 Munitionsaufträge über zusammen 141,1 Mio. US-Dollar ohne Ausschreibung an die kanadische Tochter von General Dynamics"
       },
       "bulltrap_flags": [],
       "earnings": "2027-01-27",
-      "begruendung": "Höchster Score: Trendkontext, Setup, Optionsflow und CRV je 100; am schwächsten Sektorstärke (72) und relative Stärke (76). Kurs 2,62 % über der SMA20, Einstieg am aktuellen Kurs. Die Doppelabstufung durch Morgan Stanley (16.12.) liegt außerhalb des 3-Tage-Fensters, keine Korrektur."
+      "begruendung": "Höchster Score: Trendkontext, Setup, Optionsflow und CRV je 100; am schwächsten Sektorstärke (72) und relative Stärke (76). Kurs 2,62 % über der SMA20, Einstieg am aktuellen Kurs (Schluss 24.12.). News-Korrektur +1 (18 Munitionsaufträge aus Kanada über 141,1 Mio. US-Dollar). Die Doppelabstufung durch Morgan Stanley (16.12.) liegt außerhalb des 3-Tage-Fensters."
     },
     {
       "ticker": "FTNT",
@@ -48,12 +48,12 @@
         "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 162.06,
+        "einstieg_eur": 162.23,
         "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 143.8,
+        "stop_eur": 143.95,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 4,
-        "kapitalbedarf_eur": 648.0,
+        "kapitalbedarf_eur": 649.0,
         "risiko_eur": 73.0
       },
       "news": {
@@ -66,15 +66,15 @@
         "Abstand SMA50 > 15 %"
       ],
       "earnings": "2027-02-04",
-      "begruendung": "Relative Stärke, Trendkontext, Sektorstärke und Optionsflow je 100, aber Setup und CRV 0. Kurs 16,50 % über der SMA20 mit zwei Bulltrap-Flags – überdehnt, Wiedereinstieg erst an der SMA20 (162,06 €). Keine News-Korrektur."
+      "begruendung": "Relative Stärke, Trendkontext, Sektorstärke und Optionsflow je 100, aber Setup und CRV 0. Kurs 16,50 % über der SMA20 mit zwei Bulltrap-Flags – überdehnt, Wiedereinstieg erst an der SMA20 (162,23 €). Keine News-Korrektur."
     },
     {
       "ticker": "MA",
       "name": "Mastercard",
       "sector": "Payments",
-      "score": 74.8,
+      "score": 73.8,
       "feed_score": 73.8,
-      "score_korrektur": 1,
+      "score_korrektur": 0,
       "stufe": "Kauf – solide",
       "ampel": {
         "kapitalfluss": "gelb",
@@ -82,53 +82,22 @@
         "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 620.18,
+        "einstieg_eur": 620.84,
         "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 598.87,
+        "stop_eur": 599.51,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 3,
-        "kapitalbedarf_eur": 1861.0,
+        "kapitalbedarf_eur": 1863.0,
         "risiko_eur": 64.0
       },
       "news": {
-        "positiv": 1,
+        "positiv": 0,
         "negativ": 0,
         "wichtigste": "Mastercard SpendingPulse: US-Weihnachtsumsätze +5,7 % und damit über der eigenen Prognose von 5,5 %"
       },
       "bulltrap_flags": [],
       "earnings": "2027-01-28",
-      "begruendung": "Trendkontext und Optionsflow (jetzt bullisch) je 100, Kapitalfluss 80; am schwächsten CRV (0) sowie relative Stärke und Setup (je 65). Kurs 3,24 % über der SMA20, daher Limit an der SMA20 (620,18 €). News-Korrektur +1 (US-Weihnachtsumsätze laut SpendingPulse +5,7 %)."
-    },
-    {
-      "ticker": "LMT",
-      "name": "Lockheed Martin",
-      "sector": "Defense",
-      "score": 73.6,
-      "feed_score": 72.6,
-      "score_korrektur": 1,
-      "stufe": "Kauf – solide",
-      "ampel": {
-        "kapitalfluss": "gelb",
-        "trendkontext": "gelb",
-        "optionsflow": "gelb"
-      },
-      "levels": {
-        "einstieg_eur": 583.55,
-        "einstieg_typ": "am aktuellen Kurs",
-        "stop_eur": 559.96,
-        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 3,
-        "kapitalbedarf_eur": 1751.0,
-        "risiko_eur": 71.0
-      },
-      "news": {
-        "positiv": 2,
-        "negativ": 1,
-        "wichtigste": "Lockheed Martin erhält eine Vertragsänderung über 192,8 Mio. US-Dollar für Umbau und Nachrüstung des F-35-Kampfjets, Laufzeit bis Juni 2033"
-      },
-      "bulltrap_flags": [],
-      "earnings": "2027-01-26",
-      "begruendung": "Setup und CRV je 100, Kapitalfluss 80; am schwächsten Trendkontext und Optionsflow (je 50). Kurs 2,51 % über der SMA20, Einstieg am aktuellen Kurs. News-Korrektur +1: Aufträge für F-35 und Aegis gegen den von Belgien verschobenen F-35-Kauf."
+      "begruendung": "Trendkontext und Optionsflow je 100, Kapitalfluss 80; am schwächsten CRV (0) sowie relative Stärke und Setup (je 65). Kurs 3,24 % über der SMA20, daher Limit an der SMA20 (620,84 €). Die Meldung zu den US-Weihnachtsumsätzen (22.12.) liegt außerhalb des 3-Tage-Fensters, keine Korrektur."
     },
     {
       "ticker": "UPS",
@@ -144,12 +113,12 @@
         "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 107.53,
+        "einstieg_eur": 107.65,
         "einstieg_typ": "am aktuellen Kurs",
-        "stop_eur": 102.76,
+        "stop_eur": 102.87,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 15,
-        "kapitalbedarf_eur": 1613.0,
+        "kapitalbedarf_eur": 1615.0,
         "risiko_eur": 72.0
       },
       "news": {
@@ -159,7 +128,7 @@
       },
       "bulltrap_flags": [],
       "earnings": "2027-01-26",
-      "begruendung": "Setup, Optionsflow und CRV je 100; am schwächsten Sektorstärke (39, Transportation Rang 12) und Trendkontext (50). Kurs 1,98 % über der SMA20, Einstieg am aktuellen Kurs. Keine News-Signale im Feed; eigene Suche ohne Ausschlussgrund (Bestellung von 20 Boeing 777 am 17.12., Abstufung durch JPMorgan am 10.12.), keine Korrektur."
+      "begruendung": "Setup, Optionsflow und CRV je 100; am schwächsten Sektorstärke (39, Transportation Rang 12) und Trendkontext (50). Kurs 1,98 % über der SMA20, Einstieg am aktuellen Kurs (Schluss 24.12.). Keine News-Signale im Feed; eigene Suche ohne Ausschlussgrund, keine Korrektur."
     },
     {
       "ticker": "AMZN",
@@ -175,12 +144,12 @@
         "optionsflow": "gelb"
       },
       "levels": {
-        "einstieg_eur": 242.55,
+        "einstieg_eur": 242.81,
         "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 231.1,
+        "stop_eur": 231.35,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 6,
-        "kapitalbedarf_eur": 1455.0,
+        "kapitalbedarf_eur": 1457.0,
         "risiko_eur": 69.0
       },
       "news": {
@@ -190,46 +159,46 @@
       },
       "bulltrap_flags": [],
       "earnings": "2027-02-04",
-      "begruendung": "Trendkontext 100, relative Stärke 99, Kapitalfluss 80; am schwächsten CRV (0) sowie Sektorstärke und Optionsflow (je 50). Kurs 5,59 % über der SMA20, daher Limit an der SMA20 (242,55 €). Keine News-Korrektur."
+      "begruendung": "Trendkontext 100, relative Stärke 99, Kapitalfluss 80; am schwächsten CRV (0) sowie Sektorstärke und Optionsflow (je 50). Kurs 5,59 % über der SMA20, daher Limit an der SMA20 (242,81 €). Keine News-Korrektur."
     },
     {
-      "ticker": "V",
-      "name": "Visa",
-      "sector": "Payments",
-      "score": 72.3,
-      "feed_score": 70.3,
-      "score_korrektur": 2,
+      "ticker": "LMT",
+      "name": "Lockheed Martin",
+      "sector": "Defense",
+      "score": 72.6,
+      "feed_score": 72.6,
+      "score_korrektur": 0,
       "stufe": "Kauf – solide",
       "ampel": {
         "kapitalfluss": "gelb",
-        "trendkontext": "gruen",
+        "trendkontext": "gelb",
         "optionsflow": "gelb"
       },
       "levels": {
-        "einstieg_eur": 402.76,
-        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 389.03,
+        "einstieg_eur": 584.18,
+        "einstieg_typ": "am aktuellen Kurs",
+        "stop_eur": 560.56,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 5,
-        "kapitalbedarf_eur": 2014.0,
-        "risiko_eur": 69.0
+        "stueck": 3,
+        "kapitalbedarf_eur": 1753.0,
+        "risiko_eur": 71.0
       },
       "news": {
-        "positiv": 2,
+        "positiv": 0,
         "negativ": 0,
-        "wichtigste": "Visa verlängert die Partnerschaft mit dem Händler PriceSmart und bleibt exklusives Zahlungsnetz für dessen Kartenprogramm in neun Ländern"
+        "wichtigste": "Lockheed Martin erhält eine Vertragsänderung über 192,8 Mio. US-Dollar für Umbau und Nachrüstung des F-35-Kampfjets, Laufzeit bis Juni 2033"
       },
       "bulltrap_flags": [],
       "earnings": "2027-01-26",
-      "begruendung": "Wieder wählbar: Optionsflow neutral statt bärisch. Trendkontext 100, Kapitalfluss 80, relative Stärke 72; am schwächsten CRV (0) und Optionsflow (50). Kurs 3,75 % über der SMA20, daher Limit an der SMA20 (402,76 €). News-Korrektur +2 (Partnerschaft mit PriceSmart verlängert, US-Weihnachtsausgaben +5 %)."
+      "begruendung": "Setup und CRV je 100, Kapitalfluss 80; am schwächsten Trendkontext und Optionsflow (je 50). Kurs 2,51 % über der SMA20, Einstieg am aktuellen Kurs (Schluss 24.12.). Die Meldungen vom 22./23.12. liegen außerhalb des 3-Tage-Fensters, keine Korrektur. Zweiter Defense-Titel neben General Dynamics – max. 2 Positionen je Sektor."
     },
     {
       "ticker": "PANW",
       "name": "Palo Alto Networks",
       "sector": "Cybersecurity",
-      "score": 69.8,
+      "score": 70.8,
       "feed_score": 70.8,
-      "score_korrektur": -1,
+      "score_korrektur": 0,
       "stufe": "Überdehnt – auf Rücksetzer warten",
       "ampel": {
         "kapitalfluss": "gelb",
@@ -237,17 +206,17 @@
         "optionsflow": "gelb"
       },
       "levels": {
-        "einstieg_eur": 421.45,
+        "einstieg_eur": 421.9,
         "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 380.14,
+        "stop_eur": 380.54,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 1,
-        "kapitalbedarf_eur": 421.0,
+        "kapitalbedarf_eur": 422.0,
         "risiko_eur": 41.0
       },
       "news": {
         "positiv": 0,
-        "negativ": 1,
+        "negativ": 0,
         "wichtigste": "Palo Alto Networks kauft mit Terra erneut ein Sicherheitsunternehmen zu – Abschluss in der ersten Jahreshälfte 2027 erwartet"
       },
       "bulltrap_flags": [
@@ -255,14 +224,14 @@
         "Abstand SMA50 > 15 %"
       ],
       "earnings": "2027-02-16",
-      "begruendung": "Trendkontext und Sektorstärke je 100, relative Stärke 99, aber Setup und CRV 0. Kurs 11,02 % über der SMA20 mit zwei Bulltrap-Flags – überdehnt, Limit an der SMA20 (421,45 €). News-Korrektur −1 (Michael Burry wettet auf fallende Kurse)."
+      "begruendung": "Trendkontext und Sektorstärke je 100, relative Stärke 99, aber Setup und CRV 0. Kurs 11,02 % über der SMA20 mit zwei Bulltrap-Flags – überdehnt, Limit an der SMA20 (421,90 €). Keine News-Korrektur."
     },
     {
-      "ticker": "TMO",
-      "name": "Thermo Fisher Scientific",
-      "sector": "MedTech",
-      "score": 67.1,
-      "feed_score": 67.1,
+      "ticker": "V",
+      "name": "Visa",
+      "sector": "Payments",
+      "score": 70.3,
+      "feed_score": 70.3,
       "score_korrektur": 0,
       "stufe": "Kauf – solide",
       "ampel": {
@@ -271,22 +240,53 @@
         "optionsflow": "gelb"
       },
       "levels": {
-        "einstieg_eur": 652.0,
+        "einstieg_eur": 403.2,
         "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 617.31,
+        "stop_eur": 389.45,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 2,
-        "kapitalbedarf_eur": 1304.0,
+        "stueck": 5,
+        "kapitalbedarf_eur": 2016.0,
         "risiko_eur": 69.0
       },
       "news": {
         "positiv": 0,
         "negativ": 0,
-        "wichtigste": "Truist nimmt Thermo Fisher Scientific mit „Buy“ und Kursziel 825 US-Dollar in die Bewertung auf (rund 16 % Aufwärtspotenzial)"
+        "wichtigste": "Visa verlängert die Partnerschaft mit dem Händler PriceSmart und bleibt exklusives Zahlungsnetz für dessen Kartenprogramm in neun Ländern"
       },
       "bulltrap_flags": [],
-      "earnings": "2027-01-28",
-      "begruendung": "Trendkontext 100, Kapitalfluss 80, Setup 65; am schwächsten CRV (0) und Optionsflow (50, zuletzt noch bärisch). Kurs 4,33 % über der SMA20, daher Limit an der SMA20 (652,00 €). Kaufempfehlung von Truist (21.12.) liegt außerhalb des 3-Tage-Fensters, keine Korrektur."
+      "earnings": "2027-01-26",
+      "begruendung": "Trendkontext 100, Kapitalfluss 80, relative Stärke 72; am schwächsten CRV (0) und Optionsflow (50). Kurs 3,75 % über der SMA20, daher Limit an der SMA20 (403,20 €). Die letzten positiven Meldungen (bis 24.12.) liegen außerhalb des 3-Tage-Fensters, keine Korrektur."
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "sector": "Cybersecurity",
+      "score": 67.0,
+      "feed_score": 67.0,
+      "score_korrektur": 0,
+      "stufe": "Kauf – solide",
+      "ampel": {
+        "kapitalfluss": "gelb",
+        "trendkontext": "gelb",
+        "optionsflow": "gruen"
+      },
+      "levels": {
+        "einstieg_eur": 228.86,
+        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
+        "stop_eur": 204.23,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 3,
+        "kapitalbedarf_eur": 687.0,
+        "risiko_eur": 74.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": "Investor Michael Burry wettet auf fallende Kurse bei CrowdStrike"
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-03-02",
+      "begruendung": "Neu unter den Top 10, weil Thermo Fisher Scientific wegen bärischem Optionsflow ausscheidet. Sektorstärke und Optionsflow je 100, Kapitalfluss 80; am schwächsten CRV (0) und Setup (30). Kurs 6,08 % über der SMA20, daher Limit an der SMA20 (228,86 €). Keine News-Korrektur."
     },
     {
       "ticker": "PGR",
@@ -302,12 +302,12 @@
         "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 215.25,
+        "einstieg_eur": 215.48,
         "einstieg_typ": "am aktuellen Kurs",
-        "stop_eur": 207.15,
+        "stop_eur": 207.38,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 9,
-        "kapitalbedarf_eur": 1937.0,
+        "kapitalbedarf_eur": 1939.0,
         "risiko_eur": 73.0
       },
       "news": {
@@ -317,7 +317,7 @@
       },
       "bulltrap_flags": [],
       "earnings": "2027-01-27",
-      "begruendung": "Trendkontext, Setup, Optionsflow und CRV je 100, aber Sektorstärke 0 (Insurance letzter Rang) und relative Stärke 28. Kurs 1,26 % über der SMA20, Einstieg am aktuellen Kurs. Keine News-Signale im Feed; eigene Suche: Novembergewinn −38 % zum Vorjahr (Meldung vom 16.12., u. a. Wertpapierverluste), aber keine Gewinnwarnung gefunden – kein Ausschluss, keine Korrektur."
+      "begruendung": "Trendkontext, Setup, Optionsflow und CRV je 100, aber Sektorstärke 0 (Insurance letzter Rang) und relative Stärke 28. Kurs 1,26 % über der SMA20, Einstieg am aktuellen Kurs (Schluss 24.12.). Keine News-Signale im Feed; eigene Suche: Progressive kauft Fetch Pet Insurance für rund 1,2 Mrd. US-Dollar (18.12.) – als Käufer kein Ausschlussgrund, keine Korrektur."
     }
   ],
   "ausgeschlossen": [
@@ -330,8 +330,8 @@
       "grund": "Optionsflow bärisch (Feed-Score 65,1)"
     },
     {
-      "name": "Northrop Grumman",
-      "grund": "Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien (Feed-Score 60,7)"
+      "name": "Thermo Fisher Scientific",
+      "grund": "Optionsflow bärisch (Feed-Score 62,1)"
     }
   ]
 }
