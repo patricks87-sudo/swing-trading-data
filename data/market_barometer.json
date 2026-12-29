@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-29T16:16:56Z",
+  "generated_at_utc": "2026-12-29T16:47:21Z",
   "status": "RISK-OFF",
-  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt (Nasdaq 2,79 % über SMA20, VIX 15,63, 72 % der Watchlist im 5-Tage-Plus), nicht erfüllt: S&P 500 0,13 % unter SMA50 und nur 44 % der Watchlist über SMA50; Override S&P 500 0,18 % unter SMA200 → 0 neue Positionen. P4 und P5 standen noch auf RISK-ON (S&P 500 bei P5 nur 0,02 % über SMA200). Seit Eröffnung S&P 500 −0,18 %; gegenüber Vortag S&P 500 −0,29 %, Nasdaq −0,13 %, Russell 2000 −0,23 %, Halbleiter (SOXX) −1,04 %. 18 Titel im Plus, 32 im Minus. Hold-Test: 3 von 10 Kandidaten bestanden, 5 teilweise, 2 nicht bestanden. US-10J-Rendite 5,07 % (nur Info).",
-  "kurzbegruendung": "Gekippt auf RISK-OFF (3/5): S&P 500 0,18 % unter SMA200, keine neuen Positionen. Hold-Test: 3 von 10 bestanden.",
+  "begruendung": "RISK-OFF: 3/5 Kriterien erfüllt (Nasdaq 2,67 % über SMA20, VIX 15,61, 72 % der Watchlist im 5-Tage-Plus), nicht erfüllt: S&P 500 0,15 % unter SMA50 und nur 44 % der Watchlist über SMA50; Override S&P 500 0,20 % unter SMA200 → 0 neue Positionen. P4 und P5 standen noch auf RISK-ON, seit P5.5 gilt RISK-OFF. Gegenüber Vortag: S&P 500 −0,31 %, Nasdaq −0,25 %, Russell 2000 −0,29 %, Halbleiter (SOXX) −1,45 %. 15 Titel im Plus, 34 im Minus. US-10J-Rendite 5,06 % (nur Info).",
+  "kurzbegruendung": "RISK-OFF bestätigt (3/5): S&P 500 0,20 % unter SMA200, keine neuen Positionen. Kein Trade heute.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "positiv",
-      "kommentar": "Rang 1 (+4,60 % in 5 Tagen, +24,61 % in 20 Tagen). Heute: Fortinet +3,15 %, CrowdStrike +2,49 %, Palo Alto Networks +2,42 %, Zscaler +2,31 %. Hold-Test: CrowdStrike Bestanden (4/4), Fortinet Bestanden (4/4). Überdehnt: Palo Alto Networks, Fortinet. Second-Chance-Hinweis: Zscaler (65,7).",
+      "kommentar": "Rang 1 (+4,38 % in 5 Tagen, +24,35 % in 20 Tagen). Heute: Fortinet +2,94 %, CrowdStrike +2,31 %, Palo Alto Networks +2,17 %, Zscaler +2,08 %. Hold-Test: CrowdStrike Bestanden (4/4), Fortinet Bestanden (4/4). Überdehnt: Palo Alto Networks, Fortinet. Zscaler ist im Feed mit 65,5 Punkten „Kauf – solide“, war aber nicht in der heutigen P4-Auswahl.",
       "kandidaten": [
         {
           "name": "Fortinet",
@@ -28,20 +28,9 @@
       ]
     },
     {
-      "sektor": "Defense/Industrials",
-      "trend": "positiv",
-      "kommentar": "Rang 2 (+1,88 % in 5 Tagen, +5,15 % in 20 Tagen). Heute: RTX −0,47 %. Hold-Test: RTX Teilweise (2/4). Ausgeschlossen: RTX (Optionsflow bärisch).",
-      "kandidaten": [
-        {
-          "name": "RTX",
-          "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
       "sektor": "Industrials/Infrastructure",
       "trend": "positiv",
-      "kommentar": "Rang 3 (+2,18 % in 5 Tagen, +4,78 % in 20 Tagen). Heute: United Rentals −0,49 %. Ausgeschlossen: United Rentals (Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien).",
+      "kommentar": "Rang 2 (+2,37 % in 5 Tagen, +4,97 % in 20 Tagen). Heute: United Rentals −0,31 %. Ausgeschlossen: United Rentals (Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien).",
       "kandidaten": [
         {
           "name": "United Rentals",
@@ -50,9 +39,20 @@
       ]
     },
     {
+      "sektor": "Defense/Industrials",
+      "trend": "positiv",
+      "kommentar": "Rang 3 (+1,87 % in 5 Tagen, +5,14 % in 20 Tagen). Heute: RTX −0,48 %. Hold-Test: RTX Teilweise (2/4). Ausgeschlossen: RTX (Optionsflow bärisch).",
+      "kandidaten": [
+        {
+          "name": "RTX",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
       "sektor": "Payments",
       "trend": "positiv",
-      "kommentar": "Rang 4 (+3,42 % in 5 Tagen, +3,52 % in 20 Tagen). Heute: Mastercard +0,13 %, Visa −0,11 %. Hold-Test: Visa Nicht bestanden (1/4), Mastercard Teilweise (2/4).",
+      "kommentar": "Rang 4 (+3,48 % in 5 Tagen, +3,58 % in 20 Tagen). Heute: Mastercard +0,22 %, Visa −0,09 %. Hold-Test: Visa Nicht bestanden (1/4), Mastercard Teilweise (2/4).",
       "kandidaten": [
         {
           "name": "Mastercard",
@@ -67,7 +67,7 @@
     {
       "sektor": "Defense",
       "trend": "positiv",
-      "kommentar": "Rang 5 (+2,32 % in 5 Tagen, +3,88 % in 20 Tagen). Heute: Lockheed Martin +0,37 %, Northrop Grumman +0,33 %, General Dynamics +0,08 %. Hold-Test: General Dynamics Teilweise (3/4). Ausgeschlossen: Lockheed Martin (Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien), Northrop Grumman (Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien).",
+      "kommentar": "Rang 5 (+2,31 % in 5 Tagen, +3,87 % in 20 Tagen). Heute: Lockheed Martin +0,48 %, Northrop Grumman +0,27 %, General Dynamics +0,01 %. Hold-Test: General Dynamics Teilweise (3/4). Ausgeschlossen: Lockheed Martin (Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien), Northrop Grumman (Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien).",
       "kandidaten": [
         {
           "name": "General Dynamics",
@@ -86,7 +86,7 @@
     {
       "sektor": "MedTech",
       "trend": "positiv",
-      "kommentar": "Rang 6 (+1,16 % in 5 Tagen, +3,74 % in 20 Tagen). Heute: Thermo Fisher Scientific +0,06 %, Intuitive Surgical −0,05 %.",
+      "kommentar": "Rang 6 (+1,04 % in 5 Tagen, +3,63 % in 20 Tagen). Heute: Thermo Fisher Scientific −0,03 %, Intuitive Surgical −0,19 %.",
       "kandidaten": [
         {
           "name": "Thermo Fisher Scientific",
@@ -99,9 +99,24 @@
       ]
     },
     {
+      "sektor": "Energy",
+      "trend": "positiv",
+      "kommentar": "Rang 7 (+4,78 % in 5 Tagen, +1,06 % in 20 Tagen). Heute: ExxonMobil +0,87 %, Chevron +0,73 %.",
+      "kandidaten": [
+        {
+          "name": "Chevron",
+          "empfehlung": "Beobachten"
+        },
+        {
+          "name": "ExxonMobil",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
       "sektor": "Semiconductors/AI",
       "trend": "neutral",
-      "kommentar": "Rang 7 (−2,31 % in 5 Tagen, +5,86 % in 20 Tagen). Heute: Broadcom −0,12 %, Super Micro Computer −0,41 %, NVIDIA −0,43 %, Qualcomm −0,66 %, AMD (Advanced Micro Devices) −0,74 %, TSMC −0,91 %, ASML −1,18 %, Marvell −1,37 %. Hold-Test: Broadcom Teilweise (2/4). Überdehnt: Broadcom.",
+      "kommentar": "Rang 8 (−2,53 % in 5 Tagen, +5,61 % in 20 Tagen). Heute: Broadcom −0,37 %, NVIDIA −0,65 %, Super Micro Computer −0,71 %, Qualcomm −0,80 %, AMD (Advanced Micro Devices) −0,85 %, TSMC −1,16 %, ASML −1,47 %, Marvell −1,63 %. Hold-Test: Broadcom Teilweise (2/4). Überdehnt: Broadcom. Ausgeschlossen: TSMC (Optionsflow bärisch).",
       "kandidaten": [
         {
           "name": "Broadcom",
@@ -138,24 +153,9 @@
       ]
     },
     {
-      "sektor": "Energy",
-      "trend": "positiv",
-      "kommentar": "Rang 8 (+4,78 % in 5 Tagen, +1,06 % in 20 Tagen). Heute: ExxonMobil +0,88 %, Chevron +0,71 %.",
-      "kandidaten": [
-        {
-          "name": "Chevron",
-          "empfehlung": "Beobachten"
-        },
-        {
-          "name": "ExxonMobil",
-          "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
       "sektor": "Transportation",
       "trend": "neutral",
-      "kommentar": "Rang 9 (+3,37 % in 5 Tagen, −0,03 % in 20 Tagen). Heute: UPS (United Parcel Service) +0,41 %, Union Pacific −0,03 %. Hold-Test: UPS (United Parcel Service) Bestanden (4/4).",
+      "kommentar": "Rang 9 (+3,36 % in 5 Tagen, −0,05 % in 20 Tagen). Heute: UPS (United Parcel Service) +0,42 %, Union Pacific −0,06 %. Hold-Test: UPS (United Parcel Service) Bestanden (4/4).",
       "kandidaten": [
         {
           "name": "UPS (United Parcel Service)",
@@ -170,7 +170,7 @@
     {
       "sektor": "Healthcare",
       "trend": "neutral",
-      "kommentar": "Rang 10 (+1,44 % in 5 Tagen, −0,39 % in 20 Tagen). Heute: UnitedHealth −0,41 %.",
+      "kommentar": "Rang 10 (+1,40 % in 5 Tagen, −0,42 % in 20 Tagen). Heute: UnitedHealth −0,45 %.",
       "kandidaten": [
         {
           "name": "UnitedHealth",
@@ -181,7 +181,7 @@
     {
       "sektor": "Industrials",
       "trend": "neutral",
-      "kommentar": "Rang 11 (+0,90 % in 5 Tagen, −0,75 % in 20 Tagen). Heute: Caterpillar −0,39 %, Deere −0,58 %. Ausgeschlossen: Deere (Ø-Volumen unter 1 Mio. Aktien).",
+      "kommentar": "Rang 11 (+1,04 % in 5 Tagen, −0,62 % in 20 Tagen). Heute: Caterpillar −0,19 %, Deere −0,51 %. Ausgeschlossen: Deere (Ø-Volumen unter 1 Mio. Aktien).",
       "kandidaten": [
         {
           "name": "Caterpillar",
@@ -196,7 +196,7 @@
     {
       "sektor": "Insurance",
       "trend": "neutral",
-      "kommentar": "Rang 12 (+2,71 % in 5 Tagen, −1,99 % in 20 Tagen). Heute: Travelers +0,31 %, Progressive +0,17 %. Hold-Test: Progressive Teilweise (3/4).",
+      "kommentar": "Rang 12 (+2,71 % in 5 Tagen, −1,99 % in 20 Tagen). Heute: Travelers +0,35 %, Progressive +0,13 %. Hold-Test: Progressive Teilweise (3/4).",
       "kandidaten": [
         {
           "name": "Progressive",
@@ -211,7 +211,7 @@
     {
       "sektor": "Utilities",
       "trend": "neutral",
-      "kommentar": "Rang 13 (+1,90 % in 5 Tagen, −1,80 % in 20 Tagen). Heute: NextEra Energy −0,43 %, Duke Energy −0,81 %.",
+      "kommentar": "Rang 13 (+1,88 % in 5 Tagen, −1,82 % in 20 Tagen). Heute: NextEra Energy −0,48 %, Duke Energy −0,79 %.",
       "kandidaten": [
         {
           "name": "Duke Energy",
@@ -226,7 +226,7 @@
     {
       "sektor": "Materials",
       "trend": "negativ",
-      "kommentar": "Rang 14 (+0,53 % in 5 Tagen, −1,53 % in 20 Tagen). Heute: Linde +0,03 %, Freeport-McMoRan −0,80 %. Ausgeschlossen: Freeport-McMoRan (Optionsflow bärisch).",
+      "kommentar": "Rang 14 (+0,34 % in 5 Tagen, −1,73 % in 20 Tagen). Heute: Linde −0,01 %, Freeport-McMoRan −1,15 %. Ausgeschlossen: Freeport-McMoRan (Optionsflow bärisch).",
       "kandidaten": [
         {
           "name": "Linde",
@@ -241,18 +241,18 @@
     {
       "sektor": "Software/Cloud",
       "trend": "negativ",
-      "kommentar": "Rang 15 (+0,18 % in 5 Tagen, −2,01 % in 20 Tagen). Heute: Palantir Technologies +1,24 %, Snowflake +0,60 %, ServiceNow +0,09 %, Salesforce −0,50 %, Microsoft −0,63 %, Oracle −1,79 %, Adobe −1,91 %. Überdehnt: Palantir Technologies. Oracle liegt als Bestand im Depot.",
+      "kommentar": "Rang 15 (+0,09 % in 5 Tagen, −2,09 % in 20 Tagen). Heute: Palantir Technologies +1,11 %, Snowflake +0,35 %, ServiceNow −0,36 %, Microsoft −0,41 %, Salesforce −0,70 %, Oracle −1,65 %, Adobe −1,82 %. Überdehnt: Palantir Technologies. Oracle liegt als Bestand im Depot (Bewertung: Prüfen).",
       "kandidaten": [
         {
           "name": "Palantir Technologies",
           "empfehlung": "Beobachten"
         },
         {
-          "name": "Microsoft",
+          "name": "Snowflake",
           "empfehlung": "Kein Einstieg"
         },
         {
-          "name": "Snowflake",
+          "name": "Microsoft",
           "empfehlung": "Kein Einstieg"
         },
         {
@@ -274,9 +274,20 @@
       ]
     },
     {
+      "sektor": "Technology",
+      "trend": "negativ",
+      "kommentar": "Rang 16 (+0,51 % in 5 Tagen, −2,90 % in 20 Tagen). Heute: Apple +0,00 %.",
+      "kandidaten": [
+        {
+          "name": "Apple",
+          "empfehlung": "Kein Einstieg"
+        }
+      ]
+    },
+    {
       "sektor": "Fintech/Brokerage",
       "trend": "negativ",
-      "kommentar": "Rang 16 (−1,55 % in 5 Tagen, −0,92 % in 20 Tagen). Heute: Robinhood −1,23 %, Coinbase −1,53 %. Ausgeschlossen: Coinbase (Optionsflow bärisch).",
+      "kommentar": "Rang 17 (−1,98 % in 5 Tagen, −1,36 % in 20 Tagen). Heute: Robinhood −1,63 %, Coinbase −2,01 %. Ausgeschlossen: Coinbase (Optionsflow bärisch).",
       "kandidaten": [
         {
           "name": "Robinhood",
@@ -291,7 +302,7 @@
     {
       "sektor": "Financials",
       "trend": "negativ",
-      "kommentar": "Rang 17 (+0,19 % in 5 Tagen, −2,64 % in 20 Tagen). Heute: JPMorgan Chase −0,08 %, Goldman Sachs −0,11 %, Morgan Stanley −0,37 %. Ausgeschlossen: JPMorgan Chase (Optionsflow bärisch).",
+      "kommentar": "Rang 18 (+0,04 % in 5 Tagen, −2,79 % in 20 Tagen). Heute: JPMorgan Chase −0,16 %, Goldman Sachs −0,33 %, Morgan Stanley −0,50 %.",
       "kandidaten": [
         {
           "name": "JPMorgan Chase",
@@ -308,20 +319,9 @@
       ]
     },
     {
-      "sektor": "Technology",
-      "trend": "negativ",
-      "kommentar": "Rang 18 (+0,44 % in 5 Tagen, −2,96 % in 20 Tagen). Heute: Apple −0,07 %.",
-      "kandidaten": [
-        {
-          "name": "Apple",
-          "empfehlung": "Kein Einstieg"
-        }
-      ]
-    },
-    {
       "sektor": "Consumer Discretionary",
       "trend": "negativ",
-      "kommentar": "Rang 19 (+0,07 % in 5 Tagen, −2,90 % in 20 Tagen). Heute: Tesla −0,05 %, Amazon −0,48 %, Home Depot −0,66 %. Hold-Test: Amazon Nicht bestanden (1/4). Ausgeschlossen: Home Depot (Optionsflow bärisch).",
+      "kommentar": "Rang 19 (+0,07 % in 5 Tagen, −2,88 % in 20 Tagen). Heute: Tesla −0,06 %, Amazon −0,33 %, Home Depot −0,79 %. Hold-Test: Amazon Nicht bestanden (1/4). Ausgeschlossen: Home Depot (Optionsflow bärisch).",
       "kandidaten": [
         {
           "name": "Amazon",
