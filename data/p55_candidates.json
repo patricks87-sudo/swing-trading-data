@@ -1,109 +1,93 @@
 {
-  "generated_at_utc": "2026-12-31T16:15:39Z",
-  "run_date": "2026-12-31",
-  "ergebnis": "Trade möglich",
-  "kurzbegruendung": "Formal Trade möglich, praktisch aber kein Einstieg: Regime RISK-OFF (2/5, S&P 500 unter SMA200) – 0 neue Positionen. S&P 500 seit Eröffnung −0,85 %. Kein Kandidat bestanden. Teilweise: General Dynamics (2/4), Limit laut Matrix 358,15 €. Die übrigen neun Kandidaten haben nicht bestanden (Fortinet 0/4, alle anderen 1/4). RTX und Palo Alto Networks sind im Feed jetzt ausgeschlossen (Optionsflow bärisch). Second-Chance-Hinweis für den nächsten P4-Lauf: Mastercard (82,0, Kauf – hohe Qualität; Optionsflow nicht mehr bärisch).",
+  "generated_at_utc": "2027-01-01T16:16:20Z",
+  "run_date": "2027-01-01",
+  "ergebnis": "Kein Trade heute",
+  "kurzbegruendung": "Kein Trade heute: US-Börsen wegen Neujahr geschlossen, nächster Handelstag ist Montag, 04.01. Der Feed liefert daher den Hold-Test der Sitzung vom 31.12. (S&P 500 seit Eröffnung −0,72 %). Regime RISK-OFF (2/5, S&P 500 unter SMA200) – 0 neue Positionen. Bestanden: Chevron (4/4). Teilweise: General Dynamics, UPS (United Parcel Service), Thermo Fisher Scientific, Amazon (je 3/4), Progressive, Fortinet, RTX (je 2/4). Nicht bestanden: Visa (1/4), Palantir Technologies (0/4). Der Hold-Test muss am 04.01. mit neuen Kursen wiederholt werden. Second-Chance-Hinweis für den nächsten P4-Lauf: CrowdStrike (65,5, Kauf – solide); Zscaler (66,5) ist überdehnt.",
   "kandidaten": [
+    {
+      "ticker": "PGR",
+      "name": "Progressive",
+      "sector": "Insurance",
+      "status": "Teilweise",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 230.11,
+      "relatives_volumen": 0.65,
+      "einstieg_heute": "nein",
+      "begruendung": "Hold-Test der letzten US-Sitzung (31.12., heute Börsenfeiertag): Teilweise (2/4): −0,13 % seit Eröffnung, VWAP 217,68 €, 0,59 Prozentpunkte stärker als der S&P 500, Volumen 0,65×; nicht erfüllt: über Eröffnung, Volumen über Schnitt. P4-Stufe „Kauf – hohe Qualität“: laut Matrix wäre es an einem Handelstag eine Limit-Order an 217,75 € (aktueller Kurs laut Feed; Stop 210,97 €, 11 Stück). Wegen geschlossener US-Börse heute nein, zudem RISK-OFF (0 neue Positionen); am Montag, 04.01., neu prüfen. Achtung Dividende: 10,25 US-Dollar je Aktie, Stichtag 07.01. laut P4."
+    },
     {
       "ticker": "GD",
       "name": "General Dynamics",
       "sector": "Defense",
       "status": "Teilweise",
       "checks": {
-        "ueber_vwap": false,
+        "ueber_vwap": true,
         "ueber_eroeffnung": false,
         "staerker_als_sp500": true,
         "volumen_ueber_schnitt": true
       },
-      "vwap": 380.19,
-      "relatives_volumen": 1.33,
-      "einstieg_heute": "limit",
-      "begruendung": "Teilweise (2/4): −0,73 % seit Eröffnung, VWAP 358,52 €, 0,12 Prozentpunkte stärker als der S&P 500, Volumen 1,33×; nicht erfüllt: über VWAP, über Eröffnung. P4-Stufe „Kauf – hohe Qualität“ → Limit-Order bei 358,15 € (Stop 347,08 €, 6 Stück). Wegen RISK-OFF in P1 keine neue Position. Feed jetzt Kauf – hohe Qualität (91,5)."
-    },
-    {
-      "ticker": "TMO",
-      "name": "Thermo Fisher Scientific",
-      "sector": "MedTech",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 720.55,
-      "relatives_volumen": 0.91,
+      "vwap": 379.5,
+      "relatives_volumen": 1.12,
       "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (1/4): −0,67 % seit Eröffnung, VWAP 679,48 €, 0,18 Prozentpunkte stärker als der S&P 500, Volumen 0,91×; nicht erfüllt: über VWAP, über Eröffnung, Volumen über Schnitt. P4-Stufe „Kauf – hohe Qualität“, aber Hold-Test nicht bestanden – heute kein Einstieg, bleibt auf der Liste. Feed jetzt Kauf – solide (71,0)."
-    },
-    {
-      "ticker": "RTX",
-      "name": "RTX",
-      "sector": "Defense/Industrials",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 208.03,
-      "relatives_volumen": 0.9,
-      "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (1/4): −0,76 % seit Eröffnung, VWAP 196,17 €, 0,09 Prozentpunkte stärker als der S&P 500, Volumen 0,90×; nicht erfüllt: über VWAP, über Eröffnung, Volumen über Schnitt. P4-Stufe „Kauf – hohe Qualität“, aber Hold-Test nicht bestanden – heute kein Einstieg, bleibt auf der Liste. Feed jetzt Ausgeschlossen (Optionsflow bärisch; Score 74,0)."
-    },
-    {
-      "ticker": "PGR",
-      "name": "Progressive",
-      "sector": "Insurance",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": true,
-        "volumen_ueber_schnitt": false
-      },
-      "vwap": 230.52,
-      "relatives_volumen": 0.31,
-      "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (1/4): −0,53 % seit Eröffnung, VWAP 217,38 €, 0,32 Prozentpunkte stärker als der S&P 500, Volumen 0,31×; nicht erfüllt: über VWAP, über Eröffnung, Volumen über Schnitt. P4-Stufe „Kauf – hohe Qualität“, aber Hold-Test nicht bestanden – heute kein Einstieg, bleibt auf der Liste. Feed jetzt Kauf – hohe Qualität (81,9)."
+      "begruendung": "Hold-Test der letzten US-Sitzung (31.12., heute Börsenfeiertag): Teilweise (3/4): −0,47 % seit Eröffnung, VWAP 359,01 €, 0,25 Prozentpunkte stärker als der S&P 500, Volumen 1,12×; nicht erfüllt: über Eröffnung. P4-Stufe „Kauf – hohe Qualität“: laut Matrix wäre es an einem Handelstag eine Limit-Order an 360,25 € (aktueller Kurs laut Feed; Stop 348,91 €, 6 Stück). Wegen geschlossener US-Börse heute nein, zudem RISK-OFF (0 neue Positionen); am Montag, 04.01., neu prüfen."
     },
     {
       "ticker": "UPS",
       "name": "UPS (United Parcel Service)",
       "sector": "Transportation",
-      "status": "Nicht bestanden",
+      "status": "Teilweise",
       "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
         "staerker_als_sp500": true,
         "volumen_ueber_schnitt": false
       },
-      "vwap": 114.14,
-      "relatives_volumen": 0.88,
+      "vwap": 113.94,
+      "relatives_volumen": 0.82,
       "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (1/4): −0,03 % seit Eröffnung, VWAP 107,63 €, 0,82 Prozentpunkte stärker als der S&P 500, Volumen 0,88×; nicht erfüllt: über VWAP, über Eröffnung, Volumen über Schnitt. P4-Stufe „Kauf – hohe Qualität“, aber Hold-Test nicht bestanden – heute kein Einstieg, bleibt auf der Liste. Feed jetzt Kauf – hohe Qualität (78,1)."
+      "begruendung": "Hold-Test der letzten US-Sitzung (31.12., heute Börsenfeiertag): Teilweise (3/4): +0,05 % seit Eröffnung, VWAP 107,79 €, 0,77 Prozentpunkte stärker als der S&P 500, Volumen 0,82×; nicht erfüllt: Volumen über Schnitt. P4-Stufe „Kauf – hohe Qualität“: laut Matrix wäre es an einem Handelstag eine Limit-Order an 107,89 € (aktueller Kurs laut Feed; Stop 104,35 €, 21 Stück). Wegen geschlossener US-Börse heute nein, zudem RISK-OFF (0 neue Positionen); am Montag, 04.01., neu prüfen."
+    },
+    {
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "sector": "MedTech",
+      "status": "Teilweise",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 718.53,
+      "relatives_volumen": 2.11,
+      "einstieg_heute": "nein",
+      "begruendung": "Hold-Test der letzten US-Sitzung (31.12., heute Börsenfeiertag): Teilweise (3/4): −0,40 % seit Eröffnung, VWAP 679,73 €, 0,32 Prozentpunkte stärker als der S&P 500, Volumen 2,11×; nicht erfüllt: über Eröffnung. P4-Stufe „Kauf – hohe Qualität“: laut Matrix wäre es an einem Handelstag eine Limit-Order an 681,46 € (aktueller Kurs laut Feed; Stop 652,46 €, 2 Stück). Wegen geschlossener US-Börse heute nein, zudem RISK-OFF (0 neue Positionen); am Montag, 04.01., neu prüfen."
     },
     {
       "ticker": "FTNT",
       "name": "Fortinet",
       "sector": "Cybersecurity",
-      "status": "Nicht bestanden",
+      "status": "Teilweise",
       "checks": {
-        "ueber_vwap": false,
+        "ueber_vwap": true,
         "ueber_eroeffnung": false,
-        "staerker_als_sp500": false,
+        "staerker_als_sp500": true,
         "volumen_ueber_schnitt": false
       },
-      "vwap": 214.2,
-      "relatives_volumen": 0.93,
+      "vwap": 213.11,
+      "relatives_volumen": 0.91,
       "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (0/4): −1,92 % seit Eröffnung, VWAP 201,99 €, 1,06 Prozentpunkte schwächer als der S&P 500, Volumen 0,93×; nicht erfüllt: über VWAP, über Eröffnung, stärker als S&P 500, Volumen über Schnitt. P4-Stufe Überdehnt – kein Einstieg unabhängig vom Hold-Test; Limit-Niveau wäre die SMA20 (175,86 €). Feed jetzt Überdehnt – auf Rücksetzer warten (71,9)."
+      "begruendung": "Hold-Test der letzten US-Sitzung (31.12., heute Börsenfeiertag): Teilweise (2/4): −0,58 % seit Eröffnung, VWAP 201,60 €, 0,13 Prozentpunkte stärker als der S&P 500, Volumen 0,91×; nicht erfüllt: über Eröffnung, Volumen über Schnitt. P4-Stufe Überdehnt (Kurs 14,50 % über der SMA20) – kein Einstieg; Wiedereinstieg erst an der SMA20 (176,53 €)."
     },
     {
-      "ticker": "ZS",
-      "name": "Zscaler",
-      "sector": "Cybersecurity",
+      "ticker": "V",
+      "name": "Visa",
+      "sector": "Payments",
       "status": "Nicht bestanden",
       "checks": {
         "ueber_vwap": false,
@@ -111,42 +95,10 @@
         "staerker_als_sp500": false,
         "volumen_ueber_schnitt": true
       },
-      "vwap": 304.22,
-      "relatives_volumen": 1.12,
+      "vwap": 435.9,
+      "relatives_volumen": 1.25,
       "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (1/4): −2,38 % seit Eröffnung, VWAP 286,88 €, 1,52 Prozentpunkte schwächer als der S&P 500, Volumen 1,12×; nicht erfüllt: über VWAP, über Eröffnung, stärker als S&P 500. P4-Stufe Überdehnt – kein Einstieg unabhängig vom Hold-Test; Limit-Niveau wäre die SMA20 (264,82 €). Feed jetzt Überdehnt – auf Rücksetzer warten (66,5)."
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks",
-      "sector": "Cybersecurity",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": true
-      },
-      "vwap": 522.08,
-      "relatives_volumen": 1.09,
-      "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (1/4): −2,94 % seit Eröffnung, VWAP 492,32 €, 2,09 Prozentpunkte schwächer als der S&P 500, Volumen 1,09×; nicht erfüllt: über VWAP, über Eröffnung, stärker als S&P 500. P4-Stufe Überdehnt – kein Einstieg unabhängig vom Hold-Test; Limit-Niveau wäre die SMA20 (447,66 €). Feed jetzt Ausgeschlossen (Optionsflow bärisch; Score 66,8)."
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CrowdStrike",
-      "sector": "Cybersecurity",
-      "status": "Nicht bestanden",
-      "checks": {
-        "ueber_vwap": false,
-        "ueber_eroeffnung": false,
-        "staerker_als_sp500": false,
-        "volumen_ueber_schnitt": true
-      },
-      "vwap": 272.97,
-      "relatives_volumen": 1.23,
-      "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (1/4): −2,59 % seit Eröffnung, VWAP 257,41 €, 1,74 Prozentpunkte schwächer als der S&P 500, Volumen 1,23×; nicht erfüllt: über VWAP, über Eröffnung, stärker als S&P 500. P4-Stufe „Kauf – solide“, aber Hold-Test nicht bestanden – heute kein Einstieg, bleibt auf der Liste. Feed jetzt Beobachten (60,4)."
+      "begruendung": "Hold-Test der letzten US-Sitzung (31.12., heute Börsenfeiertag): Nicht bestanden (1/4): −1,72 % seit Eröffnung, VWAP 412,36 €, 1,01 Prozentpunkte schwächer als der S&P 500, Volumen 1,25×; nicht erfüllt: über VWAP, über Eröffnung, stärker als S&P 500. P4-Stufe „Kauf – solide“, aber Hold-Test nicht bestanden – kein Einstieg, bleibt auf der Liste. Am Montag, 04.01., neu prüfen."
     },
     {
       "ticker": "PLTR",
@@ -157,12 +109,60 @@
         "ueber_vwap": false,
         "ueber_eroeffnung": false,
         "staerker_als_sp500": false,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 210.61,
+      "relatives_volumen": 0.81,
+      "einstieg_heute": "nein",
+      "begruendung": "Hold-Test der letzten US-Sitzung (31.12., heute Börsenfeiertag): Nicht bestanden (0/4): −1,80 % seit Eröffnung, VWAP 199,24 €, 1,08 Prozentpunkte schwächer als der S&P 500, Volumen 0,81×; nicht erfüllt: über VWAP, über Eröffnung, stärker als S&P 500, Volumen über Schnitt. P4-Stufe Überdehnt (Kurs 8,69 % über der SMA20) – kein Einstieg; Wiedereinstieg erst an der SMA20 (183,25 €)."
+    },
+    {
+      "ticker": "CVX",
+      "name": "Chevron",
+      "sector": "Energy",
+      "status": "Bestanden",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": true,
+        "staerker_als_sp500": true,
         "volumen_ueber_schnitt": true
       },
-      "vwap": 212.31,
+      "vwap": 214.59,
+      "relatives_volumen": 1.34,
+      "einstieg_heute": "nein",
+      "begruendung": "Hold-Test der letzten US-Sitzung (31.12., heute Börsenfeiertag): Bestanden (4/4): +0,31 % seit Eröffnung, VWAP 203,00 €, 1,03 Prozentpunkte stärker als der S&P 500, Volumen 1,34×; alle Punkte erfüllt. P4-Stufe „Kauf – solide“: laut Matrix wäre es an einem Handelstag eine Limit-Order an 195,66 € (SMA20; Stop 187,91 €, 9 Stück). Wegen geschlossener US-Börse heute nein, zudem RISK-OFF (0 neue Positionen); am Montag, 04.01., neu prüfen."
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX",
+      "sector": "Defense/Industrials",
+      "status": "Teilweise",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": false
+      },
+      "vwap": 207.31,
+      "relatives_volumen": 0.88,
+      "einstieg_heute": "nein",
+      "begruendung": "Hold-Test der letzten US-Sitzung (31.12., heute Börsenfeiertag): Teilweise (2/4): −0,66 % seit Eröffnung, VWAP 196,12 €, 0,06 Prozentpunkte stärker als der S&P 500, Volumen 0,88×; nicht erfüllt: über Eröffnung, Volumen über Schnitt. P4-Stufe „Kauf – solide“: laut Matrix wäre es an einem Handelstag eine Limit-Order an 196,45 € (aktueller Kurs laut Feed; Stop 189,36 €, 10 Stück). Wegen geschlossener US-Börse heute nein, zudem RISK-OFF (0 neue Positionen); am Montag, 04.01., neu prüfen."
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "sector": "Consumer Discretionary",
+      "status": "Teilweise",
+      "checks": {
+        "ueber_vwap": true,
+        "ueber_eroeffnung": false,
+        "staerker_als_sp500": true,
+        "volumen_ueber_schnitt": true
+      },
+      "vwap": 269.22,
       "relatives_volumen": 1.06,
       "einstieg_heute": "nein",
-      "begruendung": "Nicht bestanden (1/4): −2,35 % seit Eröffnung, VWAP 200,21 €, 1,50 Prozentpunkte schwächer als der S&P 500, Volumen 1,06×; nicht erfüllt: über VWAP, über Eröffnung, stärker als S&P 500. P4-Stufe Überdehnt – kein Einstieg unabhängig vom Hold-Test; Limit-Niveau wäre die SMA20 (182,63 €). Feed jetzt Überdehnt – auf Rücksetzer warten (63,8)."
+      "begruendung": "Hold-Test der letzten US-Sitzung (31.12., heute Börsenfeiertag): Teilweise (3/4): −0,65 % seit Eröffnung, VWAP 254,68 €, 0,07 Prozentpunkte stärker als der S&P 500, Volumen 1,06×; nicht erfüllt: über Eröffnung. P4-Stufe „Kauf – solide“: laut Matrix wäre es an einem Handelstag eine Limit-Order an 255,44 € (aktueller Kurs laut Feed; Stop 245,30 €, 7 Stück). Wegen geschlossener US-Börse heute nein, zudem RISK-OFF (0 neue Positionen); am Montag, 04.01., neu prüfen."
     }
   ]
 }
