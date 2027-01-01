@@ -1,29 +1,60 @@
 {
-  "generated_at_utc": "2026-12-31T14:00:29Z",
-  "run_date": "2026-12-31",
+  "generated_at_utc": "2027-01-01T14:01:18Z",
+  "run_date": "2027-01-01",
   "regime": "RISK-OFF",
   "candidates": [
+    {
+      "ticker": "PGR",
+      "name": "Progressive",
+      "sector": "Insurance",
+      "score": 85.3,
+      "feed_score": 85.3,
+      "score_korrektur": 0,
+      "stufe": "Kauf – hohe Qualität",
+      "ampel": {
+        "kapitalfluss": "gelb",
+        "trendkontext": "gruen",
+        "optionsflow": "gruen"
+      },
+      "levels": {
+        "einstieg_eur": 217.75,
+        "einstieg_typ": "am aktuellen Kurs",
+        "stop_eur": 210.97,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 11,
+        "kapitalbedarf_eur": 2395.0,
+        "risiko_eur": 75.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": ""
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-01-27",
+      "begruendung": "Höchster Score: Trendkontext, Setup und Optionsflow je 100; am schwächsten Sektorstärke (56) und relative Stärke (80). Achtung Dividende: 10,25 US-Dollar je Aktie (ca. 4,5 %, Stichtag 07.01.) – der Abschlag ist größer als der Stop-Abstand von 3,12 % und könnte den Schutz-Stop allein auslösen. Eigene Suche: kein Ausschlussgrund (Kauf von Fetch Pet Insurance für 1,2 Mrd. US-Dollar, Progressive ist Käufer). Wegen RISK-OFF keine neue Position."
+    },
     {
       "ticker": "GD",
       "name": "General Dynamics",
       "sector": "Defense",
-      "score": 87.8,
-      "feed_score": 86.8,
+      "score": 83.3,
+      "feed_score": 82.3,
       "score_korrektur": 1,
       "stufe": "Kauf – hohe Qualität",
       "ampel": {
-        "kapitalfluss": "gruen",
+        "kapitalfluss": "rot",
         "trendkontext": "gruen",
-        "optionsflow": "gelb"
+        "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 361.04,
+        "einstieg_eur": 360.25,
         "einstieg_typ": "am aktuellen Kurs",
-        "stop_eur": 349.85,
+        "stop_eur": 348.91,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 6,
-        "kapitalbedarf_eur": 2166.0,
-        "risiko_eur": 67.0
+        "kapitalbedarf_eur": 2161.0,
+        "risiko_eur": 68.0
       },
       "news": {
         "positiv": 1,
@@ -32,107 +63,14 @@
       },
       "bulltrap_flags": [],
       "earnings": "2027-01-27",
-      "begruendung": "Höchster Score: Trendkontext, Setup und CRV je 100; am schwächsten Optionsflow (50) und relative Stärke (70). Kurs 2,36 % über der SMA20, Einstieg am aktuellen Kurs (Schluss 30.12.). News-Korrektur +1 (weitere Munitionsaufträge aus Kanada); der Optionsflow beruht auf sehr wenigen Kontrakten (16 Calls, 19 Puts). Wegen RISK-OFF heute trotzdem keine neue Position."
-    },
-    {
-      "ticker": "TMO",
-      "name": "Thermo Fisher Scientific",
-      "sector": "MedTech",
-      "score": 84.6,
-      "feed_score": 84.6,
-      "score_korrektur": 0,
-      "stufe": "Kauf – hohe Qualität",
-      "ampel": {
-        "kapitalfluss": "gelb",
-        "trendkontext": "gruen",
-        "optionsflow": "gelb"
-      },
-      "levels": {
-        "einstieg_eur": 683.48,
-        "einstieg_typ": "am aktuellen Kurs",
-        "stop_eur": 652.51,
-        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 2,
-        "kapitalbedarf_eur": 1367.0,
-        "risiko_eur": 62.0
-      },
-      "news": {
-        "positiv": 0,
-        "negativ": 0,
-        "wichtigste": "Truist nimmt Thermo Fisher Scientific mit „Buy“ und Kursziel 825 US-Dollar in die Bewertung auf (rund 16 % Aufwärtspotenzial)"
-      },
-      "bulltrap_flags": [],
-      "earnings": "2027-01-28",
-      "begruendung": "Trendkontext, Setup und CRV je 100; am schwächsten Optionsflow (50) und relative Stärke (79). Kurs 2,84 % über der SMA20 und damit wieder am aktuellen Kurs kaufbar (gestern noch Limit an der SMA20). Die Kaufempfehlung von Truist (21.12.) liegt außerhalb des 3-Tage-Fensters, keine Korrektur."
-    },
-    {
-      "ticker": "RTX",
-      "name": "RTX",
-      "sector": "Defense/Industrials",
-      "score": 82.7,
-      "feed_score": 81.7,
-      "score_korrektur": 1,
-      "stufe": "Kauf – hohe Qualität",
-      "ampel": {
-        "kapitalfluss": "gruen",
-        "trendkontext": "gelb",
-        "optionsflow": "gelb"
-      },
-      "levels": {
-        "einstieg_eur": 197.37,
-        "einstieg_typ": "am aktuellen Kurs",
-        "stop_eur": 190.35,
-        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 10,
-        "kapitalbedarf_eur": 1974.0,
-        "risiko_eur": 70.0
-      },
-      "news": {
-        "positiv": 1,
-        "negativ": 0,
-        "wichtigste": "RTX-Tochter Raytheon erhält von der US-Marine einen Vertrag über bis zu 137,4 Mio. US-Dollar für die Betreuung des Radarwarnsystems ALR-67(V)3 im Kampfjet F/A-18"
-      },
-      "bulltrap_flags": [],
-      "earnings": "2027-01-26",
-      "begruendung": "Setup und CRV je 100, Kapitalfluss 94; am schwächsten Trendkontext und Optionsflow (je 50). Kurs 2,10 % über der SMA20, Einstieg am aktuellen Kurs (Schluss 30.12.). Der gestrige Ausschluss wegen bärischem Optionsflow ist entfallen (jetzt neutral). News-Korrektur +1 (Auftrag der US-Marine über bis zu 137,4 Mio. US-Dollar)."
-    },
-    {
-      "ticker": "PGR",
-      "name": "Progressive",
-      "sector": "Insurance",
-      "score": 81.4,
-      "feed_score": 81.4,
-      "score_korrektur": 0,
-      "stufe": "Kauf – hohe Qualität",
-      "ampel": {
-        "kapitalfluss": "gelb",
-        "trendkontext": "gruen",
-        "optionsflow": "gelb"
-      },
-      "levels": {
-        "einstieg_eur": 218.54,
-        "einstieg_typ": "am aktuellen Kurs",
-        "stop_eur": 211.33,
-        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 10,
-        "kapitalbedarf_eur": 2185.0,
-        "risiko_eur": 72.0
-      },
-      "news": {
-        "positiv": 0,
-        "negativ": 0,
-        "wichtigste": ""
-      },
-      "bulltrap_flags": [],
-      "earnings": "2027-01-27",
-      "begruendung": "Trendkontext, Setup und CRV je 100; am schwächsten Optionsflow (50) und Sektorstärke (56). Kurs 1,87 % über der SMA20, Einstieg am aktuellen Kurs; der gestrige Ausschluss wegen bärischem Optionsflow ist entfallen (jetzt neutral). Keine News-Signale im Feed; eigene Suche ohne Ausschlussgrund, keine Korrektur. Belastend: Nettogewinn im November −38 % zum Vorjahr (gemeldet 16.12.)."
+      "begruendung": "Trendkontext, Setup und Optionsflow je 100; am schwächsten Kapitalfluss (43, Ampel rot) und relative Stärke (73). Kurs 1,68 % über der SMA20, Einstieg am aktuellen Kurs. News-Korrektur +1 (Munitionsaufträge aus Kanada); der Optionsflow beruht auf wenigen Kontrakten (223 Calls, 25 Puts). Wegen RISK-OFF keine neue Position."
     },
     {
       "ticker": "UPS",
       "name": "UPS (United Parcel Service)",
       "sector": "Transportation",
-      "score": 79.7,
-      "feed_score": 79.7,
+      "score": 78.1,
+      "feed_score": 78.1,
       "score_korrektur": 0,
       "stufe": "Kauf – hohe Qualität",
       "ampel": {
@@ -141,13 +79,13 @@
         "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 107.93,
+        "einstieg_eur": 107.89,
         "einstieg_typ": "am aktuellen Kurs",
-        "stop_eur": 103.85,
+        "stop_eur": 104.35,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 18,
-        "kapitalbedarf_eur": 1943.0,
-        "risiko_eur": 73.0
+        "stueck": 21,
+        "kapitalbedarf_eur": 2266.0,
+        "risiko_eur": 74.0
       },
       "news": {
         "positiv": 0,
@@ -156,14 +94,47 @@
       },
       "bulltrap_flags": [],
       "earnings": "2027-01-26",
-      "begruendung": "Trendkontext, Setup, Optionsflow und CRV je 100; am schwächsten Sektorstärke (44, Transportation Rang 11) und relative Stärke (61). Kurs 1,19 % über der SMA20, Einstieg am aktuellen Kurs (Schluss 30.12.). Keine News-Signale im Feed; eigene Suche ohne Ausschlussgrund, keine Korrektur. JPMorgan stufte am 10.12. auf „Underweight“ ab (Kursziel 102 US-Dollar)."
+      "begruendung": "Trendkontext, Setup und Optionsflow je 100; am schwächsten Sektorstärke (39) und relative Stärke (56). Kurs 1,00 % über der SMA20, Einstieg am aktuellen Kurs. Eigene Suche: kein Ausschlussgrund; UPS klagt selbst gegen den insolventen Zusteller UniUni wegen rund 160.000 festsitzender Sendungen. Wegen RISK-OFF keine neue Position."
+    },
+    {
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "sector": "MedTech",
+      "score": 75.7,
+      "feed_score": 75.7,
+      "score_korrektur": 0,
+      "stufe": "Kauf – hohe Qualität",
+      "ampel": {
+        "kapitalfluss": "rot",
+        "trendkontext": "gruen",
+        "optionsflow": "gruen"
+      },
+      "levels": {
+        "einstieg_eur": 681.46,
+        "einstieg_typ": "am aktuellen Kurs",
+        "stop_eur": 652.46,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 2,
+        "kapitalbedarf_eur": 1363.0,
+        "risiko_eur": 58.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": "Truist nimmt Thermo Fisher Scientific mit „Buy“ und Kursziel 825 US-Dollar in die Bewertung auf (rund 16 % Aufwärtspotenzial)"
+      },
+      "bulltrap_flags": [
+        "RSI14 > 72"
+      ],
+      "earnings": "2027-01-28",
+      "begruendung": "Trendkontext, Optionsflow und CRV je 100; am schwächsten Kapitalfluss (40, Ampel rot) und relative Stärke (74). Kurs 2,08 % über der SMA20, Einstieg am aktuellen Kurs; ein Bulltrap-Flag (RSI14 über 72). Die Kaufempfehlung von Truist (21.12.) liegt außerhalb des 3-Tage-Fensters, keine Korrektur. Wegen RISK-OFF keine neue Position."
     },
     {
       "ticker": "FTNT",
       "name": "Fortinet",
       "sector": "Cybersecurity",
-      "score": 75.9,
-      "feed_score": 76.9,
+      "score": 75.0,
+      "feed_score": 76.0,
       "score_korrektur": -1,
       "stufe": "Überdehnt – auf Rücksetzer warten",
       "ampel": {
@@ -172,13 +143,13 @@
         "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 172.87,
+        "einstieg_eur": 176.53,
         "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 157.19,
+        "stop_eur": 161.12,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 4,
-        "kapitalbedarf_eur": 691.0,
-        "risiko_eur": 63.0
+        "kapitalbedarf_eur": 706.0,
+        "risiko_eur": 62.0
       },
       "news": {
         "positiv": 0,
@@ -191,14 +162,45 @@
         "RSI14 > 72"
       ],
       "earnings": "2027-02-04",
-      "begruendung": "Relative Stärke, Trendkontext, Sektorstärke und Optionsflow je 100, aber Setup und CRV 0. Kurs 17,18 % über der SMA20, RSI 84,02 und drei Bulltrap-Flags – überdehnt, Wiedereinstieg erst an der SMA20 (172,87 €). News-Korrektur −1 (Sicherheitslücke in Fortinet-Produkten wird laut Bericht aktiv ausgenutzt)."
+      "begruendung": "Relative Stärke, Trendkontext, Sektorstärke und Optionsflow je 100; Setup und CRV je 0. Mit 14,50 % über der SMA20 und drei Bulltrap-Flags überdehnt, Wiedereinstieg erst an der SMA20 (176,53 EUR). News-Korrektur −1 wegen einer laut Bericht bereits ausgenutzten Sicherheitslücke. Wegen RISK-OFF keine neue Position."
     },
     {
-      "ticker": "ZS",
-      "name": "Zscaler",
-      "sector": "Cybersecurity",
-      "score": 72.5,
-      "feed_score": 71.5,
+      "ticker": "V",
+      "name": "Visa",
+      "sector": "Payments",
+      "score": 73.9,
+      "feed_score": 73.9,
+      "score_korrektur": 0,
+      "stufe": "Kauf – solide",
+      "ampel": {
+        "kapitalfluss": "rot",
+        "trendkontext": "gruen",
+        "optionsflow": "gelb"
+      },
+      "levels": {
+        "einstieg_eur": 410.79,
+        "einstieg_typ": "am aktuellen Kurs",
+        "stop_eur": 398.21,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 5,
+        "kapitalbedarf_eur": 2054.0,
+        "risiko_eur": 63.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": "Visa meldet 5 % Wachstum der US-Weihnachtsausgaben (Vorjahr 2,5 %), Onlinehandel +9,8 %"
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-01-26",
+      "begruendung": "Trendkontext, Setup und CRV je 100; am schwächsten Optionsflow (50) und Kapitalfluss (59, Ampel rot). Nach −2,00 % am 31.12. liegt der Kurs nur noch 0,06 % über der SMA20, Einstieg am aktuellen Kurs. Der gestern noch bärische Optionsflow ist jetzt neutral, der Ausschluss entfällt. Wegen RISK-OFF keine neue Position."
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies",
+      "sector": "Software/Cloud",
+      "score": 70.3,
+      "feed_score": 69.3,
       "score_korrektur": 1,
       "stufe": "Überdehnt – auf Rücksetzer warten",
       "ampel": {
@@ -207,120 +209,18 @@
         "optionsflow": "gruen"
       },
       "levels": {
-        "einstieg_eur": 263.21,
+        "einstieg_eur": 183.25,
         "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 239.63,
-        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 3,
-        "kapitalbedarf_eur": 790.0,
-        "risiko_eur": 71.0
-      },
-      "news": {
-        "positiv": 1,
-        "negativ": 0,
-        "wichtigste": "Zacks Research stuft Zscaler von „Strong Sell“ auf „Hold“ hoch"
-      },
-      "bulltrap_flags": [
-        "Abstand SMA20 > 8 %",
-        "Abstand SMA50 > 15 %"
-      ],
-      "earnings": "2027-02-25",
-      "begruendung": "Trendkontext, Sektorstärke und Optionsflow je 100, aber Setup und CRV 0. Kurs 9,05 % über der SMA20 und 24,18 % über der SMA50 mit zwei Bulltrap-Flags – überdehnt, Limit an der SMA20 (263,21 €). News-Korrektur +1 (Hochstufung durch Zacks Research auf „Hold“)."
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks",
-      "sector": "Cybersecurity",
-      "score": 68.8,
-      "feed_score": 71.8,
-      "score_korrektur": -3,
-      "stufe": "Überdehnt – auf Rücksetzer warten",
-      "ampel": {
-        "kapitalfluss": "gruen",
-        "trendkontext": "gruen",
-        "optionsflow": "gelb"
-      },
-      "levels": {
-        "einstieg_eur": 442.6,
-        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 403.95,
-        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 1,
-        "kapitalbedarf_eur": 443.0,
-        "risiko_eur": 39.0
-      },
-      "news": {
-        "positiv": 0,
-        "negativ": 1,
-        "wichtigste": "StoneX stuft Palo Alto Networks von „Buy“ auf „Hold“ ab und zieht das Kursziel von 400 US-Dollar zurück"
-      },
-      "bulltrap_flags": [
-        "Abstand SMA20 > 8 %",
-        "Abstand SMA50 > 15 %",
-        "RSI14 > 72"
-      ],
-      "earnings": "2027-02-16",
-      "begruendung": "Trendkontext und Sektorstärke je 100, relative Stärke 93, aber Setup und CRV 0. Kurs 11,41 % über der SMA20, RSI 77,40 und drei Bulltrap-Flags – überdehnt, Limit an der SMA20 (442,60 €). News-Korrektur −3 (Abstufung durch StoneX von „Buy“ auf „Hold“)."
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CrowdStrike",
-      "sector": "Cybersecurity",
-      "score": 66.4,
-      "feed_score": 65.4,
-      "score_korrektur": 1,
-      "stufe": "Kauf – solide",
-      "ampel": {
-        "kapitalfluss": "gruen",
-        "trendkontext": "gelb",
-        "optionsflow": "gruen"
-      },
-      "levels": {
-        "einstieg_eur": 235.96,
-        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 214.29,
-        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
-        "stueck": 3,
-        "kapitalbedarf_eur": 708.0,
-        "risiko_eur": 65.0
-      },
-      "news": {
-        "positiv": 1,
-        "negativ": 0,
-        "wichtigste": "Cyber-Notstand in Wyoming: CrowdStrike überwacht die Systeme von 127 Behörden des Bundesstaats und schlug am 9. Dezember Alarm"
-      },
-      "bulltrap_flags": [
-        "Abstand SMA20 > 8 %"
-      ],
-      "earnings": "2027-03-02",
-      "begruendung": "Sektorstärke und Optionsflow je 100, Kapitalfluss 91; am schwächsten CRV (0) und Setup (5). Kurs 8,74 % über der SMA20 (ein Bulltrap-Flag), daher Limit an der SMA20 (235,96 €). News-Korrektur +1 (Überwachung der Behördensysteme beim Cyber-Notstand in Wyoming)."
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Palantir Technologies",
-      "sector": "Software/Cloud",
-      "score": 64.3,
-      "feed_score": 64.3,
-      "score_korrektur": 0,
-      "stufe": "Überdehnt – auf Rücksetzer warten",
-      "ampel": {
-        "kapitalfluss": "gruen",
-        "trendkontext": "gruen",
-        "optionsflow": "gelb"
-      },
-      "levels": {
-        "einstieg_eur": 181.41,
-        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
-        "stop_eur": 167.76,
+        "stop_eur": 170.07,
         "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
         "stueck": 5,
-        "kapitalbedarf_eur": 907.0,
-        "risiko_eur": 68.0
+        "kapitalbedarf_eur": 916.0,
+        "risiko_eur": 66.0
       },
       "news": {
-        "positiv": 0,
+        "positiv": 1,
         "negativ": 0,
-        "wichtigste": "Investor Michael Burry wettet erneut auf fallende Kurse bei Palantir Technologies"
+        "wichtigste": "William Blair: Palantirs größter Pentagon-Auftrag (Maven) wächst auf 1,1 Mrd. US-Dollar Jahresumsatzrate (+158 %) und könnte sich 2027 auf rund 2 Mrd. US-Dollar fast verdoppeln"
       },
       "bulltrap_flags": [
         "Abstand SMA20 > 8 %",
@@ -328,21 +228,116 @@
         "RSI14 > 72"
       ],
       "earnings": "2027-02-01",
-      "begruendung": "Relative Stärke und Trendkontext je 100, Kapitalfluss 97, aber Setup und CRV 0. Kurs 10,68 % über der SMA20, RSI 72,36 und drei Bulltrap-Flags – überdehnt, Limit an der SMA20 (181,41 €). Die Meldungen (bis 22.12.) liegen außerhalb des 3-Tage-Fensters, keine Korrektur."
+      "begruendung": "Trendkontext und Optionsflow je 100, relative Stärke 99; Setup und CRV je 0. Mit 8,69 % über der SMA20 und drei Bulltrap-Flags überdehnt, Wiedereinstieg erst an der SMA20 (183,25 EUR). News-Korrektur +1 (starkes Wachstum beim Pentagon-Auftrag Maven laut William Blair). Wegen RISK-OFF keine neue Position."
+    },
+    {
+      "ticker": "CVX",
+      "name": "Chevron",
+      "sector": "Energy",
+      "score": 69.1,
+      "feed_score": 69.1,
+      "score_korrektur": 0,
+      "stufe": "Kauf – solide",
+      "ampel": {
+        "kapitalfluss": "gruen",
+        "trendkontext": "gelb",
+        "optionsflow": "gelb"
+      },
+      "levels": {
+        "einstieg_eur": 195.66,
+        "einstieg_typ": "Limit an SMA20 (Rücksetzer abwarten)",
+        "stop_eur": 187.91,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 9,
+        "kapitalbedarf_eur": 1761.0,
+        "risiko_eur": 70.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": ""
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-01-29",
+      "begruendung": "Kapitalfluss 100, Sektorstärke 83 und relative Stärke 72; am schwächsten CRV (0), dann Trendkontext und Optionsflow (je 50). Kurs 4,37 % über der SMA20, daher Limit an der SMA20 (195,66 EUR). Eigene Suche: kein Ausschlussgrund; der Ölpreissprung vom 31.12. stützt, hängt aber an der Iran-Lage. Wegen RISK-OFF keine neue Position."
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX",
+      "sector": "Defense/Industrials",
+      "score": 68.7,
+      "feed_score": 66.7,
+      "score_korrektur": 2,
+      "stufe": "Kauf – solide",
+      "ampel": {
+        "kapitalfluss": "rot",
+        "trendkontext": "gelb",
+        "optionsflow": "gelb"
+      },
+      "levels": {
+        "einstieg_eur": 196.45,
+        "einstieg_typ": "am aktuellen Kurs",
+        "stop_eur": 189.36,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 10,
+        "kapitalbedarf_eur": 1964.0,
+        "risiko_eur": 71.0
+      },
+      "news": {
+        "positiv": 2,
+        "negativ": 0,
+        "wichtigste": "RTX-Tochter Raytheon erhält Auftrag über 548,5 Mio. US-Dollar für zwölf Störsender-Systeme (Next Generation Jammer) für die US-Marine und Australiens Luftwaffe"
+      },
+      "bulltrap_flags": [],
+      "earnings": "2027-01-26",
+      "begruendung": "Setup und CRV je 100, relative Stärke 74; am schwächsten Kapitalfluss (43, Ampel rot), dann Trendkontext und Optionsflow (je 50). Kurs 1,20 % über der SMA20, Einstieg am aktuellen Kurs. News-Korrektur +2 (zwei Aufträge der US-Marine für Raytheon); der gestern noch bärische Optionsflow ist jetzt neutral. Wegen RISK-OFF keine neue Position."
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "sector": "Consumer Discretionary",
+      "score": 67.5,
+      "feed_score": 67.5,
+      "score_korrektur": 0,
+      "stufe": "Kauf – solide",
+      "ampel": {
+        "kapitalfluss": "rot",
+        "trendkontext": "gruen",
+        "optionsflow": "gruen"
+      },
+      "levels": {
+        "einstieg_eur": 255.44,
+        "einstieg_typ": "am aktuellen Kurs",
+        "stop_eur": 245.3,
+        "ausstieg": "spätestens nach 10 Handelstagen zum Schlusskurs",
+        "stueck": 7,
+        "kapitalbedarf_eur": 1788.0,
+        "risiko_eur": 71.0
+      },
+      "news": {
+        "positiv": 0,
+        "negativ": 0,
+        "wichtigste": "Bloomberg: Amazon will in zwölf kleine modulare Kernreaktoren (bis zu 960 MW) am Vistra-Kraftwerk Beaver Valley investieren und erwägt einen 20-jährigen Stromabnahmevertrag"
+      },
+      "bulltrap_flags": [
+        "RSI14 > 72"
+      ],
+      "earnings": "2027-02-04",
+      "begruendung": "Trendkontext, Optionsflow und CRV je 100; am schwächsten Sektorstärke (11, Rang 17 von 19) und Kapitalfluss (40, Ampel rot). Kurs 2,95 % über der SMA20, Einstieg gerade noch am aktuellen Kurs; ein Bulltrap-Flag (RSI14 über 72). Keine News-Korrektur. Wegen RISK-OFF keine neue Position."
     }
   ],
   "ausgeschlossen": [
     {
-      "name": "Mastercard",
-      "grund": "Optionsflow bärisch (Feed-Score 75,6)"
-    },
-    {
       "name": "Lockheed Martin",
-      "grund": "Ø-Volumen unter 1 Mio. Aktien (Feed-Score 71,3)"
+      "grund": "Ø-Volumen unter 1 Mio. Aktien (Feed-Score 80,5)"
     },
     {
-      "name": "Visa",
-      "grund": "Optionsflow bärisch (Feed-Score 69,8)"
+      "name": "Mastercard",
+      "grund": "Optionsflow bärisch (Feed-Score 67,3)"
+    },
+    {
+      "name": "Northrop Grumman",
+      "grund": "Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien (Feed-Score 66,9)"
     }
   ]
 }
