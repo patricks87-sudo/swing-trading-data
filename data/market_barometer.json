@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2027-01-01T14:41:55Z",
+  "generated_at_utc": "2027-01-01T16:16:20Z",
   "status": "RISK-OFF",
-  "begruendung": "RISK-OFF: 2/5 Kriterien erfüllt (S&P 500 unter SMA200). Erfüllt: Nasdaq 0,53 % über SMA20, VIX 17,69. Nicht erfüllt: S&P 500 1,68 % unter SMA50, nur 40 % der Watchlist über SMA50 und nur 34 % im 5-Tage-Plus. Override: S&P 500 2,02 % unter SMA200 → 0 neue Positionen. Keine Eröffnung heute: US-Börse wegen Neujahr geschlossen, daher keine Gaps; alle Kurse sind Schlusskurse vom 31.12. (S&P 500 −0,85 %, Nasdaq −1,06 %; 10 Gewinner, 40 Verlierer in der Watchlist). Nächster Handelstag Montag, 04.01. US-10J-Rendite 5,20 % (nur Info). Rohstoffe: Ampel ROT, keine Rotation in Edelmetalle (nur Info).",
+  "begruendung": "RISK-OFF: 2/5 Kriterien erfüllt (S&P 500 unter SMA200). Erfüllt: Nasdaq 0,53 % über SMA20, VIX 17,69. Nicht erfüllt: S&P 500 1,68 % unter SMA50, nur 40 % der Watchlist über SMA50 und nur 34 % im 5-Tage-Plus. Override: S&P 500 2,02 % unter SMA200 → 0 neue Positionen. US-Börse heute wegen Neujahr geschlossen: Kurse und Hold-Test stammen aus der Sitzung vom 31.12. (S&P 500 seit Eröffnung −0,72 %). Hold-Test der zehn P4-Kandidaten: 1 bestanden (Chevron), 7 teilweise, 2 nicht bestanden (Visa, Palantir Technologies). Nächster Handelstag Montag, 04.01. US-10J-Rendite 5,20 % (nur Info). Rohstoffe: Ampel ROT (nur Info).",
   "kurzbegruendung": "RISK-OFF (2/5): S&P 500 2,02 % unter SMA200. Keine neuen Positionen. US-Börse heute geschlossen (Neujahr), weiter am 04.01.",
   "sektor_rotation": [
     {
       "sektor": "Cybersecurity",
       "trend": "positiv",
-      "kommentar": "Rang 1 (+5,10 % in 5 Tagen, +24,49 % in 20 Tagen). Schluss 31.12.: Fortinet −0,54 %, Zscaler −1,07 %, Palo Alto Networks −1,67 %, CrowdStrike −0,93 %. Überdehnt: Fortinet, Zscaler. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: CrowdStrike. Ausgeschlossen: Palo Alto Networks (Optionsflow bärisch).",
+      "kommentar": "Rang 1 (+5,10 % in 5 Tagen, +24,49 % in 20 Tagen). Schluss 31.12.: Fortinet −0,54 %, Zscaler −1,07 %, Palo Alto Networks −1,67 %, CrowdStrike −0,93 %. Überdehnt: Fortinet, Zscaler. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: CrowdStrike. Ausgeschlossen: Palo Alto Networks (Optionsflow bärisch). Hold-Test (Sitzung 31.12.): Fortinet teilweise (2/4).",
       "kandidaten": [
         {
           "name": "Fortinet",
@@ -30,7 +30,7 @@
     {
       "sektor": "Defense",
       "trend": "positiv",
-      "kommentar": "Rang 2 (+1,03 % in 5 Tagen, +3,27 % in 20 Tagen). Schluss 31.12.: General Dynamics −0,54 %, Lockheed Martin −0,86 %, Northrop Grumman −0,26 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: General Dynamics. Ausgeschlossen: Lockheed Martin (Ø-Volumen unter 1 Mio. Aktien); Northrop Grumman (Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien).",
+      "kommentar": "Rang 2 (+1,03 % in 5 Tagen, +3,27 % in 20 Tagen). Schluss 31.12.: General Dynamics −0,54 %, Lockheed Martin −0,86 %, Northrop Grumman −0,26 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: General Dynamics. Ausgeschlossen: Lockheed Martin (Ø-Volumen unter 1 Mio. Aktien); Northrop Grumman (Optionsflow bärisch, Ø-Volumen unter 1 Mio. Aktien). Hold-Test (Sitzung 31.12.): General Dynamics teilweise (3/4).",
       "kandidaten": [
         {
           "name": "General Dynamics",
@@ -64,7 +64,7 @@
     {
       "sektor": "Energy",
       "trend": "positiv",
-      "kommentar": "Rang 4 (+3,20 % in 5 Tagen, +0,25 % in 20 Tagen). Schluss 31.12.: Chevron +1,29 %, ExxonMobil +1,19 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: Chevron.",
+      "kommentar": "Rang 4 (+3,20 % in 5 Tagen, +0,25 % in 20 Tagen). Schluss 31.12.: Chevron +1,29 %, ExxonMobil +1,19 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: Chevron. Hold-Test (Sitzung 31.12.): Chevron bestanden (4/4).",
       "kandidaten": [
         {
           "name": "Chevron",
@@ -79,7 +79,7 @@
     {
       "sektor": "MedTech",
       "trend": "positiv",
-      "kommentar": "Rang 5 (−0,60 % in 5 Tagen, +2,46 % in 20 Tagen). Schluss 31.12.: Thermo Fisher Scientific −0,61 %, Intuitive Surgical +0,16 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: Thermo Fisher Scientific.",
+      "kommentar": "Rang 5 (−0,60 % in 5 Tagen, +2,46 % in 20 Tagen). Schluss 31.12.: Thermo Fisher Scientific −0,61 %, Intuitive Surgical +0,16 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: Thermo Fisher Scientific. Hold-Test (Sitzung 31.12.): Thermo Fisher Scientific teilweise (3/4).",
       "kandidaten": [
         {
           "name": "Thermo Fisher Scientific",
@@ -94,7 +94,7 @@
     {
       "sektor": "Defense/Industrials",
       "trend": "positiv",
-      "kommentar": "Rang 6 (−0,83 % in 5 Tagen, +1,91 % in 20 Tagen). Schluss 31.12.: RTX −0,78 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: RTX.",
+      "kommentar": "Rang 6 (−0,83 % in 5 Tagen, +1,91 % in 20 Tagen). Schluss 31.12.: RTX −0,78 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: RTX. Hold-Test (Sitzung 31.12.): RTX teilweise (2/4).",
       "kandidaten": [
         {
           "name": "RTX",
@@ -105,7 +105,7 @@
     {
       "sektor": "Payments",
       "trend": "positiv",
-      "kommentar": "Rang 7 (−1,46 % in 5 Tagen, −0,51 % in 20 Tagen). Schluss 31.12.: Visa −2,00 %, Mastercard −1,91 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: Visa. Ausgeschlossen: Mastercard (Optionsflow bärisch).",
+      "kommentar": "Rang 7 (−1,46 % in 5 Tagen, −0,51 % in 20 Tagen). Schluss 31.12.: Visa −2,00 %, Mastercard −1,91 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: Visa. Ausgeschlossen: Mastercard (Optionsflow bärisch). Hold-Test (Sitzung 31.12.): Visa nicht bestanden (1/4).",
       "kandidaten": [
         {
           "name": "Visa",
@@ -131,7 +131,7 @@
     {
       "sektor": "Insurance",
       "trend": "neutral",
-      "kommentar": "Rang 9 (+0,58 % in 5 Tagen, −2,88 % in 20 Tagen). Schluss 31.12.: Progressive −0,68 %, Travelers −0,61 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: Progressive.",
+      "kommentar": "Rang 9 (+0,58 % in 5 Tagen, −2,88 % in 20 Tagen). Schluss 31.12.: Progressive −0,68 %, Travelers −0,61 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: Progressive. Hold-Test (Sitzung 31.12.): Progressive teilweise (2/4).",
       "kandidaten": [
         {
           "name": "Progressive",
@@ -146,7 +146,7 @@
     {
       "sektor": "Software/Cloud",
       "trend": "neutral",
-      "kommentar": "Rang 10 (+0,58 % in 5 Tagen, −2,93 % in 20 Tagen). Schluss 31.12.: Palantir Technologies −1,12 %, Snowflake +1,93 %, Microsoft −1,05 %, Oracle −2,10 %, ServiceNow +0,75 %, Adobe +0,20 %, Salesforce −0,27 %. Überdehnt: Palantir Technologies. Oracle liegt als Bestand im Depot.",
+      "kommentar": "Rang 10 (+0,58 % in 5 Tagen, −2,93 % in 20 Tagen). Schluss 31.12.: Palantir Technologies −1,12 %, Snowflake +1,93 %, Microsoft −1,05 %, Oracle −2,10 %, ServiceNow +0,75 %, Adobe +0,20 %, Salesforce −0,27 %. Überdehnt: Palantir Technologies. Oracle liegt als Bestand im Depot. Hold-Test (Sitzung 31.12.): Palantir Technologies nicht bestanden (0/4).",
       "kandidaten": [
         {
           "name": "Palantir Technologies",
@@ -220,7 +220,7 @@
     {
       "sektor": "Transportation",
       "trend": "neutral",
-      "kommentar": "Rang 12 (+0,01 % in 5 Tagen, −4,01 % in 20 Tagen). Schluss 31.12.: UPS (United Parcel Service) −0,35 %, Union Pacific −0,83 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: UPS (United Parcel Service).",
+      "kommentar": "Rang 12 (+0,01 % in 5 Tagen, −4,01 % in 20 Tagen). Schluss 31.12.: UPS (United Parcel Service) −0,35 %, Union Pacific −0,83 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: UPS (United Parcel Service). Hold-Test (Sitzung 31.12.): UPS (United Parcel Service) teilweise (3/4).",
       "kandidaten": [
         {
           "name": "UPS (United Parcel Service)",
@@ -287,7 +287,7 @@
     {
       "sektor": "Consumer Discretionary",
       "trend": "negativ",
-      "kommentar": "Rang 17 (−1,90 % in 5 Tagen, −5,17 % in 20 Tagen). Schluss 31.12.: Amazon −0,67 %, Tesla +0,63 %, Home Depot −1,43 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: Amazon. Ausgeschlossen: Home Depot (Optionsflow bärisch).",
+      "kommentar": "Rang 17 (−1,90 % in 5 Tagen, −5,17 % in 20 Tagen). Schluss 31.12.: Amazon −0,67 %, Tesla +0,63 %, Home Depot −1,43 %. Kauf-Setup laut Score, wegen RISK-OFF nur beobachten: Amazon. Ausgeschlossen: Home Depot (Optionsflow bärisch). Hold-Test (Sitzung 31.12.): Amazon teilweise (3/4).",
       "kandidaten": [
         {
           "name": "Amazon",
